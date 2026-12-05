@@ -72,3 +72,12 @@ if(mode) {
   }
   boot();
 }
+
+// Provide a return link on all pages sharing the site footer.
+const footerNav=document.querySelector('.site-footer nav');
+if(footerNav&&!footerNav.querySelector('a[href="https://aokikenichi.github.io/"]')) {
+  const indexLink=document.createElement('a');
+  indexLink.href='https://aokikenichi.github.io/';
+  indexLink.textContent='Kenichi Aoki | Index';
+  footerNav.append(indexLink);
+}
