@@ -1,0 +1,65 @@
+{
+  "paper_id": "P-momennejad2017",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/",
+  "exp1": {
+    "result_kind": "continuous_preference_change",
+    "recruited": 69,
+    "analyzed": 58,
+    "source_locator": "Author manuscript pp.5–6, 13, 28; Figure 4",
+    "control": "no_change",
+    "rows": [
+      {
+        "condition": "reward",
+        "mean": 0.5199,
+        "sem": 0.0203
+      },
+      {
+        "condition": "transition",
+        "mean": 0.4503,
+        "sem": 0.0229
+      },
+      {
+        "condition": "control",
+        "mean": 0.031,
+        "sem": 0.031
+      }
+    ],
+    "pairwise_p": {
+      "reward_transition_bonferroni": 0.016
+    }
+  },
+  "exp2": {
+    "result_kind": "choice_switch_proportion",
+    "recruited": 112,
+    "analyzed": 88,
+    "source_locator": "Author manuscript pp.8–9, 16–17, 31; Figure 7",
+    "control": "highest_reward_increases_optimal_action_unchanged",
+    "rows": [
+      {
+        "condition": "reward",
+        "mean": 0.6591,
+        "sem": 0.0505
+      },
+      {
+        "condition": "transition",
+        "mean": 0.4659,
+        "sem": 0.0532
+      },
+      {
+        "condition": "policy",
+        "mean": 0.5,
+        "sem": 0.0533
+      },
+      {
+        "condition": "control",
+        "mean": 0.0795,
+        "sem": 0.0288
+      }
+    ],
+    "pairwise_p": {
+      "reward_transition": 0.0034,
+      "reward_policy": 0.0043,
+      "transition_policy": 0.5771
+    }
+  }
+}

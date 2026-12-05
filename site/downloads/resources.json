@@ -1,0 +1,50 @@
+[
+  {
+    "resource_id": "LEC01",
+    "title": "Dayan 1993 原著PDF",
+    "type": "article",
+    "url": "https://www.gatsby.ucl.ac.uk/~dayan/papers/sr93.pdf",
+    "paper_id": "P-dayan1993",
+    "learning_level": "Middle"
+  },
+  {
+    "resource_id": "LEC02",
+    "title": "Momennejad 2017 著者原稿",
+    "type": "article",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/",
+    "paper_id": "P-momennejad2017",
+    "learning_level": "Entry"
+  },
+  {
+    "resource_id": "LEC03",
+    "title": "Gershman 2018 概説",
+    "type": "review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30006364/",
+    "paper_id": "P-gershman2018",
+    "learning_level": "Entry"
+  },
+  {
+    "resource_id": "LEC04",
+    "title": "Carvalhoら 2024 総説",
+    "type": "review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39212963/",
+    "paper_id": "P-carvalho2024",
+    "learning_level": "Middle"
+  },
+  {
+    "resource_id": "LEC05",
+    "title": "TouatiとOllivier 2021 原著",
+    "type": "article",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/003dd617c12d444ff9c80f717c3fa982-Abstract.html",
+    "paper_id": "P-touati2021",
+    "learning_level": "Advanced"
+  },
+  {
+    "resource_id": "LEC06",
+    "title": "JEPA Research Landscape",
+    "type": "sister_portal",
+    "url": "https://aokikenichi.github.io/jepa-research-landscape/",
+    "paper_id": null,
+    "learning_level": "Entry"
+  }
+]

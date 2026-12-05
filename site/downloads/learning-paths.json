@@ -1,0 +1,103 @@
+[
+  {
+    "path_id": "intro",
+    "label_ja": "SRを初めて知った",
+    "prerequisites": "経路図の読み方",
+    "level": "Entry",
+    "pages": [
+      "introduction",
+      "featured-paper/momennejad-2017",
+      "reading-guide"
+    ],
+    "paper_ids": [
+      "P-momennejad2017",
+      "P-gershman2018",
+      "P-dayan1993"
+    ],
+    "lab_ids": [
+      "L01",
+      "L02"
+    ]
+  },
+  {
+    "path_id": "rl",
+    "label_ja": "強化学習の技術者",
+    "prerequisites": "MDP、Bellman方程式、方策評価",
+    "level": "Middle",
+    "pages": [
+      "mathematics-ai",
+      "interactive-lab",
+      "frontiers"
+    ],
+    "paper_ids": [
+      "P-dayan1993",
+      "P-barreto2017",
+      "P-touati2021"
+    ],
+    "lab_ids": [
+      "L01",
+      "L04",
+      "L05"
+    ]
+  },
+  {
+    "path_id": "graph",
+    "label_ja": "グラフデータサイエンスの経験者",
+    "prerequisites": "ランダムウォーク、固有値・固有ベクトル",
+    "level": "Middle",
+    "pages": [
+      "research-map",
+      "mathematics-ai",
+      "brain-mind"
+    ],
+    "paper_ids": [
+      "P-mahadevan2007",
+      "P-machado2017",
+      "P-stachenfeld2017"
+    ],
+    "lab_ids": [
+      "L03"
+    ]
+  },
+  {
+    "path_id": "world",
+    "label_ja": "世界モデル・JEPAに関心がある",
+    "prerequisites": "潜在表現、予測の目的関数の概略",
+    "level": "Entry",
+    "pages": [
+      "introduction",
+      "mathematics-ai",
+      "frontiers"
+    ],
+    "paper_ids": [
+      "P-lecun2022",
+      "P-carvalho2024",
+      "P-touati2021"
+    ],
+    "lab_ids": [
+      "L01",
+      "L05"
+    ]
+  },
+  {
+    "path_id": "neuro",
+    "label_ja": "計算論的神経科学に関心がある",
+    "prerequisites": "認知地図とfMRI・電気生理の違い",
+    "level": "Middle",
+    "pages": [
+      "brain-mind",
+      "evidence-explorer",
+      "featured-paper/momennejad-2017"
+    ],
+    "paper_ids": [
+      "P-momennejad2017",
+      "P-stachenfeld2017",
+      "P-ekman2023",
+      "P-kahn2025"
+    ],
+    "lab_ids": [
+      "L02",
+      "L03"
+    ]
+  }
+]

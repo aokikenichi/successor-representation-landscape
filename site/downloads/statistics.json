@@ -1,0 +1,16 @@
+{
+  "cutoff_date": "2026-12-04",
+  "cutoff_timezone": "Asia/Tokyo",
+  "earliest_year": 1948,
+  "papers": 49,
+  "categories": 7,
+  "formulas": 28,
+  "algorithms": 12,
+  "researchers": 12,
+  "claims": 15,
+  "evidence": 27,
+  "labs": 5,
+  "map_nodes": 104,
+  "map_edges": 72,
+  "timeline_events": 28
+}

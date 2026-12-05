@@ -1,0 +1,201 @@
+[
+  {
+    "researcher_id": "R-dayan",
+    "name": "Peter Dayan",
+    "affiliation": "Max Planck Institute for Biological Cybernetics",
+    "affiliation_as_of": "2026-12-05",
+    "official_profile_url": "https://www.kyb.tuebingen.mpg.de/person/95844",
+    "research_topics": [
+      "C01"
+    ],
+    "selected_papers": [
+      "P-dayan1993"
+    ],
+    "contribution": "割引占有による状態表現とTDの汎化",
+    "verification_status": "Verified"
+  },
+  {
+    "researcher_id": "R-momennejad",
+    "name": "Ida Momennejad",
+    "affiliation": "Microsoft Research",
+    "affiliation_as_of": "2026-12-05",
+    "official_profile_url": "https://www.microsoft.com/en-us/research/people/idamo/",
+    "research_topics": [
+      "C03",
+      "C04"
+    ],
+    "selected_papers": [
+      "P-momennejad2017",
+      "P-momennejad2020",
+      "P-brunec2022"
+    ],
+    "contribution": "再評価、構造学習、脳の予測時間尺度",
+    "verification_status": "Verified"
+  },
+  {
+    "researcher_id": "R-gershman",
+    "name": "Samuel J. Gershman",
+    "affiliation": "Harvard University",
+    "affiliation_as_of": "2026-12-05",
+    "official_profile_url": "https://psychology.fas.harvard.edu/people/samuel-j-gershman",
+    "research_topics": [
+      "C01",
+      "C03",
+      "C04"
+    ],
+    "selected_papers": [
+      "P-gershman2012",
+      "P-gershman2018",
+      "P-carvalho2024"
+    ],
+    "contribution": "SRの記憶・計算・神経科学への接続",
+    "verification_status": "Verified"
+  },
+  {
+    "researcher_id": "R-barreto",
+    "name": "André Barreto",
+    "affiliation": null,
+    "affiliation_as_of": null,
+    "official_profile_url": null,
+    "research_topics": [
+      "C02"
+    ],
+    "selected_papers": [
+      "P-barreto2017",
+      "P-barreto2018",
+      "P-option2019"
+    ],
+    "contribution": "Successor FeaturesとGPIの理論・深層転移",
+    "verification_status": "Partial"
+  },
+  {
+    "researcher_id": "R-stachenfeld",
+    "name": "Kimberly L. Stachenfeld",
+    "affiliation": null,
+    "affiliation_as_of": null,
+    "official_profile_url": null,
+    "research_topics": [
+      "C03",
+      "C05"
+    ],
+    "selected_papers": [
+      "P-stachenfeld2017"
+    ],
+    "contribution": "海馬の予測地図とスペクトル基底モデル",
+    "verification_status": "Partial"
+  },
+  {
+    "researcher_id": "R-russek",
+    "name": "Evan M. Russek",
+    "affiliation": null,
+    "affiliation_as_of": null,
+    "official_profile_url": null,
+    "research_topics": [
+      "C01",
+      "C04"
+    ],
+    "selected_papers": [
+      "P-russek2017",
+      "P-momennejad2017"
+    ],
+    "contribution": "計算モデルと再評価実験を通じた計画・キャッシュの比較",
+    "verification_status": "Partial"
+  },
+  {
+    "researcher_id": "R-machado",
+    "name": "Marlos C. Machado",
+    "affiliation": null,
+    "affiliation_as_of": null,
+    "official_profile_url": null,
+    "research_topics": [
+      "C05"
+    ],
+    "selected_papers": [
+      "P-machado2017",
+      "P-machado2018"
+    ],
+    "contribution": "スペクトル構造を用いたオプション発見",
+    "verification_status": "Partial"
+  },
+  {
+    "researcher_id": "R-touati",
+    "name": "Ahmed Touati",
+    "affiliation": null,
+    "affiliation_as_of": null,
+    "official_profile_url": null,
+    "research_topics": [
+      "C06"
+    ],
+    "selected_papers": [
+      "P-touati2021",
+      "P-motivo2025"
+    ],
+    "contribution": "FB測度分解とzero-shot RL",
+    "verification_status": "Partial"
+  },
+  {
+    "researcher_id": "R-ollivier",
+    "name": "Yann Ollivier",
+    "affiliation": null,
+    "affiliation_as_of": null,
+    "official_profile_url": null,
+    "research_topics": [
+      "C01",
+      "C06"
+    ],
+    "selected_papers": [
+      "P-touati2021",
+      "P-ollivier2025"
+    ],
+    "contribution": "FBと特徴の選択・表現誤差",
+    "verification_status": "Partial"
+  },
+  {
+    "researcher_id": "R-daw",
+    "name": "Nathaniel D. Daw",
+    "affiliation": null,
+    "affiliation_as_of": null,
+    "official_profile_url": null,
+    "research_topics": [
+      "C04"
+    ],
+    "selected_papers": [
+      "P-momennejad2017",
+      "P-kahn2025",
+      "P-abstractmodels2025"
+    ],
+    "contribution": "人の再評価、表象の取得則、抽象度の切替",
+    "verification_status": "Partial"
+  },
+  {
+    "researcher_id": "R-ekman",
+    "name": "Matthias Ekman",
+    "affiliation": null,
+    "affiliation_as_of": null,
+    "official_profile_url": null,
+    "research_topics": [
+      "C03"
+    ],
+    "selected_papers": [
+      "P-ekman2023"
+    ],
+    "contribution": "視覚皮質と海馬における系列予測",
+    "verification_status": "Partial"
+  },
+  {
+    "researcher_id": "R-carvalho",
+    "name": "Wilka Carvalho",
+    "affiliation": null,
+    "affiliation_as_of": null,
+    "official_profile_url": null,
+    "research_topics": [
+      "C01",
+      "C07"
+    ],
+    "selected_papers": [
+      "P-carvalho2024"
+    ],
+    "contribution": "AIと生物知能にわたる予測表象の整理",
+    "verification_status": "Partial"
+  }
+]

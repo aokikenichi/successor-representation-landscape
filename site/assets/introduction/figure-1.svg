@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 436" width="400" height="436" role="img" aria-labelledby="f1-title" aria-describedby="f1-desc" lang="ja" font-family="Avenir Next, Hiragino Sans, Yu Gothic UI, system-ui, sans-serif">
+<title id="f1-title">何を記憶するか</title><desc id="f1-desc">同じ4状態の世界を3手法で表現。割引率0.5で、モデルフリーはAの価値1、SRはAからの占有度［1、0.5、0、0.5］を保持する。モデルベースはAからB、BとCからD、DからDへ進む遷移と、Dで毎時刻+2という報酬を保持する。</desc>
+<defs><marker id="intro-arrow-1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#176a68"/></marker></defs>
+
+  <rect x="10" y="6" width="380" height="150" rx="9" fill="#f2f5f7" stroke="#8a9eae"/>
+  <text x="25" y="33" font-size="19" font-weight="700" fill="#122641" text-anchor="start">共通の環境 · γ = 0.5</text>
+  <path d="M64 75H128" fill="none" stroke="#176a68" stroke-width="2" marker-end="url(#intro-arrow-1)"/><path d="M170 75H286" fill="none" stroke="#176a68" stroke-width="2" marker-end="url(#intro-arrow-1)"/><path d="M174 118L289 89" fill="none" stroke="#176a68" stroke-width="2" marker-end="url(#intro-arrow-1)"/>
+  <path d="M319 62C343 27 373 75 329 79" fill="none" stroke="#176a68" stroke-width="2" marker-end="url(#intro-arrow-1)"/>
+  <circle cx="43" cy="75" r="19" fill="#e8f2ef" stroke="#176a68" stroke-width="1.5"/><text x="43" y="81" font-size="19" font-weight="700" fill="#122641" text-anchor="middle">A</text><circle cx="149" cy="75" r="19" fill="#e8f2ef" stroke="#176a68" stroke-width="1.5"/><text x="149" y="81" font-size="19" font-weight="700" fill="#122641" text-anchor="middle">B</text><circle cx="149" cy="121" r="19" fill="#e8f2ef" stroke="#176a68" stroke-width="1.5"/><text x="149" y="127" font-size="19" font-weight="700" fill="#122641" text-anchor="middle">C</text><circle cx="307" cy="75" r="19" fill="#e8f2ef" stroke="#176a68" stroke-width="1.5"/><text x="307" y="81" font-size="19" font-weight="700" fill="#122641" text-anchor="middle">D</text>
+  <text x="308" y="126" font-size="18" font-weight="700" fill="#176a68" text-anchor="middle">毎時刻 +2</text>
+  <text x="25" y="135" font-size="17" font-weight="500" fill="#42536a" text-anchor="start">A・B・Cは 0</text>
+
+  <rect x="10" y="167" width="380" height="72" rx="9" fill="#f2f5f7" stroke="#8a9eae"/>
+  <text x="25" y="195" font-size="19" font-weight="700" fill="#122641" text-anchor="start">Model-free · 学習済みの価値</text>
+  <text x="25" y="222" font-size="19" font-weight="500" fill="#122641" text-anchor="start">Aからの価値  V(A) = 1</text>
+
+  <rect x="10" y="249" width="380" height="72" rx="9" fill="#e8f2ef" stroke="#176a68"/>
+  <text x="25" y="277" font-size="19" font-weight="700" fill="#176a68" text-anchor="start">SR · Aからの割引占有度</text>
+  <text x="25" y="304" font-size="19" font-weight="500" fill="#122641" text-anchor="start">[1, 0.5, 0, 0.5]  （A，B，C，D）</text>
+
+  <rect x="10" y="331" width="380" height="93" rx="9" fill="#edf5f8" stroke="#175a72"/>
+  <text x="25" y="359" font-size="19" font-weight="700" fill="#175a72" text-anchor="start">Model-based · 遷移と報酬</text>
+  <text x="25" y="384" font-size="18" font-weight="500" fill="#122641" text-anchor="start">A→B、B→D、C→D、D→D</text>
+  <text x="25" y="412" font-size="17" font-weight="500" fill="#42536a" text-anchor="start">報酬は D が +2、ほかは 0</text>
+
+</svg>

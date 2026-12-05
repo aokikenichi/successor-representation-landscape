@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 508" width="400" height="508" role="img" aria-labelledby="f4-title" aria-describedby="f4-desc" lang="ja" font-family="Avenir Next, Hiragino Sans, Yu Gothic UI, system-ui, sans-serif">
+<title id="f4-title">AIと脳科学に共通する問い</title><desc id="f4-desc">共通の問いは、脳と機械が未来をどう表すか。中央はSRと予測表象。実線で結ぶAI側には価値推定、サクセサ特徴、転移とGPI、グラフと固有オプション、Forward–Backward表現、Zero-shot RL。破線で結ぶ脳・認知科学側には認知地図、海馬、場所・グリッド細胞、記憶と再生、人間の意思決定。</desc>
+<defs><marker id="intro-arrow-4" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#176a68"/></marker></defs>
+
+  <text x="200" y="29" font-size="21" font-weight="700" fill="#122641" text-anchor="middle">How do brains and machines</text>
+  <text x="200" y="63" font-size="21" font-weight="700" fill="#122641" text-anchor="middle">represent the future?</text>
+  <rect x="38" y="82" width="324" height="93" rx="9" fill="#e8f2ef" stroke="#176a68"/>
+  <text x="200" y="111" font-size="21" font-weight="700" fill="#176a68" text-anchor="middle">Successor Representation</text>
+  <text x="200" y="146" font-size="19" font-weight="500" fill="#122641" text-anchor="middle">Predictive Representation</text>
+
+  <path d="M172 175v13H102v24" fill="none" stroke="#175a72" stroke-width="2"/>
+  <path d="M228 175v13h70v24" fill="none" stroke="#694a7b" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="9" y="212" width="186" height="279" rx="9" fill="#edf5f8" stroke="#175a72"/><rect x="205" y="212" width="186" height="279" rx="9" fill="#f3edf6" stroke="#694a7b"/>
+  <text x="102" y="244" font-size="19" font-weight="700" fill="#175a72" text-anchor="middle">人工知能</text>
+  <text x="298" y="244" font-size="19" font-weight="700" fill="#694a7b" text-anchor="middle">脳・認知科学</text>
+  <text x="102" y="274" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Value Estimation</text><text x="102" y="312" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Successor Features</text><text x="102" y="350" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Transfer &amp; GPI</text><text x="102" y="388" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Graph &amp; Eigenoptions</text><text x="102" y="426" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Forward–Backward</text><text x="102" y="450" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Representation</text><text x="102" y="481" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Zero-shot RL</text><text x="298" y="274" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Cognitive Maps</text><text x="298" y="312" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Hippocampus</text><text x="298" y="350" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Place / Grid Cells</text><text x="298" y="388" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Memory &amp; Replay</text><text x="298" y="426" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Human Decision</text><text x="298" y="450" font-size="17" font-weight="500" fill="#122641" text-anchor="middle">Making</text>
+
+</svg>

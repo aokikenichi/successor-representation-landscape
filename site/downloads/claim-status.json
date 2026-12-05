@@ -1,0 +1,38 @@
+[
+  {
+    "claim_status": "Established Result",
+    "name_ja": "成立が確認された結果",
+    "criteria": "明示した前提下で導出・証明が成立",
+    "example_claim_id": "CL01"
+  },
+  {
+    "claim_status": "Empirically Supported",
+    "name_ja": "実証的支持",
+    "criteria": "範囲を限定した経験的効果に、対応する観測や比較がある",
+    "example_claim_id": "CL05"
+  },
+  {
+    "claim_status": "Consistent but Non-specific",
+    "name_ja": "整合するが特異的でない",
+    "criteria": "結果が予測に合う一方、有力な別機構でも説明可能",
+    "example_claim_id": "CL09"
+  },
+  {
+    "claim_status": "Mixed Evidence",
+    "name_ja": "証拠が混在",
+    "criteria": "支持と挑戦が条件や課題によって分かれる",
+    "example_claim_id": "CL14"
+  },
+  {
+    "claim_status": "Hypothesis",
+    "name_ja": "仮説",
+    "criteria": "検証可能な機構や因果関係が提案され、対応する決定的試験が不足",
+    "example_claim_id": "CL11"
+  },
+  {
+    "claim_status": "Speculative Integration",
+    "name_ja": "探索的な統合仮説",
+    "criteria": "領域横断の接続を提案し、定式化や識別試験が今後の課題",
+    "example_claim_id": "CL15"
+  }
+]

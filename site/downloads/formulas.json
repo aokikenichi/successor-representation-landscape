@@ -1,0 +1,626 @@
+[
+  {
+    "formula_id": "F01",
+    "name": "方策で誘導される遷移",
+    "latex": "P^\\pi(s,s')=\\sum_a\\pi(a\\mid s)p(s'\\mid s,a)",
+    "notation": "p=環境の遷移核、π=固定方策、s,s'=状態、a=行動",
+    "explanation_ja": "方策を固定すると状態列がMarkov連鎖になる。",
+    "derivation": "行動を条件付き周辺化する。",
+    "assumptions": "定常Markov方策、完全観測またはMarkov状態。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-dayan1993"
+    ],
+    "related_algorithms": [
+      "A01"
+    ],
+    "related_labs": [
+      "L01"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F01"
+  },
+  {
+    "formula_id": "F02",
+    "name": "価値のBellman方程式",
+    "latex": "V^\\pi=r^\\pi+\\gamma P^\\pi V^\\pi",
+    "notation": "V=状態価値、γ=割引率、r^π=当該状態における即時報酬の期待値",
+    "explanation_ja": "今の報酬と次の状態からの価値を足す。",
+    "derivation": "収益の先頭項を分離し条件付き期待を取る。",
+    "assumptions": "有界報酬、0≤γ<1または適切な終端条件。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-sutton1988",
+      "P-dayan1993"
+    ],
+    "related_algorithms": [],
+    "related_labs": [
+      "L01"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F02"
+  },
+  {
+    "formula_id": "F03",
+    "name": "状態の割引占有度",
+    "latex": "M^\\pi(s,s')=\\mathbb E_\\pi[\\sum_{t\\ge0}\\gamma^t\\mathbf 1\\{S_t=s'\\}\\mid S_0=s]",
+    "notation": "M=非正規化SR、t=時刻、1{·}=指示関数",
+    "explanation_ja": "今を含む割引訪問回数。",
+    "derivation": "各時刻の指示関数を割引集計して期待を取る。",
+    "assumptions": "γ<1。非割引時は有限期待占有度を仮定。",
+    "limitations": "時刻0を含む。各状態の占有は一般に確率へ正規化されていない。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-dayan1993"
+    ],
+    "related_algorithms": [
+      "A01",
+      "A02"
+    ],
+    "related_labs": [
+      "L01",
+      "L02",
+      "L03"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F03"
+  },
+  {
+    "formula_id": "F04",
+    "name": "Bellman successor equation",
+    "latex": "M^\\pi=I+\\gamma P^\\pi M^\\pi",
+    "notation": "I=単位行列、P^π=状態遷移",
+    "explanation_ja": "自分自身の1回に、次の状態からの占有度を足す。",
+    "derivation": "先頭の指示ベクトルとt≥1の尾部を分ける。",
+    "assumptions": "行規約、時刻0を含む。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-dayan1993",
+      "P-russek2017"
+    ],
+    "related_algorithms": [
+      "A01",
+      "A03",
+      "A04"
+    ],
+    "related_labs": [
+      "L01",
+      "L02"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F04"
+  },
+  {
+    "formula_id": "F05",
+    "name": "Neumann級数と厳密解",
+    "latex": "M^\\pi=\\sum_{t=0}^\\infty(\\gamma P^\\pi)^t=(I-\\gamma P^\\pi)^{-1}",
+    "notation": "P^π=状態遷移、γ=割引率、I=単位行列",
+    "explanation_ja": "各時刻の遷移確率を線形方程式で一括計算する。",
+    "derivation": "部分和にI−γP^πを掛けると残る項はI−(γP^π)^K。",
+    "assumptions": "スペクトル半径spr(γP^π)<1。有限確率行列かつγ<1で成立。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-dayan1993"
+    ],
+    "related_algorithms": [
+      "A01"
+    ],
+    "related_labs": [
+      "L01",
+      "L03"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F05"
+  },
+  {
+    "formula_id": "F06",
+    "name": "非包含型の変換",
+    "latex": "N^\\pi=\\sum_{t\\ge1}\\gamma^{t-1}(P^\\pi)^t=P^\\pi M^\\pi,\\qquad M^\\pi=I+\\gamma N^\\pi",
+    "notation": "N=次状態から割引指数0、M=現在状態から指数0",
+    "explanation_ja": "最初から数える時点と割引の基準を合わせる。",
+    "derivation": "Mの先頭項を除いてγをくくる。",
+    "assumptions": "同じP^π、γ。γ^tを保つ非包含型はM−I。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-dayan1993",
+      "P-janner2020"
+    ],
+    "related_algorithms": [],
+    "related_labs": [
+      "L01"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F06"
+  },
+  {
+    "formula_id": "F07",
+    "name": "正規化占有測度",
+    "latex": "d_\\gamma^\\pi(s'\\mid s)=(1-\\gamma)M^\\pi(s,s')=\\Pr(S_T=s'\\mid S_0=s),\\quad T\\sim\\mathrm{Geom}_0(1-\\gamma)",
+    "notation": "d^π=正規化測度、T=独立な幾何停止時刻",
+    "explanation_ja": "割引された未来の一時点をサンプルする。",
+    "derivation": "tに対する重み(1−γ)γ^tで周辺化。",
+    "assumptions": "確率行列のcontinuing task。殺された連鎖の非終端集合では劣確率測度。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-janner2020",
+      "P-carvalho2024"
+    ],
+    "related_algorithms": [
+      "A02"
+    ],
+    "related_labs": [
+      "L01",
+      "L03"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F07"
+  },
+  {
+    "formula_id": "F08",
+    "name": "報酬への射影",
+    "latex": "V^\\pi=M^\\pi r^\\pi",
+    "notation": "r^π=即時報酬平均、V^π=その方策の収益",
+    "explanation_ja": "同じ方策・環境の報酬変更で占有度を再利用できる。",
+    "derivation": "Bellman価値式にresolventを左から掛ける。",
+    "assumptions": "固定P^π。同じ規約で終端報酬を処理。",
+    "limitations": "最適方策の変更は別途扱う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-dayan1993",
+      "P-momennejad2017"
+    ],
+    "related_algorithms": [
+      "A01",
+      "A04"
+    ],
+    "related_labs": [
+      "L01",
+      "L02"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F08"
+  },
+  {
+    "formula_id": "F09",
+    "name": "打ち切りとMC",
+    "latex": "\\widehat M_{n,K}(s,:)=\\frac1n\\sum_{j=1}^n\\sum_{t=0}^{K-1}\\gamma^t e_{S_t^{(j)}}^\\top,\\quad \\|M-M_K\\|_\\infty\\le\\frac{\\gamma^K}{1-\\gamma}",
+    "notation": "n=軌跡本数、K=打ち切り長、e=one-hot、M_K=厳密部分和、行列∞=最大絶対行和",
+    "explanation_ja": "MC標本誤差と打ち切り誤差を切り分ける。",
+    "derivation": "期待値はM_K。欠落確率質量を等比級数で足す。",
+    "assumptions": "γ∈[0,1)、標本独立は大数の法則の単純な適用条件。",
+    "limitations": "上界は期待値の打ち切り誤差。標本誤差は別。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-dayan1993"
+    ],
+    "related_algorithms": [
+      "A02"
+    ],
+    "related_labs": [
+      "L01"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F09"
+  },
+  {
+    "formula_id": "F10",
+    "name": "SR TD(0)",
+    "latex": "\\widehat M(S_t,:)\\leftarrow\\widehat M(S_t,:)+\\alpha_t\\left[e_{S_t}^\\top+\\gamma\\widehat M(S_{t+1},:)-\\widehat M(S_t,:)\\right]",
+    "notation": "α=ステップサイズ、e=one-hot、M̂=学習中の行列",
+    "explanation_ja": "1遷移で全訪問先の予測誤差を更新。",
+    "derivation": "04のP^πの期待を実際の次状態に置き換える。",
+    "assumptions": "固定方策の適切なサンプリング。表形式収束には全行の反復訪問とRobbins–Monro条件など。",
+    "limitations": "基本形はon-policy。一般の非線形・off-policy収束を主張しない。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-dayan1993",
+      "P-russek2017"
+    ],
+    "related_algorithms": [
+      "A03",
+      "A04",
+      "A05"
+    ],
+    "related_labs": [
+      "L01",
+      "L02"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F10"
+  },
+  {
+    "formula_id": "F11",
+    "name": "遷移の復元と摂動",
+    "latex": "P^\\pi=\\gamma^{-1}(I-(M^\\pi)^{-1}),\\qquad M_1-M_0=\\gamma M_1(P_1-P_0)M_0",
+    "notation": "M_0,M_1=同じγにおける旧新resolvent、P_0,P_1=対応する遷移",
+    "explanation_ja": "完全なSRから方策下の1ステップ構造を回収できる。",
+    "derivation": "05を逆に解き、逆行列差の恒等式を適用する。",
+    "assumptions": "γ>0、正確な完全行列。γ=0、低ランク、未知γは別扱い。",
+    "limitations": "復元にはγ>0と厳密・完全なMが必要。推定値の逆行列は不安定になりうる。",
+    "learning_level": "Advanced",
+    "related_papers": [
+      "P-dayan1993"
+    ],
+    "related_algorithms": [
+      "A04"
+    ],
+    "related_labs": [
+      "L01",
+      "L02"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F11"
+  },
+  {
+    "formula_id": "F12",
+    "name": "非割引吸収過程",
+    "latex": "M_T=(I-P_{TT})^{-1}=\\sum_{t\\ge0}P_{TT}^t,\\qquad r_T^{\\mathrm{eff}}=r_T+P_{TA}g_A",
+    "notation": "T=非終端、A=吸収、P_TTとP_TA=遷移ブロック、g_A=到達時に一度だけ受ける終端報酬",
+    "explanation_ja": "非終端への総訪問回数を計算し終端支払いを吸収前に計上。",
+    "derivation": "吸収境界V_A=g_AをBellman式の右辺に入れる。",
+    "assumptions": "有限で全Tが一過性、spr(P_TT)<1。報酬の二重計上を避ける。",
+    "limitations": "終端報酬を遷移時に一度加える例。P_TTのスペクトル半径<1。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-dayan1993"
+    ],
+    "related_algorithms": [],
+    "related_labs": [],
+    "source_locator": "Step 2 formula-reference.md#F12"
+  },
+  {
+    "formula_id": "F13",
+    "name": "状態・行動連鎖",
+    "latex": "K^\\pi((s,a),(s',a'))=p(s'\\mid s,a)\\pi(a'\\mid s'),\\qquad Q_r^\\pi=(I-\\gamma K^\\pi)^{-1}\\bar r",
+    "notation": "K^π=状態行動遷移、r̄=次状態についての報酬平均",
+    "explanation_ja": "最初の行動を強制して以後はπに従う。",
+    "derivation": "状態行動を一つの状態として02・05を適用。",
+    "assumptions": "有限有効ペア、定常方策、終端処理済み。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-barreto2017",
+      "P-touati2021"
+    ],
+    "related_algorithms": [],
+    "related_labs": [
+      "L02",
+      "L04",
+      "L05"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F13"
+  },
+  {
+    "formula_id": "F14",
+    "name": "報酬の線形分解",
+    "latex": "r_w(s,a,s')=\\phi(s,a,s')^\\top w",
+    "notation": "φ∈R^d=即時特徴、w=タスクの報酬重み",
+    "explanation_ja": "タスク間で特徴を共有し重みを変える。",
+    "derivation": "報酬を特徴の張る部分空間に展開する。",
+    "assumptions": "目的の報酬が線形包に属する。平均報酬だけの一致でも期待収益には十分。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-barreto2017",
+      "P-barreto2018"
+    ],
+    "related_algorithms": [
+      "A05",
+      "A06",
+      "A10",
+      "A12"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F14"
+  },
+  {
+    "formula_id": "F15",
+    "name": "Successor Features",
+    "latex": "\\psi^\\pi(s,a)=\\mathbb E_\\pi[\\sum_{t\\ge0}\\gamma^t\\phi(S_t,A_t,S_{t+1})\\mid S_0=s,A_0=a]",
+    "notation": "ψ=割引累積特徴、S_t,A_t=確率変数",
+    "explanation_ja": "個々の状態の代わりに特徴を数える。",
+    "derivation": "03の指示関数をベクトル特徴に置換。",
+    "assumptions": "有界特徴または積分可能性。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-barreto2017",
+      "P-kulkarni2016"
+    ],
+    "related_algorithms": [
+      "A05",
+      "A06",
+      "A08"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F15"
+  },
+  {
+    "formula_id": "F16",
+    "name": "SFの評価とBellman式",
+    "latex": "Q_w^\\pi=(\\psi^\\pi)^\\top w,\\quad \\psi^\\pi(s,a)=\\mathbb E[\\phi(s,a,S')+\\gamma\\psi^\\pi(S',A')]",
+    "notation": "S'~p、A'~π、ψ=SF、φ=即時特徴",
+    "explanation_ja": "特徴ごとの予測と報酬の読み出しを分ける。",
+    "derivation": "線形性と最初の遷移での分解。",
+    "assumptions": "点ごとの線形報酬または同じ核に対する条件付き平均の一致。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-barreto2017"
+    ],
+    "related_algorithms": [
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A10"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F16"
+  },
+  {
+    "formula_id": "F17",
+    "name": "特徴射影としてのSF",
+    "latex": "\\Psi^\\pi=(I-\\gamma K^\\pi)^{-1}\\bar\\Phi,\\qquad \\bar\\Phi_{(s,a),:}=\\mathbb E[\\phi(s,a,S')^\\top]",
+    "notation": "Ψ=SFを行に持つ行列、K^π=ペア遷移、Φ̄=平均特徴の行列",
+    "explanation_ja": "占有測度を特徴空間に写す。",
+    "derivation": "16のBellman式を列ごとに解く。",
+    "assumptions": "有限ペア、γ<1。ペアone-hotならΦ̄=I。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-barreto2017",
+      "P-touati2021"
+    ],
+    "related_algorithms": [
+      "A06"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F17"
+  },
+  {
+    "formula_id": "F18",
+    "name": "GPIの制御則",
+    "latex": "\\pi_{\\mathrm{GPI}}(s)\\in\\arg\\max_a\\max_i\\widetilde Q_w^{\\pi_i}(s,a)",
+    "notation": "π_i=既習方策、Q̃=対象タスクで再評価した近似Q",
+    "explanation_ja": "状態ごとに、良い継続を持つ行動を選ぶ。",
+    "derivation": "GPEのQ列にmaxを適用してgreedy化。",
+    "assumptions": "同じターゲットMDPで評価、有限行動または最大値達成。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-barreto2017",
+      "P-borsa2019"
+    ],
+    "related_algorithms": [
+      "A07",
+      "A08",
+      "A10"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F18"
+  },
+  {
+    "formula_id": "F19",
+    "name": "GPI定理1",
+    "latex": "Q^{\\pi_{\\mathrm{GPI}}}(s,a)\\ge\\max_i Q^{\\pi_i}(s,a)-\\frac{2\\epsilon}{1-\\gamma}",
+    "notation": "ε=全i,s,aの値近似誤差の上界、Q=対象MDPの行動価値",
+    "explanation_ja": "近似誤差の範囲で各方策以上を保証。",
+    "derivation": "Qの上包絡とgreedy化の比較、Bellman単調性と縮小性。",
+    "assumptions": "同一割引MDP、sup誤差≤ε。源方策の最適性は不要。",
+    "limitations": "候補Qの誤差は全状態行動で一様。同じ対象MDP内の保証。",
+    "learning_level": "Advanced",
+    "related_papers": [
+      "P-barreto2017"
+    ],
+    "related_algorithms": [
+      "A07",
+      "A12"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F19"
+  },
+  {
+    "formula_id": "F20",
+    "name": "SF転移定理2",
+    "latex": "Q_{w}^{\\pi_w^*}(s,a)-Q_w^{\\pi_{\\mathrm{GPI}}}(s,a)\\le\\frac{2}{1-\\gamma}\\left(\\phi_{\\max}\\min_i\\|w-w_i\\|_2+\\epsilon\\right)",
+    "notation": "φ_max=max_{s,a}||E[φ|s,a]||₂、w_i=源タスクの重み、ε=対象でのQ近似誤差",
+    "explanation_ja": "近い源報酬の最適方策と評価精度が転移を支える。",
+    "derivation": "任意方策での報酬差を両方向から評価し、定理1を加える。",
+    "assumptions": "全タスク同じ状態・行動・遷移・割引・特徴。源方策は各源タスクで最適。",
+    "limitations": "有限個の源最適方策・共有遷移核と割引。φmaxは条件付き平均特徴のノルム上界。",
+    "learning_level": "Advanced",
+    "related_papers": [
+      "P-barreto2017"
+    ],
+    "related_algorithms": [
+      "A07",
+      "A12"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F20"
+  },
+  {
+    "formula_id": "F21",
+    "name": "可逆連鎖の正規化Laplacian",
+    "latex": "P=D^{-1}W,\\qquad L_{\\mathrm{sym}}=I-D^{-1/2}WD^{-1/2}=I-D^{1/2}PD^{-1/2}",
+    "notation": "W=Wᵀ=非負隣接、D=行和の対角行列",
+    "explanation_ja": "ランダムウォークを対称座標で解析する。",
+    "derivation": "詳細釣り合いを使う相似変換。",
+    "assumptions": "無向グラフ、正の次数。一般可逆PではW=diag(μ)P。",
+    "limitations": "Dの各対角は正。対称Wまたは正の可逆定常分布が必要。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-mahadevan2007",
+      "P-machado2017"
+    ],
+    "related_algorithms": [
+      "A09"
+    ],
+    "related_labs": [
+      "L03"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F21"
+  },
+  {
+    "formula_id": "F22",
+    "name": "SRの固有値変換",
+    "latex": "P^\\pi u_i=\\lambda_i u_i\\Longrightarrow M^\\pi u_i=(1-\\gamma\\lambda_i)^{-1}u_i",
+    "notation": "λ_i=遷移固有値、u_i=右固有ベクトル、γ=割引率",
+    "explanation_ja": "遅い固有モードの寄与が増幅される。",
+    "derivation": "(I−γP)u_i=(1−γλ_i)u_iを反転。",
+    "assumptions": "固有対ごとには非対称でも成立。比較・直交展開には別途条件。γ=0では全て同じ固有値。",
+    "limitations": "右固有対ごとの写像と全体の直交対角化は別。縮退では部分空間を扱う。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-stachenfeld2017",
+      "P-machado2018"
+    ],
+    "related_algorithms": [
+      "A09"
+    ],
+    "related_labs": [
+      "L03"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F22"
+  },
+  {
+    "formula_id": "F23",
+    "name": "Eigenpurposeとオプション",
+    "latex": "r_i^{\\mathrm{eig}}(s,a,s')=u_i(s')-u_i(s),\\qquad o_i=(\\mathcal I_i,\\pi_i,\\beta_i)",
+    "notation": "u_i=モード、I_i=開始集合、π_i=内部方策、β_i=停止確率",
+    "explanation_ja": "固有座標を増やす方向の時間拡張行動を学ぶ。",
+    "derivation": "特徴差を内部報酬にし、停止付き制御を解く。",
+    "assumptions": "オプション学習に使う遷移・停止条件を指定。符号±それぞれで構成可能。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-sutton1999",
+      "P-machado2017",
+      "P-machado2018"
+    ],
+    "related_algorithms": [
+      "A09",
+      "A10"
+    ],
+    "related_labs": [
+      "L03"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F23"
+  },
+  {
+    "formula_id": "F24",
+    "name": "FBのsuccessor measure",
+    "latex": "M^\\pi(x_0,dy)=\\sum_{t\\ge0}\\gamma^t\\Pr_\\pi(X_t\\in dy\\mid X_0=x_0)",
+    "notation": "x_0=(s₀,a₀)、y=(s',a')、X_t=(S_t,A_t)、dy=測度の変数",
+    "explanation_ja": "連続空間でも扱える非正規化ペア占有測度。",
+    "derivation": "時刻ごとの確率測度を割引加算。",
+    "assumptions": "γ<1、Markov過程。時刻0にDirac質量。",
+    "limitations": "指定したMarkov・割引・報酬規約の範囲で使う。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-touati2021"
+    ],
+    "related_algorithms": [
+      "A11"
+    ],
+    "related_labs": [
+      "L05"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F24"
+  },
+  {
+    "formula_id": "F25",
+    "name": "FBの自己整合条件",
+    "latex": "M^{\\pi_z}(x_0,dy)=F(x_0,z)^\\top B(y)\\rho(dy),\\qquad \\pi_z(s)\\in\\arg\\max_a F((s,a),z)^\\top z",
+    "notation": "F=開始ペアとzの表現、B=将来ペアの基底、ρ=参照確率、z=潜在タスク",
+    "explanation_ja": "自らが誘導する方策の予測を表す。",
+    "derivation": "24を共有基底で因子化し、方策を同じFで定義。",
+    "assumptions": "正確な等式にはM≪ρ。連続空間でのDirac項は測度として注意。",
+    "limitations": "測度と密度を区別。連続系で時刻0のDirac項が参照分布に対して特異になる場合がある。",
+    "learning_level": "Advanced",
+    "related_papers": [
+      "P-touati2021"
+    ],
+    "related_algorithms": [
+      "A11"
+    ],
+    "related_labs": [
+      "L05"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F25"
+  },
+  {
+    "formula_id": "F26",
+    "name": "FBの報酬埋め込みと最適性",
+    "latex": "z_r=\\int r(y)B(y)\\rho(dy),\\qquad Q_r^{\\pi_{z_r}}(x)=F(x,z_r)^\\top z_r=Q_r^*(x)",
+    "notation": "z_r=報酬のタスク埋め込み、Q*=最適行動価値",
+    "explanation_ja": "報酬を読み込んだ方策が、真の自分のQに対してgreedyになる。",
+    "derivation": "Q=∫r dMに25を代入し、自己greedyならBellman最適性。",
+    "assumptions": "25がz_rで厳密、有界報酬、積分の存在、greedy解が達成可能。",
+    "limitations": "積分の存在、対象zでの因子化と自己greedyが前提。",
+    "learning_level": "Advanced",
+    "related_papers": [
+      "P-touati2021"
+    ],
+    "related_algorithms": [
+      "A11"
+    ],
+    "related_labs": [
+      "L05"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F26"
+  },
+  {
+    "formula_id": "F27",
+    "name": "FB近似保証",
+    "latex": "\\sup_x\\mathbb E_{Y\\sim\\rho}|\\widehat m_{z_r}(x,Y)-m^{\\pi_{z_r}}(x,Y)|\\le\\epsilon\\Longrightarrow\\|V_r^*-V_r^{\\pi_{z_r}}\\|_\\infty\\le\\frac{3\\epsilon\\|r\\|_\\infty}{1-\\gamma}",
+    "notation": "m=dM/dρ、m̂=FᵀB、ε=全開始ペアでの密度L1誤差上界",
+    "explanation_ja": "価値保証は対象報酬と実行される方策に依存する。",
+    "derivation": "報酬で積分したQの一様誤差と、近似greedyによる残差を比較。",
+    "assumptions": "原著付録Theorem 8(1)。正の参照確率、密度が存在、有界報酬、z_rは正確。",
+    "limitations": "ρでの平均絶対密度誤差を各初期ペアで一様に制限。Qの誤差上界との混同を避ける。",
+    "learning_level": "Advanced",
+    "related_papers": [
+      "P-touati2021"
+    ],
+    "related_algorithms": [
+      "A11"
+    ],
+    "related_labs": [
+      "L05"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F27"
+  },
+  {
+    "formula_id": "F28",
+    "name": "FBとSFの変換",
+    "latex": "\\psi_B^\\pi(x)=\\int B(y)M^\\pi(x,dy),\\qquad \\psi_B^{\\pi_z}(x)=G_\\rho F(x,z),\\quad G_\\rho=\\mathbb E_\\rho[BB^\\top]",
+    "notation": "ψ_B=特徴BのSF、G_ρ=非中心化Gram行列、F=行動ペア起点の表現",
+    "explanation_ja": "直交正規化したBではFがその特徴のSFになる。",
+    "derivation": "25を積分しB Bᵀの期待値を取る。",
+    "assumptions": "有限二次モーメントと25。G_ρ=IならF=ψ_B。",
+    "limitations": "共通の参照分布と有限Gram行列。白色化なしでは一般にGρは単位行列にならない。",
+    "learning_level": "Advanced",
+    "related_papers": [
+      "P-barreto2017",
+      "P-touati2021"
+    ],
+    "related_algorithms": [
+      "A11"
+    ],
+    "related_labs": [
+      "L05"
+    ],
+    "source_locator": "Step 2 formula-reference.md#F28"
+  }
+]

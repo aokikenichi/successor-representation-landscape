@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fafbf9"><meta name="description" content="AI・強化学習・計算論的神経科学・認知科学を横断するサクセサ表象の研究ポータル。">
+<link rel="canonical" href="https://aokikenichi.github.io/successor-representation-landscape/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Successor Representation Research Landscape</title><link rel="icon" href="/successor-representation-landscape/assets/mark.svg">
+<link rel="stylesheet" href="/successor-representation-landscape/assets/katex/katex.min.css"><link rel="stylesheet" href="/successor-representation-landscape/assets/site.css">
+<script type="module" src="/successor-representation-landscape/assets/site.mjs"></script>
+<link rel="stylesheet" href="/successor-representation-landscape/assets/introduction/introduction.css"></head>
+<body data-base="/successor-representation-landscape/" data-mode="">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="/successor-representation-landscape/" aria-label="Successor Representation Research Landscape ホーム">
+<img src="/successor-representation-landscape/assets/mark.svg" alt="" width="33" height="33"><span>Research Landscape<small>Successor Representation</small></span></a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="main-nav" hidden>メニュー</button>
+<nav id="main-nav" aria-label="グローバルナビゲーション"><a href="/successor-representation-landscape/introduction/">学ぶ</a><a href="/successor-representation-landscape/research-map/">研究の全体像</a><a href="/successor-representation-landscape/mathematics-ai/">数理と脳</a><a href="/successor-representation-landscape/papers/">論文と根拠</a><a href="/successor-representation-landscape/labs/">実験</a></nav></div></header>
+<main id="main" tabindex="-1"><section class="hero"><div class="wrap hero-grid">
+  <div class="hero-copy"><p class="eyebrow">Research Landscape <span>Vol. 02</span></p>
+  <h1>Successor<br>Representation<span>Research Landscape</span></h1>
+  <p class="hero-question" lang="en">How do brains and machines<br class="wide-only"> represent the future?</p>
+  <p class="hero-translation">脳とAIは、未来をどのように表現するのか。</p>
+  <p class="hero-intro">出発点を一つ選ぶと、先にどこを通りそうかが見えてくる。サクセサ表象（SR）は、その見通しを「将来訪れる状態の割引付きの集計」として保存する考え方です。道と歩き方が同じなら、目的地の価値が変わっても、その見通しは使い回せます。</p>
+  <div class="actions"><a href="/successor-representation-landscape/introduction/" class="button primary">SRの基本を学ぶ</a><a href="/successor-representation-landscape/research-map/" class="button">研究マップを見る</a></div></div>
+  <figure class="motif" data-motif>
+  <div class="motif-top"><strong>Successor Matrix</strong><span>γ = 0.5</span></div>
+  <svg viewBox="0 0 380 112" role="img" aria-labelledby="home-diagram">
+    <title id="home-diagram">状態遷移 A → B → D、C → D、D → D</title>
+    <defs><marker id="home-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#176a68"/></marker></defs>
+    <g fill="none" stroke="#176a68" stroke-width="2" marker-end="url(#home-arrow)">
+      <path data-edge="0" d="M74 55H143"/><path data-edge="1" d="M196 53L282 57"/><path data-edge="2" d="M193 90L286 66"/><path data-edge="3" d="M328 46C374 -6 366 99 330 74"/>
+    </g>
+    <g class="motif-nodes"><g data-node="0"><circle cx="50" cy="55" r="21"/><text x="50" y="60" text-anchor="middle">A</text></g><g data-node="1"><circle cx="170" cy="52" r="21"/><text x="170" y="57" text-anchor="middle">B</text></g><g data-node="2"><circle cx="169" cy="90" r="21"/><text x="169" y="95" text-anchor="middle">C</text></g><g data-node="3"><circle cx="309" cy="58" r="21"/><text x="309" y="63" text-anchor="middle">D</text></g></g>
+  </svg>
+  <table class="motif-matrix"><caption class="sr-only">始点行と訪問先列の割引占有度</caption><thead><tr><th scope="col">始点</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th></tr></thead><tbody><tr data-source="0"><th scope="row">A</th><td style="--amount:0.5">1</td><td style="--amount:0.25">½</td><td style="--amount:0">0</td><td style="--amount:0.25">½</td></tr><tr data-source="1"><th scope="row">B</th><td style="--amount:0">0</td><td style="--amount:0.5">1</td><td style="--amount:0">0</td><td style="--amount:0.5">1</td></tr><tr data-source="2"><th scope="row">C</th><td style="--amount:0">0</td><td style="--amount:0">0</td><td style="--amount:0.5">1</td><td style="--amount:0.5">1</td></tr><tr data-source="3"><th scope="row">D</th><td style="--amount:0">0</td><td style="--amount:0">0</td><td style="--amount:0">0</td><td style="--amount:1">2</td></tr></tbody></table>
+  <div class="motif-controls" hidden aria-label="開始位置"><button type="button" data-start="0" aria-pressed="true">始点 A</button><button type="button" data-start="1" aria-pressed="false">始点 B</button><button type="button" data-start="2" aria-pressed="false">始点 C</button><button type="button" data-start="3" aria-pressed="false">始点 D</button></div>
+  <figcaption data-motif-caption>始点 A からの経路は A → B → D。時刻0を含む占有度は A=1、B=½、C=0、D=½。</figcaption>
+  </figure></div></section>
+  <div class="wrap">
+  <nav class="metrics" aria-label="収録データ"><a href="/successor-representation-landscape/papers/"><b>49</b><span>論文</span></a><a href="/successor-representation-landscape/research-map/"><b>7</b><span>研究領域</span></a><a href="/successor-representation-landscape/mathematics-ai/"><b>28</b><span>数式</span></a><a href="/successor-representation-landscape/evidence/"><b>15</b><span>Claim</span></a><a href="/successor-representation-landscape/labs/"><b>5</b><span>Labs</span></a></nav>
+  <section class="home-intro-panel" aria-labelledby="home-intro"><div class="reading">
+  <h2 id="home-intro">そもそもSuccessor Representationとは？</h2>
+  <p><strong>未来を覚えるという、もう一つの知能のかたち。</strong></p>
+<p>知能は、過去の経験から何を覚えるのでしょうか。</p>
+<p>ある行動がどれだけ得だったかを覚える方法があります。世界の仕組みを覚え、必要なときに未来を計算する方法もあります。</p>
+<p>Successor Representation（サクセサ表象、SR）は、そのどちらとも異なる発想を持ちます。</p>
+<p>現在の状態から、ある行動方針に従ったとき、未来にどの状態をどれくらい訪れるか。その予測を表現として保持します。</p>
+<p>未来の訪問構造と報酬を分けておくことで、報酬が変わったときにも、学習済みの予測を再利用して価値を計算できます。</p>
+<p>この考え方は、AIにおける転移学習やZero-shot RLへ発展するとともに、海馬の認知地図や人間の意思決定を説明する計算仮説として研究されています。</p>
+<p>脳とAIは、未来をどのように表現するのでしょうか。</p>
+
+  <div class="actions">
+    <a href="/successor-representation-landscape/introduction/#what-is-sr" class="button primary">SRを30秒で理解する</a>
+    <a href="/successor-representation-landscape/introduction/#predictive-map" class="button">図解で理論を学ぶ</a>
+    <a href="/successor-representation-landscape/labs/l01/" class="button">自分で操作してみる</a>
+  </div></div></section>
+  <section class="section-block"><h2>二つの研究軸</h2><div class="axis-grid"><article class="card ai"><h3><a href="/successor-representation-landscape/mathematics-ai/">Mathematics &amp; AI</a></h3><p><strong>AIは、未来の何を保存すると学習や計画を再利用できるか。</strong> 1993年の割引占有から、サクセサ特徴、一般化方策改善、グラフの固有方向、報酬を後から指定するzero-shot RLへ。 <a href="/successor-representation-landscape/mathematics-ai/">数理・AIを読む</a></p>
+</article><article class="card brain"><h3><a href="/successor-representation-landscape/brain-mind/">Brain &amp; Mind</a></h3><p><strong>人や動物は、構造の変化にどう気づき、行動を変えるか。</strong> 認知地図の研究、報酬を変更する行動実験、神経活動に現れる予測パターンをたどります。 <a href="/successor-representation-landscape/brain-mind/">脳と認知を読む</a></p>
+</article></div></section>
+  <section class="section-block"><h2>研究領域</h2><div class="card-grid"><article class="card "><h3><a href="/successor-representation-landscape/papers/?cat=C01">数理・強化学習の基礎</a></h3><p>将来の「訪れやすさ」をどう計算するか</p></article><article class="card "><h3><a href="/successor-representation-landscape/papers/?cat=C02">転移学習・汎化</a></h3><p>報酬が変わっても、どの経験を使えるか</p></article><article class="card "><h3><a href="/successor-representation-landscape/papers/?cat=C03">神経科学</a></h3><p>予測に沿って神経活動の幾何は変わるか</p></article><article class="card "><h3><a href="/successor-representation-landscape/papers/?cat=C04">認知・意思決定</a></h3><p>実際に出発せずに経路を選び直せるか</p></article><article class="card "><h3><a href="/successor-representation-landscape/papers/?cat=C05">グラフ・スペクトル解析・時間抽象化</a></h3><p>グラフの遅い変化を学習に生かせるか</p></article><article class="card "><h3><a href="/successor-representation-landscape/papers/?cat=C06">Zero-shot・教師なし・Generalist RL</a></h3><p>報酬を知らずに、どこまで準備できるか</p></article><article class="card "><h3><a href="/successor-representation-landscape/papers/?cat=C07">応用・他領域との統合</a></h3><p>潜在予測やロボット制御との接点はどこか</p></article></div></section>
+  <section class="section-block"><h2>研究史</h2><article class="reading"><p>Dayanの1993年論文は、TD学習のために「同じ先へ向かう状態は似ている」という見方を数理化しました。2017年前後には、転移学習、人間の再評価、海馬の予測地図にそれぞれ展開。2020年代には予測の時間尺度、学習則、再利用に必要な条件が個別に検証されています。 <a href="/successor-representation-landscape/timeline/">研究史</a></p>
+<p><a href="/successor-representation-landscape/timeline/">4トラックの年表を開く</a></p></article></section>
+  <section class="section-block"><h2>関心に合わせて読む</h2><div class="card-grid"><article class="card "><h3><a href="/successor-representation-landscape/introduction/">SRを初めて知った</a></h3><p>経路図の読み方</p></article><article class="card "><h3><a href="/successor-representation-landscape/mathematics-ai/">強化学習の技術者</a></h3><p>MDP、Bellman方程式、方策評価</p></article><article class="card "><h3><a href="/successor-representation-landscape/research-map/">グラフデータサイエンスの経験者</a></h3><p>ランダムウォーク、固有値・固有ベクトル</p></article><article class="card "><h3><a href="/successor-representation-landscape/introduction/">世界モデル・JEPAに関心がある</a></h3><p>潜在表現、予測の目的関数の概略</p></article><article class="card "><h3><a href="/successor-representation-landscape/brain-mind/">計算論的神経科学に関心がある</a></h3><p>認知地図とfMRI・電気生理の違い</p></article></div><p><a href="/successor-representation-landscape/reading-guide/">読書ガイドと入門論文</a></p></section>
+  <section class="section-block"><h2>原著特集</h2><article class="card featured-card"><h3><a href="/successor-representation-landscape/featured-paper/momennejad-2017/">Momennejad et al. (2017)</a></h3><p>The successor representation in human reinforcement learning</p><p>報酬と遷移が変わったとき、人は経路を選び直せるか。</p></article></section>
+  <section class="series-link"><p>シリーズ第1弾では、潜在表現を用いた世界の予測を扱います。</p><a href="https://aokikenichi.github.io/jepa-research-landscape/">JEPA Research Landscape</a></section>
+  </div></main>
+<footer class="site-footer"><div class="wrap footer-row"><strong>Research Landscape <span>Vol. 02</span></strong>
+<nav aria-label="フッター"><a href="/successor-representation-landscape/about/">About &amp; Data</a><a href="/successor-representation-landscape/about/#glossary">用語集</a><a href="https://aokikenichi.github.io/jepa-research-landscape/">JEPA Research Landscape</a></nav></div></footer>
+</body></html>

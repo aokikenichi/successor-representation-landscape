@@ -1,0 +1,411 @@
+[
+  {
+    "evidence_id": "EV01",
+    "evidence_type": "E01",
+    "paper_id": "P-dayan1993",
+    "research_method": "有限Markov過程の導出",
+    "participants_or_species": "—",
+    "sample_size": null,
+    "result": "未来状態の期待占有を状態表現として使える。 F03–F05では割引・時刻0包含の統一規約。",
+    "directness": "Direct",
+    "limitations": "原著§3は非割引の非終端ブロックも扱う。",
+    "source_locator": "§§2–4",
+    "verification_status": "Verified",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV02",
+    "evidence_type": "E01",
+    "paper_id": "P-barreto2017",
+    "research_method": "性能限界の証明",
+    "participants_or_species": "—",
+    "sample_size": null,
+    "result": "候補Qの一様誤差に対する性能下限。共有遷移核のSF転移には報酬近接度の項が加わる。",
+    "directness": "Direct",
+    "limitations": "定理1の対象Qと定理2の源タスク条件を区別。",
+    "source_locator": "§§4.1–4.2 Theorems 1–2",
+    "verification_status": "Verified",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV03",
+    "evidence_type": "E01",
+    "paper_id": "P-touati2021",
+    "research_method": "測度分解と最適性定理",
+    "participants_or_species": "—",
+    "sample_size": null,
+    "result": "報酬埋め込みで自己greedyなQはBellman最適性を満たす。",
+    "directness": "Direct",
+    "limitations": "測度分解・積分可能性・自己整合条件が必要。",
+    "source_locator": "Definition 1, Theorem 2; Appendix Theorem 8",
+    "verification_status": "Verified",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV04",
+    "evidence_type": "E03",
+    "paper_id": "P-momennejad2017",
+    "research_method": "受動系列・選好変化",
+    "participants_or_species": "ヒト",
+    "sample_size": 58,
+    "result": "報酬 .5199、遷移 .4503、対照 .0310。報酬対遷移の補正後 p=.016。",
+    "directness": "Direct",
+    "limitations": "連続スコア。課題学習基準を通過した標本。",
+    "source_locator": "PDF pp.5–6, 13, 27–28 / Figs.3–4",
+    "verification_status": "Verified",
+    "replication_units": [
+      "Momennejad2017:Exp1"
+    ]
+  },
+  {
+    "evidence_id": "EV05",
+    "evidence_type": "E03",
+    "paper_id": "P-momennejad2017",
+    "research_method": "能動系列・選択変更",
+    "participants_or_species": "ヒト",
+    "sample_size": 88,
+    "result": "報酬 .6591、遷移 .4659、方策 .5000、対照 .0795。報酬対遷移 p=.0034、報酬対方策 p=.0043。",
+    "directness": "Direct",
+    "limitations": "単一プローブでの選択。参加者除外、課題限定。",
+    "source_locator": "PDF pp.8–9, 16–17, 30–31 / Figs.6–7",
+    "verification_status": "Verified",
+    "replication_units": [
+      "Momennejad2017:Exp2"
+    ]
+  },
+  {
+    "evidence_id": "EV06",
+    "evidence_type": "E02",
+    "paper_id": "P-momennejad2017",
+    "research_method": "参加者を一人ずつ除外する交差検証",
+    "participants_or_species": "ヒト行動セット Exp 1・2",
+    "sample_size": null,
+    "result": "比較した候補の中ではSR–MB混合モデルが条件差をよく捉えた。",
+    "directness": "Indirect",
+    "limitations": "解析対象はEV04・EV05と同じ。独立標本を追加しない。",
+    "source_locator": "PDF pp.6–7, 9, 16, 19 / Figs.5,8",
+    "verification_status": "Verified",
+    "replication_units": [
+      "Momennejad2017:Exp1",
+      "Momennejad2017:Exp2"
+    ]
+  },
+  {
+    "evidence_id": "EV07",
+    "evidence_type": "E02",
+    "paper_id": "P-stachenfeld2017",
+    "research_method": "計算モデル・計算地図",
+    "participants_or_species": "計算モデル",
+    "sample_size": null,
+    "result": "遷移に依存する場所野とスペクトル基底によるグリッド様構造を提示。",
+    "directness": "Indirect",
+    "limitations": "生体の実装を直接計測する研究デザインではない。訂正あり。",
+    "source_locator": "モデル結果・Fig.1–4、Author Correction",
+    "verification_status": "Partial",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV08",
+    "evidence_type": "E05",
+    "paper_id": "P-okeefe1971",
+    "research_method": "単一ユニット記録",
+    "participants_or_species": "自由行動ラット",
+    "sample_size": null,
+    "result": "海馬活動の空間的な選択性を報告。",
+    "directness": "Indirect",
+    "limitations": "認知地図の神経科学的背景。SR導入より前。",
+    "source_locator": "原著の書誌・掲載版",
+    "verification_status": "Partial",
+    "replication_units": [
+      "okeefe1971"
+    ]
+  },
+  {
+    "evidence_id": "EV09",
+    "evidence_type": "E05",
+    "paper_id": "P-hafting2005",
+    "research_method": "単一ユニット記録",
+    "participants_or_species": "ラット",
+    "sample_size": null,
+    "result": "内嗅皮質の格子状発火を報告。",
+    "directness": "Indirect",
+    "limitations": "観察される周期性と生成機構は別。",
+    "source_locator": "Abstract・Figs.1–2",
+    "verification_status": "Partial",
+    "replication_units": [
+      "hafting2005"
+    ]
+  },
+  {
+    "evidence_id": "EV10",
+    "evidence_type": "E04",
+    "paper_id": "P-garvert2017",
+    "research_method": "fMRI順応・抽象グラフ学習",
+    "participants_or_species": "ヒト",
+    "sample_size": null,
+    "result": "海馬・内嗅皮質系の応答が抽象グラフの関係距離、複数ステップ予測と整合。",
+    "directness": "Indirect",
+    "limitations": "fMRI順応とモデル比較からの推論。",
+    "source_locator": "Results「Neural representation of a relational map」・Abstract",
+    "verification_status": "Partial",
+    "replication_units": [
+      "garvert2017"
+    ]
+  },
+  {
+    "evidence_id": "EV11",
+    "evidence_type": "E04",
+    "paper_id": "P-schapiro2013",
+    "research_method": "fMRIと多変量パターン解析",
+    "participants_or_species": "ヒト",
+    "sample_size": null,
+    "result": "局所の遷移確率が一様でもコミュニティ構造を表現した。",
+    "directness": "Indirect",
+    "limitations": "複数のグラフ・文脈モデルで説明可能。",
+    "source_locator": "Abstract・Results",
+    "verification_status": "Partial",
+    "replication_units": [
+      "schapiro2013"
+    ]
+  },
+  {
+    "evidence_id": "EV12",
+    "evidence_type": "E04",
+    "paper_id": "P-ekman2023",
+    "research_method": "fMRI／系列の部分提示",
+    "participants_or_species": "ヒト",
+    "sample_size": null,
+    "result": "視覚皮質・海馬で未来方向と系列距離に関連する先行活性を報告。",
+    "directness": "Direct",
+    "limitations": "信号の性質を測定。アルゴリズム同定は別。",
+    "source_locator": "Abstract・Results、系列省略試行",
+    "verification_status": "Partial",
+    "replication_units": [
+      "ekman2023"
+    ]
+  },
+  {
+    "evidence_id": "EV13",
+    "evidence_type": "E05",
+    "paper_id": "P-hippotemporal2024",
+    "research_method": "ヒト頭蓋内単一ニューロン記録",
+    "participants_or_species": "ヒト（臨床上の電極留置）",
+    "sample_size": null,
+    "result": "系列経験に伴うニューロン表象の変化と経験後のリプレイを報告。",
+    "directness": "Direct",
+    "limitations": "臨床標本。再活性化の観察に基づく。",
+    "source_locator": "Abstract・Results",
+    "verification_status": "Partial",
+    "replication_units": [
+      "hippotemporal2024"
+    ]
+  },
+  {
+    "evidence_id": "EV14",
+    "evidence_type": "E04",
+    "paper_id": "P-brunec2022",
+    "research_method": "fMRI・予測時間尺度の推定",
+    "participants_or_species": "ヒト",
+    "sample_size": null,
+    "result": "海馬・前頭前領域で異なる予測時間尺度に整合する活動パターンを報告。",
+    "directness": "Indirect",
+    "limitations": "推定尺度。単一細胞の時定数を測っていない。",
+    "source_locator": "Abstract、The Journal of Neuroscience 42",
+    "verification_status": "Partial",
+    "replication_units": [
+      "brunec2022"
+    ]
+  },
+  {
+    "evidence_id": "EV15",
+    "evidence_type": "E03",
+    "paper_id": "P-kahn2025",
+    "research_method": "グラフ系列・反応時間モデル",
+    "participants_or_species": "ヒト",
+    "sample_size": null,
+    "result": "単純なTD(0)に比べて適格度トレースを支持する反応時間パターン。recencyも考慮。",
+    "directness": "Direct",
+    "limitations": "bootstrap効果の負の結果には検出力の制約。",
+    "source_locator": "Results Fig.4, Discussion",
+    "verification_status": "Verified",
+    "replication_units": [
+      "kahn2025"
+    ]
+  },
+  {
+    "evidence_id": "EV16",
+    "evidence_type": "E04",
+    "paper_id": "P-wittkuhn2025",
+    "research_method": "fMRI・休止中のリプレイ解析",
+    "participants_or_species": "ヒト",
+    "sample_size": null,
+    "result": "視覚皮質のリプレイと暗黙のSR型学習の指標が関連。",
+    "directness": "Direct",
+    "limitations": "関連の観察。妨害や刺激で必要性を試験していない。",
+    "source_locator": "Abstract・Results",
+    "verification_status": "Partial",
+    "replication_units": [
+      "wittkuhn2025"
+    ]
+  },
+  {
+    "evidence_id": "EV17",
+    "evidence_type": "E01",
+    "paper_id": "P-gershman2012",
+    "research_method": "Temporal Context Modelとの比較",
+    "participants_or_species": "—",
+    "sample_size": null,
+    "result": "指定の表象・更新条件でSRとの数理関係を導く。",
+    "directness": "Direct",
+    "limitations": "個別の規約で成立。記憶モデル全体の等価性は別。",
+    "source_locator": "Abstract・モデル導出",
+    "verification_status": "Partial",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV18",
+    "evidence_type": "E02",
+    "paper_id": "P-russek2017",
+    "research_method": "更新則・再評価のシミュレーション",
+    "participants_or_species": "計算モデル",
+    "sample_size": null,
+    "result": "SR-TD、SR-MB、SR-Dynaで再評価パターンが異なる。",
+    "directness": "Direct",
+    "limitations": "各手法の情報・再生経験に依存。神経回路測定ではない。",
+    "source_locator": "Algorithms 1–3、Results",
+    "verification_status": "Verified",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV19",
+    "evidence_type": "E02",
+    "paper_id": "P-neuralrules2023",
+    "research_method": "再帰ネットワーク・局所学習則",
+    "participants_or_species": "計算モデル",
+    "sample_size": null,
+    "result": "ゲインを変更した回路で予測範囲を調整できる。",
+    "directness": "Indirect",
+    "limitations": "回路モデルの実現可能性。生体での必要性は未検証。",
+    "source_locator": "Abstract・モデル結果",
+    "verification_status": "Partial",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV20",
+    "evidence_type": "E07",
+    "paper_id": "P-gardner2018",
+    "research_method": "理論・実験文献のレビュー",
+    "participants_or_species": "—",
+    "sample_size": null,
+    "result": "報酬以外の予測誤差信号をドーパミンが担いうる可能性を整理。",
+    "directness": "Contextual",
+    "limitations": "SRの各成分誤差を一つずつ直接測った結果は提示していない。",
+    "source_locator": "Abstract・Discussion",
+    "verification_status": "Partial",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV21",
+    "evidence_type": "E03",
+    "paper_id": "P-abstractmodels2025",
+    "research_method": "能動選択・ブロック内条件操作",
+    "participants_or_species": "ヒト",
+    "sample_size": null,
+    "result": "将来の占有構造が安定した条件で、SR型の成分への依存が増えると推定。",
+    "directness": "Direct",
+    "limitations": "モデル特定と課題への依存。",
+    "source_locator": "Figs.2–4、Results",
+    "verification_status": "Verified",
+    "replication_units": [
+      "abstractmodels2025"
+    ]
+  },
+  {
+    "evidence_id": "EV22",
+    "evidence_type": "E02",
+    "paper_id": "P-replaycomp2025",
+    "research_method": "構成的地図モデル・既存記録の再解析",
+    "participants_or_species": "計算モデル・動物記録",
+    "sample_size": null,
+    "result": "再利用可能な地図構成要素によるリプレイパターンを提案。",
+    "directness": "Indirect",
+    "limitations": "再解析の標本。独立なSR特異的な因果証拠に数えない。",
+    "source_locator": "Results「Model of hippocampal compositions」",
+    "verification_status": "Partial",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV23",
+    "evidence_type": "E05",
+    "paper_id": "P-subiculum2026",
+    "research_method": "細胞活動の記録・モデル比較",
+    "participants_or_species": "げっ歯類",
+    "sample_size": null,
+    "result": "海馬台の空間符号の性質を予測地図モデルから検討。",
+    "directness": "Direct",
+    "limitations": "単一研究の記録・比較。予測地図モデルの一般化に追試が必要。",
+    "source_locator": "Abstract・Results",
+    "verification_status": "Partial",
+    "replication_units": [
+      "subiculum2026"
+    ]
+  },
+  {
+    "evidence_id": "EV24",
+    "evidence_type": "E02",
+    "paper_id": "P-lecun2022",
+    "research_method": "アーキテクチャの構想",
+    "participants_or_species": "—",
+    "sample_size": null,
+    "result": "JEPAは潜在表現における予測を提案する。",
+    "directness": "Contextual",
+    "limitations": "構想文書。SRとの連携実験や数理的同値の提示はない。",
+    "source_locator": "JEPAの設計節",
+    "verification_status": "Partial",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV25",
+    "evidence_type": "E07",
+    "paper_id": "P-momennejad2020",
+    "research_method": "予測表象・記憶・一般化のレビュー",
+    "participants_or_species": "—",
+    "sample_size": null,
+    "result": "リプレイと再利用可能な関係構造を結びつける仮説を整理。",
+    "directness": "Contextual",
+    "limitations": "介入や独立な実験サンプルを追加しない。",
+    "source_locator": "Abstract・統合議論",
+    "verification_status": "Partial",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV26",
+    "evidence_type": "E07",
+    "paper_id": "P-carvalho2024",
+    "research_method": "AI・生物の予測表象の総説",
+    "participants_or_species": "—",
+    "sample_size": null,
+    "result": "目的・形式の異なる予測表象を一つの枠組みで比較。",
+    "directness": "Contextual",
+    "limitations": "総説。個々の因果仮説の直接証拠は別の実験が必要。",
+    "source_locator": "Abstract・総説の分類",
+    "verification_status": "Partial",
+    "replication_units": []
+  },
+  {
+    "evidence_id": "EV27",
+    "evidence_type": "E03",
+    "paper_id": "P-tolman1948",
+    "research_method": "迷路行動の報告・理論的総括",
+    "participants_or_species": "ラット",
+    "sample_size": null,
+    "result": "環境の内部的な関係構造を使う説明を提案。",
+    "directness": "Contextual",
+    "limitations": "歴史的背景。SRの数理的検証ではない。",
+    "source_locator": "原著・Abstract",
+    "verification_status": "Partial",
+    "replication_units": [
+      "tolman1948"
+    ]
+  }
+]

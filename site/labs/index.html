@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fafbf9"><meta name="description" content="AI・強化学習・計算論的神経科学・認知科学を横断するサクセサ表象の研究ポータル。">
+<link rel="canonical" href="https://aokikenichi.github.io/successor-representation-landscape/labs/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Interactive Lab | Successor Representation Research Landscape</title><link rel="icon" href="/successor-representation-landscape/assets/mark.svg">
+<link rel="stylesheet" href="/successor-representation-landscape/assets/katex/katex.min.css"><link rel="stylesheet" href="/successor-representation-landscape/assets/site.css">
+<script type="module" src="/successor-representation-landscape/assets/site.mjs"></script></head>
+<body data-base="/successor-representation-landscape/" data-mode="">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="/successor-representation-landscape/" aria-label="Successor Representation Research Landscape ホーム">
+<img src="/successor-representation-landscape/assets/mark.svg" alt="" width="33" height="33"><span>Research Landscape<small>Successor Representation</small></span></a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="main-nav" hidden>メニュー</button>
+<nav id="main-nav" aria-label="グローバルナビゲーション"><a href="/successor-representation-landscape/introduction/">学ぶ</a><a href="/successor-representation-landscape/research-map/">研究の全体像</a><a href="/successor-representation-landscape/mathematics-ai/">数理と脳</a><a href="/successor-representation-landscape/papers/">論文と根拠</a><a href="/successor-representation-landscape/labs/" aria-current="page">実験</a></nav></div></header>
+<main id="main" tabindex="-1"><div class="wrap page-wrap"><article class="reading"><h1>Interactive Lab</h1>
+<p>式の意味を確かめる5つの数値教材です。どの情報が経験済みで、何が後から変わるかを画面上で確認できます。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表"><table><thead>
+<tr>
+<th>教材</th>
+<th>まず試すこと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/successor-representation-landscape/labs/l01/">01 Successor Matrix Explorer</a></td>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\gamma=0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0556em;">γ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> と0.9を切り替え、報酬と行列の変化を比べる</td>
+</tr>
+<tr>
+<td><a href="/successor-representation-landscape/labs/l02/">02 Revaluation Lab</a></td>
+<td>報酬・遷移・方策の変更で、未再訪のStartで何を選ぶか比べる</td>
+</tr>
+<tr>
+<td><a href="/successor-representation-landscape/labs/l03/">03 Predictive Map &amp; Spectral Explorer</a></td>
+<td>同じ始点で壁を切り替え、対岸の占有と固有モードを比べる</td>
+</tr>
+<tr>
+<td><a href="/successor-representation-landscape/labs/l04/">04 Successor Features &amp; Transfer</a></td>
+<td>源方策を2本から3本に増やし、Startの性能差を調べる</td>
+</tr>
+<tr>
+<td><a href="/successor-representation-landscape/labs/l05/">05 Forward–Backward &amp; Zero-Shot</a></td>
+<td>全ランクから低ランクへ、次に参照分布からCの支持を取り除く</td>
+</tr>
+</tbody>
+</table></div>
+<p>数値は有限環境の計算です。Lab 01では厳密解と標本推定の表示を分け、Lab 02には行動実験の集計を出典付きで添えます。Lab 03のヒートマップは計算上の占有、Lab 05の係数は既知の小さなMDPから作った参照値です。</p>
+</article><div class="card-grid"><article class="card "><h3><a href="/successor-representation-landscape/labs/l01/">Successor Matrix Explorer</a></h3><p><a href="/successor-representation-landscape/mathematics-ai/#F01">F01</a> · <a href="/successor-representation-landscape/mathematics-ai/#F02">F02</a> · <a href="/successor-representation-landscape/mathematics-ai/#F03">F03</a></p></article><article class="card "><h3><a href="/successor-representation-landscape/labs/l02/">Revaluation Lab</a></h3><p><a href="/successor-representation-landscape/mathematics-ai/#F03">F03</a> · <a href="/successor-representation-landscape/mathematics-ai/#F04">F04</a> · <a href="/successor-representation-landscape/mathematics-ai/#F08">F08</a></p></article><article class="card "><h3><a href="/successor-representation-landscape/labs/l03/">Predictive Map &amp; Spectral Explorer</a></h3><p><a href="/successor-representation-landscape/mathematics-ai/#F03">F03</a> · <a href="/successor-representation-landscape/mathematics-ai/#F05">F05</a> · <a href="/successor-representation-landscape/mathematics-ai/#F07">F07</a></p></article><article class="card "><h3><a href="/successor-representation-landscape/labs/l04/">Successor Features &amp; Transfer</a></h3><p><a href="/successor-representation-landscape/mathematics-ai/#F13">F13</a> · <a href="/successor-representation-landscape/mathematics-ai/#F14">F14</a> · <a href="/successor-representation-landscape/mathematics-ai/#F15">F15</a></p></article><article class="card "><h3><a href="/successor-representation-landscape/labs/l05/">Forward–Backward &amp; Zero-Shot</a></h3><p><a href="/successor-representation-landscape/mathematics-ai/#F13">F13</a> · <a href="/successor-representation-landscape/mathematics-ai/#F24">F24</a> · <a href="/successor-representation-landscape/mathematics-ai/#F25">F25</a></p></article></div></div></main>
+<footer class="site-footer"><div class="wrap footer-row"><strong>Research Landscape <span>Vol. 02</span></strong>
+<nav aria-label="フッター"><a href="/successor-representation-landscape/about/">About &amp; Data</a><a href="/successor-representation-landscape/about/#glossary">用語集</a><a href="https://aokikenichi.github.io/jepa-research-landscape/">JEPA Research Landscape</a></nav></div></footer>
+</body></html>

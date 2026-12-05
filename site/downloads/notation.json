@@ -1,0 +1,67 @@
+[
+  {
+    "symbol": "P^\\pi",
+    "meaning_ja": "固定方策が誘導する1ステップ遷移",
+    "convention": "行は始点、列は次状態"
+  },
+  {
+    "symbol": "K^\\pi",
+    "meaning_ja": "状態・行動ペアの遷移",
+    "convention": "初期の行動は指定、次から方策"
+  },
+  {
+    "symbol": "M^\\pi",
+    "meaning_ja": "割引占有行列・測度",
+    "convention": "時刻0を含む"
+  },
+  {
+    "symbol": "N^\\pi",
+    "meaning_ja": "次時刻を指数0とする占有行列",
+    "convention": "F06"
+  },
+  {
+    "symbol": "\\gamma",
+    "meaning_ja": "割引率",
+    "convention": "基本は0以上1未満。非割引吸収はF12"
+  },
+  {
+    "symbol": "r^\\pi,\\bar r",
+    "meaning_ja": "即時報酬を状態・ペアで平均",
+    "convention": "列ベクトル"
+  },
+  {
+    "symbol": "V^\\pi,Q^\\pi",
+    "meaning_ja": "方策の状態価値・行動価値",
+    "convention": "星印は最適値"
+  },
+  {
+    "symbol": "\\phi,\\psi^\\pi",
+    "meaning_ja": "即時特徴・累積特徴",
+    "convention": "理論上は列ベクトル"
+  },
+  {
+    "symbol": "w",
+    "meaning_ja": "報酬重み",
+    "convention": "USFAの方策記述と別"
+  },
+  {
+    "symbol": "\\rho",
+    "meaning_ja": "FBの参照分布",
+    "convention": "行列表示では未来ペアの列に掛ける"
+  },
+  {
+    "symbol": "F,B,z_r",
+    "meaning_ja": "FBのforward、backward、報酬埋め込み",
+    "convention": "共有Bとタスク条件付きF"
+  },
+  {
+    "symbol": "W,D,L",
+    "meaning_ja": "辺重み、次数、Laplacian",
+    "convention": "正規化規約を併記"
+  },
+  {
+    "symbol": "\\epsilon",
+    "meaning_ja": "誤差上界",
+    "convention": "GPIのQ一様誤差とFBの密度誤差を別々に定義"
+  }
+]

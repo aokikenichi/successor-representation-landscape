@@ -1,0 +1,86 @@
+[
+  {
+    "term_id": "successor-representation",
+    "label_ja": "サクセサ表象",
+    "definition_ja": "固定方策に従ったとき、現在を含む各状態の将来の訪れやすさを割引付きで表す。",
+    "formula_id": "F03"
+  },
+  {
+    "term_id": "policy",
+    "label_ja": "方策",
+    "definition_ja": "各状態で選ぶ行動の確率を定める規則。",
+    "formula_id": "F01"
+  },
+  {
+    "term_id": "discount",
+    "label_ja": "割引率",
+    "definition_ja": "先の時刻ほど重みを小さくする係数。",
+    "formula_id": "F03"
+  },
+  {
+    "term_id": "markov",
+    "label_ja": "Markov性",
+    "definition_ja": "次の状態を予測するのに現在の状態と行動が十分という仮定。",
+    "formula_id": "F01"
+  },
+  {
+    "term_id": "resolvent",
+    "label_ja": "レゾルベント",
+    "definition_ja": "I−γPの逆。割引した全ステップ遷移を足したもの。",
+    "formula_id": "F05"
+  },
+  {
+    "term_id": "revaluation",
+    "label_ja": "再評価",
+    "definition_ja": "学習後の局所的な変更が、未再訪の開始状態にどこまで反映されるか。",
+    "formula_id": "F08"
+  },
+  {
+    "term_id": "successor-features",
+    "label_ja": "サクセサ特徴",
+    "definition_ja": "状態回数を数える代わりに、将来遭遇する特徴を割引付きで累積する。",
+    "formula_id": "F15"
+  },
+  {
+    "term_id": "gpi",
+    "label_ja": "一般化方策改善",
+    "definition_ja": "各状態・行動で候補方策の評価を比べ、新しい方策を選ぶ。",
+    "formula_id": "F18"
+  },
+  {
+    "term_id": "eigenoption",
+    "label_ja": "固有オプション",
+    "definition_ja": "固有方向の増分を使って作る終了条件付きの行動方策。",
+    "formula_id": "F23"
+  },
+  {
+    "term_id": "fb",
+    "label_ja": "Forward–Backward表現",
+    "definition_ja": "長期占有測度を方策で条件づけたFと共有Bに分ける。",
+    "formula_id": "F25"
+  },
+  {
+    "term_id": "cognitive-map",
+    "label_ja": "認知地図",
+    "definition_ja": "環境や概念の関係を保ち、既知の経験を新しい判断に使う内部表象。",
+    "formula_id": null
+  },
+  {
+    "term_id": "replay",
+    "label_ja": "リプレイ",
+    "definition_ja": "経験した系列などに似た活動や表象の再活性化。研究によって測定法が異なる。",
+    "formula_id": null
+  },
+  {
+    "term_id": "model-free",
+    "label_ja": "モデルフリー",
+    "definition_ja": "明示的な遷移モデルによる計画をせず、経験から価値などを学習する。",
+    "formula_id": null
+  },
+  {
+    "term_id": "model-based",
+    "label_ja": "モデルベース",
+    "definition_ja": "遷移と報酬のモデルを用いて候補の価値・行動を計算する。",
+    "formula_id": null
+  }
+]

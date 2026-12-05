@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fafbf9"><meta name="description" content="AI・強化学習・計算論的神経科学・認知科学を横断するサクセサ表象の研究ポータル。">
+<link rel="canonical" href="https://aokikenichi.github.io/successor-representation-landscape/featured-paper/momennejad-2017/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Momennejad 2017 | Successor Representation Research Landscape</title><link rel="icon" href="/successor-representation-landscape/assets/mark.svg">
+<link rel="stylesheet" href="/successor-representation-landscape/assets/katex/katex.min.css"><link rel="stylesheet" href="/successor-representation-landscape/assets/site.css">
+<script type="module" src="/successor-representation-landscape/assets/site.mjs"></script></head>
+<body data-base="/successor-representation-landscape/" data-mode="">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="/successor-representation-landscape/" aria-label="Successor Representation Research Landscape ホーム">
+<img src="/successor-representation-landscape/assets/mark.svg" alt="" width="33" height="33"><span>Research Landscape<small>Successor Representation</small></span></a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="main-nav" hidden>メニュー</button>
+<nav id="main-nav" aria-label="グローバルナビゲーション"><a href="/successor-representation-landscape/introduction/">学ぶ</a><a href="/successor-representation-landscape/research-map/">研究の全体像</a><a href="/successor-representation-landscape/mathematics-ai/" class="active">数理と脳</a><a href="/successor-representation-landscape/papers/">論文と根拠</a><a href="/successor-representation-landscape/labs/">実験</a></nav></div><nav class="subnav wrap" aria-label="関連ページ"><a href="/successor-representation-landscape/mathematics-ai/">数理とAI</a><a href="/successor-representation-landscape/brain-mind/">脳と認知</a><a href="/successor-representation-landscape/featured-paper/momennejad-2017/" aria-current="page">原著特集</a><a href="/successor-representation-landscape/mathematics-ai/conditions/">数式の成立条件</a><a href="/successor-representation-landscape/brain-mind/competing-models/">競合理論の比較</a></nav></header>
+<main id="main" tabindex="-1"><div class="wrap page-wrap"><article class="reading"><h1>Momennejad et al. (2017) — 人はいつ経路を選び直せるか</h1>
+<p>新しい価値を知ったとき、人は出発地点を再訪しなくても選好を変えられます。では、途中の接続や、途中で選ぶ行動が変わったときはどうでしょうか。Momennejadらは、局所的な変更が未再訪の出発点まで伝わるかを二つの行動課題で測りました。</p>
+<p><strong>原著</strong>。Ida Momennejad, Evan M. Russek, Jin H. Cheong, Matthew M. Botvinick, Nathaniel D. Daw, Samuel J. Gershman. <em>Nature Human Behaviour</em> 1(9), 680–692, 2017. 図番号は添付著者原稿のFigure 1〜8と同じです。 <a href="https://www.nature.com/articles/s41562-017-0180-8">出版社版</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/">著者原稿</a> · <a href="/successor-representation-landscape/papers/P-momennejad2017/">論文カード</a></p>
+<h2>問いとモデルの予測</h2>
+<p>学習した価値を直接保存するモデルフリー（MF）の比較モデルは、出発点の経験がないため、局所変更を出発点に反映しにくくなります。一歩の遷移と報酬を記憶するモデルベース（MB）は、新しい情報を覚えていれば、報酬変更でも遷移変更でも値を計算し直せます。固定したSRは、既に予測している訪問先の報酬を置き換えられます。予測していなかった訪問先が新たに現れると、占有の再構成が必要です。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表"><table><thead>
+<tr>
+<th>操作</th>
+<th>Phase 2で変えるもの</th>
+<th>固定SRで鍵になる点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reward Revaluation</td>
+<td>予測していた終端の報酬</td>
+<td>既存の占有行に新しい報酬を掛ける</td>
+</tr>
+<tr>
+<td>Transition Revaluation</td>
+<td>中間状態から先の接続・行動の利用可能性</td>
+<td>起点の占有予測が変わる</td>
+</tr>
+<tr>
+<td>Policy Revaluation</td>
+<td>以前選ばなかった下流の終端の報酬</td>
+<td>接続を固定しても途中で選ぶ行動が変わる</td>
+</tr>
+<tr>
+<td>Control</td>
+<td>実験1では変更なし。実験2は最高報酬をさらに増額</td>
+<td>いずれも出発点の最適選択を維持</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="figure-panel">
+<figcaption><strong>局所の変化が起点の選択に届くまで</strong></figcaption>
+<ol class="phase-list"><li><strong>学習</strong><p>橋を渡る道と別経路を経験し、両方の売店の報酬を知る。</p></li>
+<li><strong>下流を変更</strong><p>売店の報酬、橋の接続、下流での最適行動のいずれかを変える。</p></li>
+<li><strong>起点で選択</strong><p>起点を再訪した直後に、経路を歩き直す前の選択を測る。</p></li></ol>
+<p class="source">課題構造の模式図</p></figure><h2>Experiment 1 — 受動的な系列学習</h2>
+<p>69名を募集し、学習基準を通過した58名を解析しました。Phase 1で刺激の系列と終端報酬を経験し、好ましい出発点を評定します。Phase 2は下流だけを見せ、報酬または遷移の情報を更新。Phase 3では結果を再提示せず、出発点への選好をもう一度評定します。下表は後から前を引いた連続評定の変化で、正値を新しい最適方向に揃えています。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表"><table><thead>
+<tr>
+<th>条件</th>
+<th style="text-align:right">平均選好変化</th>
+<th style="text-align:right">SEM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>報酬</td>
+<td style="text-align:right">0.5199</td>
+<td style="text-align:right">0.0203</td>
+</tr>
+<tr>
+<td>遷移</td>
+<td style="text-align:right">0.4503</td>
+<td style="text-align:right">0.0229</td>
+</tr>
+<tr>
+<td>対照</td>
+<td style="text-align:right">0.0310</td>
+<td style="text-align:right">0.0310</td>
+</tr>
+</tbody>
+</table></div>
+<p>報酬と遷移の差は、計画比較のBonferroni補正後 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>.016</mn></mrow><annotation encoding="application/x-tex">p=.016</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">.016</span></span></span></span>。遷移条件では最終評定の反応時間も報酬条件より長く、計画の追加と整合します。反応時間の違いだけで計画の実装を特定することはできません。原稿には比較の概要に <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>.01</mn></mrow><annotation encoding="application/x-tex">p&lt;.01</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7335em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">.01</span></span></span></span> という表現もあります。ここでは同じ結果節で補正手順を明示した値を掲載しています。</p>
+<h2>Experiment 2 — 能動的な系列選択</h2>
+<p>112名を募集し、Phase 1の選択基準を満たした88名を解析しました。6状態の城で、選んだ行動に応じて次の部屋へ進みます。Phase 2は条件ごとに下流へ限定。Phase 3ではStartからの単一プローブで、最適になった新しい行動へ変更したかを測ります。報酬と遷移に加え、下流方策だけを変える操作が入りました。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表"><table><thead>
+<tr>
+<th>条件</th>
+<th style="text-align:right">選択を変更した割合</th>
+<th style="text-align:right">SEM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>報酬</td>
+<td style="text-align:right">0.6591</td>
+<td style="text-align:right">0.0505</td>
+</tr>
+<tr>
+<td>遷移</td>
+<td style="text-align:right">0.4659</td>
+<td style="text-align:right">0.0532</td>
+</tr>
+<tr>
+<td>方策</td>
+<td style="text-align:right">0.5000</td>
+<td style="text-align:right">0.0533</td>
+</tr>
+<tr>
+<td>対照</td>
+<td style="text-align:right">0.0795</td>
+<td style="text-align:right">0.0288</td>
+</tr>
+</tbody>
+</table></div>
+<p>報酬対遷移は <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>.0034</mn></mrow><annotation encoding="application/x-tex">p=.0034</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">.0034</span></span></span></span>、報酬対方策は <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>.0043</mn></mrow><annotation encoding="application/x-tex">p=.0043</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">.0043</span></span></span></span>、遷移対方策は <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>.5771</mn></mrow><annotation encoding="application/x-tex">p=.5771</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">.5771</span></span></span></span>。最後の比較で有意差が検出されなかったことから、二条件の効果の等価性まで判断することはできません。方策変更も新しい報酬から学ぶため、単純な「報酬の方が遷移より学習しやすい」という説明を検討できます。</p>
+<h2>Figure 1〜8を読む</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表"><table><thead>
+<tr>
+<th>図</th>
+<th>読みどころ（著者原稿PDF）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F1">Figure 1</a></td>
+<td>p.24。保存する計算の結果を比べる。MFは価値、MBは一歩の遷移と報酬、SRは将来占有と報酬、混合型は追加の計算や再生を使いうる。</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F2">Figure 2</a></td>
+<td>pp.25–26。受動課題に対応する模式図。Aは報酬と経路の変更、Bはテストで取り出す情報。CのMF・MB・MF–MBは条件間で対称な予測、DのSR・混合SRは非対称な予測を描く。棒は定性的予測。</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F3">Figure 3</a></td>
+<td>p.27。実験1の学習→再学習→無フィードバックでの評定。参加者には関係図の全体を見せず、刺激を逐次提示した。</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F4">Figure 4</a></td>
+<td>p.28。実験1の選好変化と反応時間。Aは条件平均とSEM、Bは分布、Cは遷移再評価成績と反応時間の関連。</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F5">Figure 5</a></td>
+<td>p.29。受動課題に対するMB、純粋SR、SR–MBのモデル比較。実測された人数の割合ではなく、実験1の連続評定が比較対象。</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F6">Figure 6</a></td>
+<td>p.30。実験2の4条件。方策条件では下流の報酬変更で選択が切り替わる。遷移条件は利用可能な行動・接続の変更。対照は最高報酬が増えるが最適選択は維持。</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F7">Figure 7</a></td>
+<td>p.31。88名の選択変更割合とSEM。報酬条件が遷移・方策条件より高い。</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F8">Figure 8</a></td>
+<td>p.32。能動課題の変更割合を三つのモデルと比較。実測とモデル予測を区別し、SR–MBの条件差の再現を見る。</td>
+</tr>
+</tbody>
+</table></div>
+<h2>混合モデルで説明できた範囲</h2>
+<p>実験1ではSRとMBの評定予測を線形に混合し、実験2では行動ベースの選択モデルを比較しました。学習率の同定が難しいため、各フェーズで経験を許された部分は漸近的な表象に達したと仮定します。モデル比較では参加者を一人ずつ保留し、残りの参加者から推定して予測を評価しました。選択された比較モデルの範囲では、SR–MBが報酬への高い感度と、遷移・方策への部分的な感度を捉えました。</p>
+<p>この行動パターンには、選択的な再計算や記憶検索の説明も残ります。実験2は同一論文内の概念的追試・拡張です。参加者の除外と特定課題の学習に依存し、神経信号・リプレイの因果寄与は実験対象外です。添付著者原稿では元データとモデルコードの入手は著者への依頼と記載されています。</p>
+<h2>次に読む・試す</h2>
+<p><a href="/successor-representation-landscape/labs/l02/">Lab 02</a> は、同じ局所情報を持つ手法でもStartでどんな差が生じるかを小さなMDPで確認する教材です。実測の2パネルは計算モデルの結果から独立して表示します。<a href="/successor-representation-landscape/papers/P-russek2017/">Russekら</a> は再評価における更新機構を比較し、<a href="/successor-representation-landscape/papers/P-abstractmodels2025/">KahnとDaw</a> は課題の予測可能性に応じた抽象化の切替を調べています。<a href="/successor-representation-landscape/evidence/#EV04">根拠 EV04</a> · <a href="/successor-representation-landscape/evidence/#EV05">根拠 EV05</a> · <a href="/successor-representation-landscape/evidence/#CL05">主張 CL05</a></p>
+</article><section class="section-block"><h2>実測結果の比較</h2><section class="experiment" data-experiment="exp1">
+      <h3>Experiment 1 <span>連続的な選好変化スコア</span></h3>
+      <p>解析 n = 58（募集 69）。平均 ± 1 SEM。対照条件は「報酬・遷移ともに変更なし」。</p>
+      <div class="bar-chart" role="img" aria-label="連続的な選好変化スコア。平均と標準誤差の数値は直後の表に掲載">
+      <div class="chart-axis" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span></div>
+      <div class="bar-row" aria-hidden="true"><span>報酬</span><div class="bar-track"><i style="--mean:51.99%;--low:49.96000000000001%;--error:4.06%"></i></div><b>0.5199</b></div><div class="bar-row" aria-hidden="true"><span>遷移</span><div class="bar-track"><i style="--mean:45.03%;--low:42.74%;--error:4.58%"></i></div><b>0.4503</b></div><div class="bar-row" aria-hidden="true"><span>対照</span><div class="bar-track"><i style="--mean:3.1%;--low:0%;--error:6.2%"></i></div><b>0.0310</b></div></div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="連続的な選好変化スコア"><table><caption>連続的な選好変化スコア</caption><thead><tr><th scope="col">条件</th><th scope="col">平均</th><th scope="col">SEM</th><th scope="col">解析人数</th></tr></thead><tbody><tr><td>報酬</td><td>0.5199</td><td>0.0203</td><td>58</td></tr><tr><td>遷移</td><td>0.4503</td><td>0.0229</td><td>58</td></tr><tr><td>対照</td><td>0.0310</td><td>0.0310</td><td>58</td></tr></tbody></table></div>
+      <p class="source">出典 Author manuscript pp.5–6, 13, 28; Figure 4 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F4">著者原稿の図</a></p>
+    </section><section class="experiment" data-experiment="exp2">
+      <h3>Experiment 2 <span>選択変更割合（0〜1）</span></h3>
+      <p>解析 n = 88（募集 112）。平均 ± 1 SEM。対照条件は「最高報酬は増加、最適行動は維持」。</p>
+      <div class="bar-chart" role="img" aria-label="選択変更割合（0〜1）。平均と標準誤差の数値は直後の表に掲載">
+      <div class="chart-axis" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span></div>
+      <div class="bar-row" aria-hidden="true"><span>報酬</span><div class="bar-track"><i style="--mean:65.91%;--low:60.86%;--error:10.100000000000001%"></i></div><b>0.6591</b></div><div class="bar-row" aria-hidden="true"><span>遷移</span><div class="bar-track"><i style="--mean:46.589999999999996%;--low:41.269999999999996%;--error:10.639999999999999%"></i></div><b>0.4659</b></div><div class="bar-row" aria-hidden="true"><span>方策</span><div class="bar-track"><i style="--mean:50%;--low:44.67%;--error:10.66%"></i></div><b>0.5000</b></div><div class="bar-row" aria-hidden="true"><span>対照</span><div class="bar-track"><i style="--mean:7.95%;--low:5.07%;--error:5.76%"></i></div><b>0.0795</b></div></div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="選択変更割合（0〜1）"><table><caption>選択変更割合（0〜1）</caption><thead><tr><th scope="col">条件</th><th scope="col">平均</th><th scope="col">SEM</th><th scope="col">解析人数</th></tr></thead><tbody><tr><td>報酬</td><td>0.6591</td><td>0.0505</td><td>88</td></tr><tr><td>遷移</td><td>0.4659</td><td>0.0532</td><td>88</td></tr><tr><td>方策</td><td>0.5000</td><td>0.0533</td><td>88</td></tr><tr><td>対照</td><td>0.0795</td><td>0.0288</td><td>88</td></tr></tbody></table></div>
+      <p class="source">出典 Author manuscript pp.8–9, 16–17, 31; Figure 7 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/#F7">著者原稿の図</a></p>
+    </section></section></div></main>
+<footer class="site-footer"><div class="wrap footer-row"><strong>Research Landscape <span>Vol. 02</span></strong>
+<nav aria-label="フッター"><a href="/successor-representation-landscape/about/">About &amp; Data</a><a href="/successor-representation-landscape/about/#glossary">用語集</a><a href="https://aokikenichi.github.io/jepa-research-landscape/">JEPA Research Landscape</a></nav></div></footer>
+</body></html>

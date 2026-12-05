@@ -1,0 +1,2547 @@
+[
+  {
+    "paper_id": "P-tolman1948",
+    "title": "Cognitive maps in rats and men",
+    "authors": [
+      "Edward C. Tolman"
+    ],
+    "year": 1948,
+    "publication_date": null,
+    "venue": "Psychological Review",
+    "doi": "10.1037/h0061626",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18870876/",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C04",
+    "secondary_categories": [],
+    "relevance": "Adjacent",
+    "learning_level": "Advanced",
+    "priority": "reference",
+    "abstract_summary_ja": "迷路学習を認知地図から説明する先行研究。",
+    "research_question": null,
+    "key_contribution": "迷路学習を認知地図から説明する先行研究。",
+    "methodology": null,
+    "main_results": "迷路学習を認知地図から説明する先行研究。",
+    "limitations": "1948年時点の理論・行動論考。Dayan型SRを測定していない。",
+    "evidence_types": [
+      "E03"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録",
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-okeefe1971",
+    "title": "The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-moving rat",
+    "authors": [
+      "John O'Keefe",
+      "Jonathan Dostrovsky"
+    ],
+    "year": 1971,
+    "publication_date": null,
+    "venue": "Brain Research",
+    "doi": "10.1016/0006-8993(71)90358-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/5124915/",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Adjacent",
+    "learning_level": "Advanced",
+    "priority": "reference",
+    "abstract_summary_ja": "自由行動ラットの海馬単一ユニットの場所関連活動を報告。",
+    "research_question": null,
+    "key_contribution": "自由行動ラットの海馬単一ユニットの場所関連活動を報告。",
+    "methodology": null,
+    "main_results": "自由行動ラットの海馬単一ユニットの場所関連活動を報告。",
+    "limitations": "場所選択性は占有行列を直接同定しない。",
+    "evidence_types": [
+      "E05"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-sutton1988",
+    "title": "Learning to Predict by the Methods of Temporal Differences",
+    "authors": [
+      "Richard S. Sutton"
+    ],
+    "year": 1988,
+    "publication_date": null,
+    "venue": "Machine Learning 3, 9–44",
+    "doi": null,
+    "url": "https://doi.org/10.1023/A:1022633531479",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C01",
+    "secondary_categories": [],
+    "relevance": "Adjacent",
+    "learning_level": "Advanced",
+    "priority": "reference",
+    "abstract_summary_ja": "理論と予測例で線形設定の収束・効率を扱う。",
+    "research_question": "遅延する結果の予測と学習安定性。",
+    "key_contribution": "Dayanが状態特徴の設計に移した出発点。線形TDの保証は任意の近似制御に移らない。",
+    "methodology": "最終結果を待つ予測更新に対し、連続時刻での予測差TD誤差を使う。TD(λ)は予測誤差のcreditを分配。",
+    "main_results": "理論と予測例で線形設定の収束・効率を扱う。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-dayan1993"
+    ],
+    "related_formula_ids": [
+      "F02"
+    ],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Partial",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#sutton1988"
+    ],
+    "bibliographic_identifiers": {
+      "unconfirmed_source_doi": "10.1023/A:1022633531479"
+    }
+  },
+  {
+    "paper_id": "P-dayan1993",
+    "title": "Improving Generalization for Temporal Difference Learning: The Successor Representation",
+    "authors": [
+      "Peter Dayan"
+    ],
+    "year": 1993,
+    "publication_date": null,
+    "venue": "Neural Computation 5(4), 613–624",
+    "doi": "10.1162/neco.1993.5.4.613",
+    "url": "https://www.gatsby.ucl.ac.uk/~dayan/papers/sr93.pdf",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C01",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "壁付き迷路で局所表現の壁越し汎化を示し、SR併用の学習改善をシミュレーション。",
+    "research_question": "TD学習で、どの状態間で予測を汎化すべきか。",
+    "key_contribution": "固定過程の導出と制御例を区別。制御中には方策が変わってSRも変わると原著が指摘。",
+    "methodology": "非終端遷移のresolventを状態表現に使い、訪問先ごとの予測問題をTDで学習する。",
+    "main_results": "壁付き迷路で局所表現の壁越し汎化を示し、SR併用の学習改善をシミュレーション。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-sutton1988",
+      "P-barreto2017"
+    ],
+    "related_formula_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F08",
+      "F09",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "related_claim_ids": [
+      "CL01",
+      "CL02"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Verified",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 1位",
+      "Step 2 data/papers.json#dayan1993",
+      "Step 3 Brain & Mind／本文から同一研究を同定"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-sutton1999",
+    "title": "Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning",
+    "authors": [
+      "Richard S. Sutton",
+      "Doina Precup",
+      "Satinder Singh"
+    ],
+    "year": 1999,
+    "publication_date": null,
+    "venue": "Artificial Intelligence 112(1–2), 181–211",
+    "doi": "10.1016/S0004-3702(99)00052-1",
+    "url": "https://doi.org/10.1016/S0004-3702(99)00052-1",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C05",
+    "secondary_categories": [],
+    "relevance": "Adjacent",
+    "learning_level": "Advanced",
+    "priority": "reference",
+    "abstract_summary_ja": "グリッドの入口オプション等で探索・計画の例を示す。",
+    "research_question": "原始行動と時間拡張行動を同じ制御枠組みで扱う。",
+    "key_contribution": "オプション発見には追加機構が必要。評価は持続時間に応じて割引く。",
+    "methodology": "開始集合・内部方策・終了条件を持つoptionをsemi-MDPの行動として評価する。",
+    "main_results": "グリッドの入口オプション等で探索・計画の例を示す。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-machado2017",
+      "P-option2019"
+    ],
+    "related_formula_ids": [
+      "F23"
+    ],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#sutton1999"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-psr2001",
+    "title": "Predictive Representations of State",
+    "authors": [
+      "Michael L. Littman",
+      "Richard S. Sutton",
+      "Satinder Singh"
+    ],
+    "year": 2001,
+    "publication_date": null,
+    "venue": "NeurIPS 14",
+    "doi": null,
+    "url": "https://proceedings.neurips.cc/paper/2001/hash/1e4d36177d71bbb3558e43af9577d70e-Abstract.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C01",
+    "secondary_categories": [],
+    "relevance": "Adjacent",
+    "learning_level": "Advanced",
+    "priority": "reference",
+    "abstract_summary_ja": "行動・観測テストの予測で状態を表現する枠組み。",
+    "research_question": null,
+    "key_contribution": "行動・観測テストの予測で状態を表現する枠組み。",
+    "methodology": null,
+    "main_results": "行動・観測テストの予測で状態を表現する枠組み。",
+    "limitations": "固定方策下の割引占有度とは定義・問題設定が異なる。",
+    "evidence_types": [
+      "E01"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録",
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-hafting2005",
+    "title": "Microstructure of a spatial map in the entorhinal cortex",
+    "authors": [
+      "Torkel Hafting",
+      "Marianne Fyhn",
+      "Sturla Molden",
+      "May-Britt Moser",
+      "Edvard I. Moser"
+    ],
+    "year": 2005,
+    "publication_date": "2005-08-11",
+    "venue": "Nature",
+    "doi": "10.1038/nature03721",
+    "url": "https://www.nature.com/articles/nature03721",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Adjacent",
+    "learning_level": "Advanced",
+    "priority": "reference",
+    "abstract_summary_ja": "内嗅皮質の周期的な位置発火パターンを報告。",
+    "research_question": null,
+    "key_contribution": "内嗅皮質の周期的な位置発火パターンを報告。",
+    "methodology": null,
+    "main_results": "内嗅皮質の周期的な位置発火パターンを報告。",
+    "limitations": "周期性は複数の回路モデルによって説明しうる。",
+    "evidence_types": [
+      "E05"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL07"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録",
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-mahadevan2007",
+    "title": "Proto-value Functions: A Laplacian Framework for Learning Representation and Control in Markov Decision Processes",
+    "authors": [
+      "Sridhar Mahadevan",
+      "Mauro Maggioni"
+    ],
+    "year": 2007,
+    "publication_date": null,
+    "venue": "Journal of Machine Learning Research 8(74), 2169–2231",
+    "doi": null,
+    "url": "https://jmlr.csail.mit.edu/papers/v8/mahadevan07a.html",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C05",
+    "secondary_categories": [],
+    "relevance": "Related",
+    "learning_level": "Middle",
+    "priority": "reference",
+    "abstract_summary_ja": "離散・連続制御で少数基底による表現と制御を例示。",
+    "research_question": "報酬と独立に価値関数の良い基底を作る。",
+    "key_contribution": "グラフの構成、観測カバレッジ、基底切り捨てが効く。無向化は方向性を変える。",
+    "methodology": "無向経験グラフの対称拡散作用素を対角化しPVFを作り、LSPIの基底へ。Nyström拡張も検討。",
+    "main_results": "離散・連続制御で少数基底による表現と制御を例示。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-machado2017",
+      "P-stachenfeld2017"
+    ],
+    "related_formula_ids": [
+      "F21"
+    ],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#mahadevan2007",
+      "Step 1 Research Survey／本文の言及"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-gershman2012",
+    "title": "The successor representation and temporal context",
+    "authors": [
+      "Samuel J. Gershman",
+      "Christopher D. Moore",
+      "Michael T. Todd",
+      "Kenneth A. Norman",
+      "Per B. Sederberg"
+    ],
+    "year": 2012,
+    "publication_date": null,
+    "venue": "Neural Computation",
+    "doi": "10.1162/NECO_a_00282",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22364500/",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C04",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "Temporal Context ModelとSRの数理的関係を解析。",
+    "research_question": null,
+    "key_contribution": "Temporal Context ModelとSRの数理的関係を解析。",
+    "methodology": null,
+    "main_results": "Temporal Context ModelとSRの数理的関係を解析。",
+    "limitations": "指定した更新・符号化規約での関係。機構の同定は別の課題。",
+    "evidence_types": [
+      "E01"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録",
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-schapiro2013",
+    "title": "Neural representations of events arise from temporal community structure",
+    "authors": [
+      "Anna C. Schapiro",
+      "Timothy T. Rogers",
+      "Natalia I. Cordova",
+      "Nicholas B. Turk-Browne",
+      "Matthew M. Botvinick"
+    ],
+    "year": 2013,
+    "publication_date": "2013-02-17",
+    "venue": "Nature Neuroscience",
+    "doi": "10.1038/nn.3331",
+    "url": "https://www.nature.com/articles/nn.3331",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C04",
+    "secondary_categories": [],
+    "relevance": "Related",
+    "learning_level": "Middle",
+    "priority": "reference",
+    "abstract_summary_ja": "各局所遷移の確率を等しくしたグラフで、コミュニティ構造が行動と神経表象に反映された。",
+    "research_question": null,
+    "key_contribution": "各局所遷移の確率を等しくしたグラフで、コミュニティ構造が行動と神経表象に反映された。",
+    "methodology": null,
+    "main_results": "各局所遷移の確率を等しくしたグラフで、コミュニティ構造が行動と神経表象に反映された。",
+    "limitations": "コミュニティ符号化とSR固有の予測の識別は別の課題。",
+    "evidence_types": [
+      "E03",
+      "E04"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL09"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-kulkarni2016",
+    "title": "Deep Successor Reinforcement Learning",
+    "authors": [
+      "Tejas D. Kulkarni",
+      "Ardavan Saeedi",
+      "Simanta Gautam",
+      "Samuel J. Gershman"
+    ],
+    "year": 2016,
+    "publication_date": null,
+    "venue": "arXiv:1606.02396",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1606.02396",
+    "preprint_url": "https://arxiv.org/abs/1606.02396",
+    "publication_status": "preprint",
+    "primary_category": "C01",
+    "secondary_categories": [
+      "C02"
+    ],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "MazeBaseとDoomで報酬変更への適応と予測地図からのボトルネック抽出を示す。",
+    "research_question": "表形式SRを画素観測へ拡張する。",
+    "key_contribution": "特徴学習を伴うSRへの転換。再構成する特徴の全てが転移制御に有用とは限らない。",
+    "methodology": "エンコーダ、再構成、線形報酬予測、行動別の累積特徴を別損失で学ぶ。",
+    "main_results": "MazeBaseとDoomで報酬変更への適応と予測地図からのボトルネック抽出を示す。",
+    "limitations": null,
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-dayan1993",
+      "P-machado2018",
+      "P-simplesf2024"
+    ],
+    "related_formula_ids": [
+      "F15"
+    ],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": "10.48550/arXiv.1606.02396",
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#kulkarni2016",
+      "Step 1 Research Survey／本文の言及"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-barreto2017",
+    "title": "Successor Features for Transfer in Reinforcement Learning",
+    "authors": [
+      "André Barreto",
+      "Will Dabney",
+      "Rémi Munos",
+      "Jonathan J. Hunt",
+      "Tom Schaul",
+      "Hado P. van Hasselt",
+      "David Silver"
+    ],
+    "year": 2017,
+    "publication_date": null,
+    "venue": "NeurIPS 30",
+    "doi": null,
+    "url": "https://papers.neurips.cc/paper_files/paper/2017/hash/350db081a661525235354dd3e19b8c05-Abstract.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C02",
+    "secondary_categories": [
+      "C01"
+    ],
+    "relevance": "Core",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "報酬が繰り返し変わる連続Four Roomsとシミュレートロボットアーム。近似誤差込みの2定理を提示。",
+    "research_question": "既習方策が新しい報酬で役に立つ条件を与える。",
+    "key_contribution": "GPIはライブラリと評価精度に依存。転移定理は共有ダイナミクスと源最適方策が前提。",
+    "methodology": "SFで同じ環境の方策を再評価し、最大値の上包絡でGPIする。SFQLはオンライン更新も行う。",
+    "main_results": "報酬が繰り返し変わる連続Four Roomsとシミュレートロボットアーム。近似誤差込みの2定理を提示。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-dayan1993",
+      "P-barreto2018",
+      "P-borsa2019"
+    ],
+    "related_formula_ids": [
+      "F13",
+      "F14",
+      "F15",
+      "F16",
+      "F17",
+      "F18",
+      "F19",
+      "F20",
+      "F28"
+    ],
+    "related_claim_ids": [
+      "CL03"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Verified",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 2位",
+      "Step 2 data/papers.json#barreto2017"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-garvert2017",
+    "title": "A map of abstract relational knowledge in the human hippocampal–entorhinal cortex",
+    "authors": [
+      "Mona M. Garvert",
+      "Raymond J. Dolan",
+      "Timothy E. J. Behrens"
+    ],
+    "year": 2017,
+    "publication_date": null,
+    "venue": "eLife",
+    "doi": "10.7554/eLife.17086",
+    "url": "https://elifesciences.org/articles/17086",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "非空間グラフで関係距離や複数ステップの予測に整合する海馬・内嗅皮質系の信号を報告。",
+    "research_question": null,
+    "key_contribution": "非空間グラフで関係距離や複数ステップの予測に整合する海馬・内嗅皮質系の信号を報告。",
+    "methodology": null,
+    "main_results": "非空間グラフで関係距離や複数ステップの予測に整合する海馬・内嗅皮質系の信号を報告。",
+    "limitations": "fMRI順応とモデル比較からの推論。代替の関係符号化もありうる。",
+    "evidence_types": [
+      "E04"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL06",
+      "CL09",
+      "CL14"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録",
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-machado2017",
+    "title": "A Laplacian Framework for Option Discovery in Reinforcement Learning",
+    "authors": [
+      "Marlos C. Machado",
+      "Marc G. Bellemare",
+      "Michael Bowling"
+    ],
+    "year": 2017,
+    "publication_date": null,
+    "venue": "ICML, PMLR 70, 2295–2304",
+    "doi": null,
+    "url": "https://proceedings.mlr.press/v70/machado17a.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C05",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "表形式とAtariで固有目的と異なる時間尺度を例示。",
+    "research_question": "探索・計画に使う時間拡張行動を報酬なしで発見する。",
+    "key_contribution": "基底が環境グラフと探索分布に依存。固有方向は常にタスク固有のサブゴールを与えるわけではない。",
+    "methodology": "グラフのPVFに沿う内在報酬と停止を使い、固有方向を移動するオプションを学習。",
+    "main_results": "表形式とAtariで固有目的と異なる時間尺度を例示。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-mahadevan2007",
+      "P-sutton1999",
+      "P-machado2018"
+    ],
+    "related_formula_ids": [
+      "F21",
+      "F23"
+    ],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#machado2017"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-momennejad2017",
+    "title": "The successor representation in human reinforcement learning",
+    "authors": [
+      "Ida Momennejad",
+      "Evan M. Russek",
+      "Jin H. Cheong",
+      "Matthew M. Botvinick",
+      "Nathaniel D. Daw",
+      "Samuel J. Gershman"
+    ],
+    "year": 2017,
+    "publication_date": "2017-08-28",
+    "venue": "Nature Human Behaviour 1(9), 680–692",
+    "doi": "10.1038/s41562-017-0180-8",
+    "url": "https://www.nature.com/articles/s41562-017-0180-8",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C04",
+    "secondary_categories": [
+      "C01"
+    ],
+    "relevance": "Core",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "著者原稿でStudy Iはn=58、IIはn=88。報酬再評価への相対的感度とSR–MB選択混合モデルの適合を報告。",
+    "research_question": "遠位変化に対する人間の行動はどの計算機構と整合するか。",
+    "key_contribution": "行動とモデル適合の証拠。添付著者原稿ではコード・データは著者への依頼。Lab02は数値例。",
+    "methodology": "Figure 2の受動学習、Figure 6の能動選択で、開始状態を変更フェーズに直接経験させずにprobeする。",
+    "main_results": "著者原稿でStudy Iはn=58、IIはn=88。報酬再評価への相対的感度とSR–MB選択混合モデルの適合を報告。",
+    "limitations": "比較候補と課題に依存する行動研究。学習率の同定・回路実装の推定は別の研究課題。",
+    "evidence_types": [
+      "E03",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-russek2017",
+      "P-gershman2018"
+    ],
+    "related_formula_ids": [
+      "F08"
+    ],
+    "related_claim_ids": [
+      "CL05"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Verified",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "author_manuscript",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/",
+        "doi": null
+      },
+      {
+        "kind": "version_of_record",
+        "url": "https://www.nature.com/articles/s41562-017-0180-8",
+        "doi": "10.1038/s41562-017-0180-8"
+      }
+    ],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 3位",
+      "Step 2 data/papers.json#momennejad2017",
+      "Step 3 Brain & Mind／本文から同一研究を同定"
+    ],
+    "bibliographic_identifiers": {
+      "pmid": "31024137",
+      "pmcid": "PMC6941356"
+    }
+  },
+  {
+    "paper_id": "P-russek2017",
+    "title": "Predictive representations can link model-based reinforcement learning to model-free mechanisms",
+    "authors": [
+      "Evan M. Russek",
+      "Ida Momennejad",
+      "Matthew M. Botvinick",
+      "Samuel J. Gershman",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2017,
+    "publication_date": "2017-09-25",
+    "venue": "PLOS Computational Biology 13(9), e1005768",
+    "doi": "10.1371/journal.pcbi.1005768",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005768",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C01",
+    "secondary_categories": [
+      "C04"
+    ],
+    "relevance": "Core",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "潜在学習・迂回・policy revaluationをシミュレートし、キャッシュおよび再計算型の限界と再生による補完を例示。",
+    "research_question": "異なる再評価パターンを生む計算機構を比較する。",
+    "key_contribution": "同じ行動予測から脳内実装は識別できない。SR-MBの用語はMomennejadの選択混合モデルと区別。",
+    "methodology": "SR-TD、既習方策を保つモデル再計算SR-MB、経験再サンプルとoff-policy SR-Dynaを提案。",
+    "main_results": "潜在学習・迂回・policy revaluationをシミュレートし、キャッシュおよび再計算型の限界と再生による補完を例示。",
+    "limitations": null,
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-dayan1993",
+      "P-momennejad2017"
+    ],
+    "related_formula_ids": [
+      "F04",
+      "F10"
+    ],
+    "related_claim_ids": [
+      "CL11"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Verified",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 4位",
+      "Step 2 data/papers.json#russek2017",
+      "Step 3 Brain & Mind／本文から同一研究を同定"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-stachenfeld2017",
+    "title": "The hippocampus as a predictive map",
+    "authors": [
+      "Kimberly L. Stachenfeld",
+      "Matthew M. Botvinick",
+      "Samuel J. Gershman"
+    ],
+    "year": 2017,
+    "publication_date": "2017-10-02",
+    "venue": "Nature Neuroscience 20, 1643–1653",
+    "doi": "10.1038/nn.4650",
+    "url": "https://www.nature.com/articles/nn.4650",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [
+      "C05"
+    ],
+    "relevance": "Core",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "迷路、境界、報酬・方策の変更などで計算モデルの予測を既存現象と比較。",
+    "research_question": "海馬表象の方策依存性と空間構造を同時に説明する。",
+    "key_contribution": "計算モデルと生理データの解釈。公開版の著者訂正 DOI 10.1038/s41593-018-0133-1 を参照。",
+    "methodology": "SRの行を予測場所野、低次元固有基底をグリッド様構造と結びつける。",
+    "main_results": "迷路、境界、報酬・方策の変更などで計算モデルの予測を既存現象と比較。",
+    "limitations": "計算モデルと既存神経データの関係を扱う。原著のEq.7に著者訂正。",
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-dayan1993",
+      "P-gershman2018"
+    ],
+    "related_formula_ids": [
+      "F22"
+    ],
+    "related_claim_ids": [
+      "CL06",
+      "CL07",
+      "CL14"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "author_correction",
+        "url": "https://www.nature.com/articles/s41593-018-0133-1",
+        "doi": "10.1038/s41593-018-0133-1"
+      }
+    ],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 5位",
+      "Step 2 data/papers.json#stachenfeld2017",
+      "Step 3 Brain & Mind／本文から同一研究を同定"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-barreto2018",
+    "title": "Transfer in Deep Reinforcement Learning Using Successor Features and Generalised Policy Improvement",
+    "authors": [
+      "André Barreto",
+      "Diana Borsa",
+      "John Quan",
+      "Tom Schaul",
+      "David Silver",
+      "Matteo Hessel",
+      "Daniel Mankowitz",
+      "Augustin Žídek",
+      "Rémi Munos"
+    ],
+    "year": 2018,
+    "publication_date": null,
+    "venue": "ICML, PMLR 80, 501–510",
+    "doi": null,
+    "url": "https://proceedings.mlr.press/v80/barreto18a.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C02",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "一人称視点3D環境の未見報酬タスクで迅速な転移を示す。",
+    "research_question": "手設計の共通特徴と大規模観測への制約を緩める。",
+    "key_contribution": "任意の報酬タスクで線形基底が完全という主張ではない。ダイナミクスは共有。",
+    "methodology": "報酬関数を特徴として再利用し、任意の報酬間の最大差を使うGPI転移評価を導入。",
+    "main_results": "一人称視点3D環境の未見報酬タスクで迅速な転移を示す。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-barreto2017",
+      "P-borsa2019"
+    ],
+    "related_formula_ids": [
+      "F14"
+    ],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 7位",
+      "Step 2 data/papers.json#barreto2018"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-gardner2018",
+    "title": "Rethinking dopamine as generalized prediction error",
+    "authors": [
+      "Matthew P. H. Gardner",
+      "Geoffrey Schoenbaum",
+      "Samuel J. Gershman"
+    ],
+    "year": 2018,
+    "publication_date": "2018-11-21",
+    "venue": "Proceedings of the Royal Society B",
+    "doi": "10.1098/rspb.2018.1645",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30464063/",
+    "preprint_url": null,
+    "publication_status": "journal_review",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Related",
+    "learning_level": "Middle",
+    "priority": "reference",
+    "abstract_summary_ja": "ドーパミンを報酬以外に及ぶ一般化予測誤差として検討。",
+    "research_question": null,
+    "key_contribution": "ドーパミンを報酬以外に及ぶ一般化予測誤差として検討。",
+    "methodology": null,
+    "main_results": "ドーパミンを報酬以外に及ぶ一般化予測誤差として検討。",
+    "limitations": "レビュー・理論的整理。SRベクトルの直接計測を提供していない。",
+    "evidence_types": [
+      "E07"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL12"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-gershman2018",
+    "title": "The Successor Representation: Its Computational Logic and Neural Substrates",
+    "authors": [
+      "Samuel J. Gershman"
+    ],
+    "year": 2018,
+    "publication_date": null,
+    "venue": "Journal of Neuroscience 38(33), 7193–7200",
+    "doi": "10.1523/JNEUROSCI.0151-18.2018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6096039/",
+    "preprint_url": null,
+    "publication_status": "journal_review",
+    "primary_category": "C01",
+    "secondary_categories": [
+      "C03",
+      "C04"
+    ],
+    "relevance": "Core",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "複数の既存実験・モデルの総説。",
+    "research_question": "SRの計算上の利点と予測を神経科学の仮説へ結びつける。",
+    "key_contribution": "Step 3の橋渡し。解説内の機序候補と介入証拠を区別する。",
+    "methodology": "価値分解、再評価、海馬の予測地図を横断して整理する。",
+    "main_results": "複数の既存実験・モデルの総説。",
+    "limitations": null,
+    "evidence_types": [
+      "E07"
+    ],
+    "related_paper_ids": [
+      "P-dayan1993",
+      "P-stachenfeld2017",
+      "P-momennejad2017"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 6位",
+      "Step 2 data/papers.json#gershman2018",
+      "Step 3 Brain & Mind／本文から同一研究を同定"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-machado2018",
+    "title": "Eigenoption Discovery through the Deep Successor Representation",
+    "authors": [
+      "Marlos C. Machado",
+      "Clemens Rosenbaum",
+      "Xiaoxiao Guo",
+      "Miao Liu",
+      "Gerald Tesauro",
+      "Murray Campbell"
+    ],
+    "year": 2018,
+    "publication_date": null,
+    "venue": "ICLR 2018",
+    "doi": null,
+    "url": "https://openreview.net/forum?id=Bk8ZcAxR-",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C05",
+    "secondary_categories": [
+      "C01"
+    ],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "表形式の説明例とAtariで深層表現によるオプション発見の可能性を示す。",
+    "research_question": "手設計グラフがなく、確率遷移かつ画素観測でもオプションを発見する。",
+    "key_contribution": "同一基底関係は作用素が整合する条件下。画素モデルはデータ分布・特徴誤差の影響を受ける。",
+    "methodology": "深層SRで拡散情報を近似し固有分解またはSVDから内在報酬の方向を得る。",
+    "main_results": "表形式の説明例とAtariで深層表現によるオプション発見の可能性を示す。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-machado2017",
+      "P-kulkarni2016"
+    ],
+    "related_formula_ids": [
+      "F22",
+      "F23"
+    ],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#machado2018",
+      "Step 1 Research Survey／本文の言及"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-worldmodels2018",
+    "title": "Recurrent World Models Facilitate Policy Evolution",
+    "authors": [
+      "David Ha",
+      "Jürgen Schmidhuber"
+    ],
+    "year": 2018,
+    "publication_date": null,
+    "venue": "NeurIPS 31",
+    "doi": null,
+    "url": "https://research.google/pubs/recurrent-world-models-facilitate-policy-evolution/",
+    "preprint_url": "https://arxiv.org/abs/1803.10122",
+    "publication_status": "conference",
+    "primary_category": "C07",
+    "secondary_categories": [],
+    "relevance": "Adjacent",
+    "learning_level": "Advanced",
+    "priority": "reference",
+    "abstract_summary_ja": "潜在ダイナミクスを学習し、表現を制御に用いる。",
+    "research_question": null,
+    "key_contribution": "潜在ダイナミクスを学習し、表現を制御に用いる。",
+    "methodology": null,
+    "main_results": "潜在ダイナミクスを学習し、表現を制御に用いる。",
+    "limitations": "SRとの関係は予測表現という共通課題。",
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "earlier_manuscript",
+        "url": "https://arxiv.org/abs/1803.10122",
+        "doi": "10.48550/arXiv.1803.10122"
+      }
+    ],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-borsa2019",
+    "title": "Universal Successor Features Approximators",
+    "authors": [
+      "Diana Borsa",
+      "André Barreto",
+      "John Quan",
+      "Daniel Mankowitz",
+      "Rémi Munos",
+      "Hado van Hasselt",
+      "David Silver",
+      "Tom Schaul"
+    ],
+    "year": 2019,
+    "publication_date": null,
+    "venue": "ICLR 2019",
+    "doi": null,
+    "url": "https://openreview.net/pdf/70175fb6b53961f2a1af03e5550716938c3a5158.pdf",
+    "preprint_url": "https://arxiv.org/abs/1812.07626",
+    "publication_status": "conference",
+    "primary_category": "C02",
+    "secondary_categories": [
+      "C06"
+    ],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "大規模な一人称3Dナビゲーションでパラメトリック汎化とGPIの効果を評価。",
+    "research_question": "方策ごとの独立SFを増やすと記憶とデータ負担が増える。",
+    "key_contribution": "zの未訪範囲の外挿、候補方策数、近似誤差が残る。プレプリント初出は2018年。",
+    "methodology": "評価する方策の記述zを入力にするψ(s,a,z)を共有学習し、報酬wとは別にGPIの候補を選ぶ。",
+    "main_results": "大規模な一人称3Dナビゲーションでパラメトリック汎化とGPIの効果を評価。",
+    "limitations": null,
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-barreto2017",
+      "P-barreto2018",
+      "P-touati2021"
+    ],
+    "related_formula_ids": [
+      "F18"
+    ],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "preprint",
+        "url": "https://arxiv.org/abs/1812.07626",
+        "doi": "10.48550/arXiv.1812.07626"
+      }
+    ],
+    "source_locators": [
+      "Step 2 data/papers.json#borsa2019",
+      "Step 1 Research Survey／本文の言及"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-option2019",
+    "title": "The Option Keyboard: Combining Skills in Reinforcement Learning",
+    "authors": [
+      "André Barreto",
+      "Diana Borsa",
+      "Shaobo Hou",
+      "Gheorghe Comanici",
+      "Eser Aygün",
+      "Philippe Hamel",
+      "Daniel Toyama",
+      "Jonathan Hunt",
+      "Shibl Mourad",
+      "David Silver",
+      "Doina Precup"
+    ],
+    "year": 2019,
+    "publication_date": null,
+    "venue": "NeurIPS 32",
+    "doi": null,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/251c5ffd6b62cc21c446c963c76cf214-Abstract.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C02",
+    "secondary_categories": [
+      "C05"
+    ],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "資源管理と四足ロボットシミュレーションで組み合わせを実演。",
+    "research_question": "既知スキルの足し合わせを行動列の単純連結以上に柔軟にする。",
+    "key_contribution": "合成はcumulant空間で成立。既知スキルでカバーされない挙動の最適性は保証しない。",
+    "methodology": "停止行動を含む拡張領域で決定的オプションを擬似報酬として扱い、その線形結合をSF/GPIで実行。",
+    "main_results": "資源管理と四足ロボットシミュレーションで組み合わせを実演。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-barreto2017",
+      "P-sutton1999",
+      "P-barreto2020"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#option2019",
+      "Step 1 Research Survey／本文の言及"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-barreto2020",
+    "title": "Fast reinforcement learning with generalized policy updates",
+    "authors": [
+      "André Barreto",
+      "Shaobo Hou",
+      "Diana Borsa",
+      "David Silver",
+      "Doina Precup"
+    ],
+    "year": 2020,
+    "publication_date": null,
+    "venue": "PNAS 117(48), 30079–30087",
+    "doi": "10.1073/pnas.1907370117",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7720214/",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C02",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "小規模環境からより高次元の制御まで異なる事例を通じて再利用を示す。",
+    "research_question": "なぜ方策評価と改善の一般化が転移を速めるか。",
+    "key_contribution": "評価器と報酬表現、既習方策の集合が性能を制約する。",
+    "methodology": "GPEで複数の旧方策を新タスクで読み直し、GPIで操作を組み合わせるgeneralized policy updates。",
+    "main_results": "小規模環境からより高次元の制御まで異なる事例を通じて再利用を示す。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-barreto2017",
+      "P-option2019"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#barreto2020"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-janner2020",
+    "title": "Gamma-Models: Generative Temporal Difference Learning for Infinite-Horizon Prediction",
+    "authors": [
+      "Michael Janner",
+      "Igor Mordatch",
+      "Sergey Levine"
+    ],
+    "year": 2020,
+    "publication_date": null,
+    "venue": "NeurIPS 33",
+    "doi": null,
+    "url": "https://proceedings.neurips.cc/paper/2020/hash/12ffb0968f2f56e51a59a6beb37b2859-Abstract.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C01",
+    "secondary_categories": [
+      "C07"
+    ],
+    "relevance": "Related",
+    "learning_level": "Middle",
+    "priority": "reference",
+    "abstract_summary_ja": "予測・価値推定・制御の実験で時間抽象化の利点を検討。",
+    "research_question": "1ステップ生成モデルの逐次rolloutに伴う長期予測の誤差を抑える。",
+    "key_contribution": "生成サンプルは幾何間隔。標準の1ステップ軌跡と時間規約を揃える必要がある。",
+    "methodology": "幾何時刻における未来状態の正規化分布を生成TDで学ぶ。GANとflowで実装。",
+    "main_results": "予測・価値推定・制御の実験で時間抽象化の利点を検討。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-dayan1993",
+      "P-carvalho2024"
+    ],
+    "related_formula_ids": [
+      "F06",
+      "F07"
+    ],
+    "related_claim_ids": [],
+    "code_url": "https://gammamodels.github.io/",
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#janner2020"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-momennejad2020",
+    "title": "Learning Structures: Predictive Representations, Replay, and Generalization",
+    "authors": [
+      "Ida Momennejad"
+    ],
+    "year": 2020,
+    "publication_date": null,
+    "venue": "Current Opinion in Behavioral Sciences 32, 112–120",
+    "doi": "10.1016/j.cobeha.2020.02.017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35419465/",
+    "preprint_url": null,
+    "publication_status": "journal_review",
+    "primary_category": "C04",
+    "secondary_categories": [
+      "C03"
+    ],
+    "relevance": "Related",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "行動・モデル・神経計測を対象とするレビュー。",
+    "research_question": "将来予測による構造学習と経験再生の関係を整理。",
+    "key_contribution": "再生の役割には競合理論があり、原著の証拠を別に追う。",
+    "methodology": "予測表象、優先的再生、汎化を複数の認知課題にわたって統合。",
+    "main_results": "行動・モデル・神経計測を対象とするレビュー。",
+    "limitations": null,
+    "evidence_types": [
+      "E07"
+    ],
+    "related_paper_ids": [
+      "P-momennejad2017",
+      "P-stachenfeld2017"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL11"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 8位",
+      "Step 2 data/papers.json#momennejad2020",
+      "Step 3 Brain & Mind／本文から同一研究を同定"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-touati2021",
+    "title": "Learning One Representation to Optimize All Rewards",
+    "authors": [
+      "Ahmed Touati",
+      "Yann Ollivier"
+    ],
+    "year": 2021,
+    "publication_date": null,
+    "venue": "NeurIPS 34",
+    "doi": null,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/003dd617c12d444ff9c80f717c3fa982-Abstract.html",
+    "preprint_url": "https://arxiv.org/abs/2103.07945",
+    "publication_status": "conference",
+    "primary_category": "C06",
+    "secondary_categories": [
+      "C01"
+    ],
+    "relevance": "Core",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "離散・連続迷路、MsPacman画像、仮想FetchReach、goal以外の報酬で検証。定理2と付録定理8が別々の成立条件を与える。",
+    "research_question": "報酬なし事前学習から新報酬に追加RLなしで応える。",
+    "key_contribution": "有限ランク、探索、報酬標本、連続空間での密度・特異項の扱いが制約。",
+    "methodology": "方策依存のsuccessor measureを共有Bとタスク条件付けFで分解し、自らが誘導する方策の測度をTDで合わせる。",
+    "main_results": "離散・連続迷路、MsPacman画像、仮想FetchReach、goal以外の報酬で検証。定理2と付録定理8が別々の成立条件を与える。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-barreto2017",
+      "P-onestep2026"
+    ],
+    "related_formula_ids": [
+      "F13",
+      "F17",
+      "F24",
+      "F25",
+      "F26",
+      "F27",
+      "F28"
+    ],
+    "related_claim_ids": [
+      "CL04"
+    ],
+    "code_url": "https://github.com/facebookresearch/controllable_agent",
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Verified",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "preprint",
+        "url": "https://arxiv.org/abs/2103.07945",
+        "doi": "10.48550/arXiv.2103.07945"
+      }
+    ],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 9位",
+      "Step 2 data/papers.json#touati2021"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-brunec2022",
+    "title": "Predictive Representations in Hippocampal and Prefrontal Hierarchies",
+    "authors": [
+      "Iva K. Brunec",
+      "Ida Momennejad"
+    ],
+    "year": 2022,
+    "publication_date": null,
+    "venue": "The Journal of Neuroscience",
+    "doi": "10.1523/JNEUROSCI.1327-21.2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34799416/",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "海馬と前頭前皮質の活動に異なる予測時間尺度と整合するパターンを報告。",
+    "research_question": null,
+    "key_contribution": "海馬と前頭前皮質の活動に異なる予測時間尺度と整合するパターンを報告。",
+    "methodology": null,
+    "main_results": "海馬と前頭前皮質の活動に異なる予測時間尺度と整合するパターンを報告。",
+    "limitations": "モデルの割引率と生理的時定数は個別に扱う。",
+    "evidence_types": [
+      "E04"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL13",
+      "CL14"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "erratum",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35379704/",
+        "doi": null
+      }
+    ],
+    "source_locators": [
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-lecun2022",
+    "title": "A Path Towards Autonomous Machine Intelligence",
+    "authors": [
+      "Yann LeCun"
+    ],
+    "year": 2022,
+    "publication_date": "2022-06-27",
+    "venue": "OpenReview manuscript",
+    "doi": null,
+    "url": "https://openreview.net/pdf?id=BZ5a1r-kVsf",
+    "preprint_url": null,
+    "publication_status": "position_paper",
+    "primary_category": "C07",
+    "secondary_categories": [],
+    "relevance": "Adjacent",
+    "learning_level": "Advanced",
+    "priority": "reference",
+    "abstract_summary_ja": "未観測・将来情報を潜在表現で予測するJEPAを含む研究構想。",
+    "research_question": null,
+    "key_contribution": "未観測・将来情報を潜在表現で予測するJEPAを含む研究構想。",
+    "methodology": null,
+    "main_results": "未観測・将来情報を潜在表現で予測するJEPAを含む研究構想。",
+    "limitations": "ポジションペーパー。SRの演算子との等価性は導かれない。",
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL15"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Partial",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-ekman2023",
+    "title": "Successor-like representation guides the prediction of future events in human visual cortex and hippocampus",
+    "authors": [
+      "Matthias Ekman",
+      "Sarah Kusch",
+      "Floris P. de Lange"
+    ],
+    "year": 2023,
+    "publication_date": "2023-02-02",
+    "venue": "eLife",
+    "doi": "10.7554/eLife.78904",
+    "url": "https://elifesciences.org/articles/78904",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "視覚系列で未来方向・系列距離に依存する表象を視覚皮質と海馬で報告。",
+    "research_question": null,
+    "key_contribution": "視覚系列で未来方向・系列距離に依存する表象を視覚皮質と海馬で報告。",
+    "methodology": null,
+    "main_results": "視覚系列で未来方向・系列距離に依存する表象を視覚皮質と海馬で報告。",
+    "limitations": "予測表象の存在と学習則・回路の同定は別の課題。",
+    "evidence_types": [
+      "E04"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL06",
+      "CL08"
+    ],
+    "code_url": "https://elifesciences.org/articles/78904#data-availability",
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録",
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-neuralrules2023",
+    "title": "Neural learning rules for generating flexible predictions and computing the successor representation",
+    "authors": [
+      "Ching Fang",
+      "Dmitriy Aronov",
+      "L. F. Abbott",
+      "Emily L. Mackevicius"
+    ],
+    "year": 2023,
+    "publication_date": "2023-03-16",
+    "venue": "eLife",
+    "doi": "10.7554/eLife.80680",
+    "url": "https://elifesciences.org/articles/80680",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "再帰回路と局所学習則による予測計算の実現可能性、ゲインによる予測範囲の調整を示す。",
+    "research_question": null,
+    "key_contribution": "再帰回路と局所学習則による予測計算の実現可能性、ゲインによる予測範囲の調整を示す。",
+    "methodology": null,
+    "main_results": "再帰回路と局所学習則による予測計算の実現可能性、ゲインによる予測範囲の調整を示す。",
+    "limitations": "計算モデル上の実現可能性。生体での採用は課題。",
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL12",
+      "CL13"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-carvalho2024",
+    "title": "Predictive Representations: Building Blocks of Intelligence",
+    "authors": [
+      "Wilka Carvalho",
+      "Momchil S. Tomov",
+      "William de Cothi",
+      "Caswell Barry",
+      "Samuel J. Gershman"
+    ],
+    "year": 2024,
+    "publication_date": null,
+    "venue": "Neural Computation 36(11), 2225–2298",
+    "doi": "10.1162/neco_a_01705",
+    "url": "https://doi.org/10.1162/neco_a_01705",
+    "preprint_url": null,
+    "publication_status": "journal_review",
+    "primary_category": "C01",
+    "secondary_categories": [
+      "C03",
+      "C07"
+    ],
+    "relevance": "Core",
+    "learning_level": "Entry",
+    "priority": "introductory",
+    "abstract_summary_ja": "AIと神経科学の既存結果を統合するレビュー。",
+    "research_question": "SR、SF、successor modelsがどこで接続するか。",
+    "key_contribution": "表現の実用上の圧縮と、完全な表形式resolventの厳密な回収可能性を区別して読む。",
+    "methodology": "期待占有度、時間抽象化された生成、特徴累積を異なる表現として整理。",
+    "main_results": "AIと神経科学の既存結果を統合するレビュー。",
+    "limitations": null,
+    "evidence_types": [
+      "E07"
+    ],
+    "related_paper_ids": [
+      "P-dayan1993",
+      "P-janner2020",
+      "P-stachenfeld2017"
+    ],
+    "related_formula_ids": [
+      "F07"
+    ],
+    "related_claim_ids": [
+      "CL15"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 Research Survey／入門10本 10位",
+      "Step 2 data/papers.json#carvalho2024"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-dispo2024",
+    "title": "Distributional Successor Features Enable Zero-Shot Policy Optimization",
+    "authors": [
+      "Chuning Zhu",
+      "Xinqi Wang",
+      "Tyler Han",
+      "Simon Shaolei Du",
+      "Abhishek Gupta"
+    ],
+    "year": 2024,
+    "publication_date": null,
+    "venue": "NeurIPS 37",
+    "doi": null,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e15ef893e137cd40e6c7313a04307437-Abstract-Conference.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C06",
+    "secondary_categories": [
+      "C07"
+    ],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "シミュレートされたロボティクスの複数タスクでzero-shot最適化を評価。",
+    "research_question": "SFの平均だけでは候補となる異なる将来結果を分離しにくい。",
+    "key_contribution": "行動データが含む実現可能な帰結に依存。平均の置換と分布上の最適化は別操作。",
+    "methodology": "固定行動データ下の累積特徴の分布を拡散モデルで学び、選択された結果を実現する条件付き方策を作る。",
+    "main_results": "シミュレートされたロボティクスの複数タスクでzero-shot最適化を評価。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-touati2021",
+      "P-lu2026"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": "https://github.com/WEIRDLabUW/dispo",
+    "data_url": null,
+    "verification_status": "Partial",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#dispo2024",
+      "Step 1 Research Survey／本文の言及"
+    ],
+    "bibliographic_identifiers": {
+      "unconfirmed_source_doi": "10.52202/079017-3959"
+    }
+  },
+  {
+    "paper_id": "P-fre2024",
+    "title": "Unsupervised Zero-Shot Reinforcement Learning via Functional Reward Encodings",
+    "authors": [
+      "Kevin Frans",
+      "Seohong Park",
+      "Pieter Abbeel",
+      "Sergey Levine"
+    ],
+    "year": 2024,
+    "publication_date": null,
+    "venue": "ICML, PMLR 235, 13927–13942",
+    "doi": null,
+    "url": "https://proceedings.mlr.press/v235/frans24a.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C06",
+    "secondary_categories": [],
+    "relevance": "Related",
+    "learning_level": "Middle",
+    "priority": "reference",
+    "abstract_summary_ja": "下流報酬の少数ラベルでナビゲーションや操作のシミュレーションへ転移。",
+    "research_question": "線形モーメント以外で新タスクの報酬関数を伝える。",
+    "key_contribution": "入力報酬例と事前学習したタスク分布に依存。FBの定理2はそのまま適用されない。",
+    "methodology": "状態・報酬の点集合をTransformer VAEで符号化し、タスク条件付きのoffline制御を事前学習。",
+    "main_results": "下流報酬の少数ラベルでナビゲーションや操作のシミュレーションへ転移。",
+    "limitations": null,
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-touati2021",
+      "P-breeze2025"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": "https://github.com/kvfrans/fre",
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#fre2024"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-hippotemporal2024",
+    "title": "Human hippocampal and entorhinal neurons encode the temporal structure of experience",
+    "authors": [
+      "Pawel Tacikowski",
+      "Güldamla Kalender",
+      "Davide Ciliberti",
+      "Itzhak Fried"
+    ],
+    "year": 2024,
+    "publication_date": "2024-09-25",
+    "venue": "Nature",
+    "doi": "10.1038/s41586-024-07973-1",
+    "url": "https://www.nature.com/articles/s41586-024-07973-1",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Related",
+    "learning_level": "Middle",
+    "priority": "reference",
+    "abstract_summary_ja": "系列経験とともに海馬・内嗅皮質の単一ニューロン表象が変化。予測関連の集団構造とリプレイも報告。",
+    "research_question": null,
+    "key_contribution": "系列経験とともに海馬・内嗅皮質の単一ニューロン表象が変化。予測関連の集団構造とリプレイも報告。",
+    "methodology": null,
+    "main_results": "系列経験とともに海馬・内嗅皮質の単一ニューロン表象が変化。予測関連の集団構造とリプレイも報告。",
+    "limitations": "臨床上の理由で電極を留置した参加者。一般化・機構の同定に限界。",
+    "evidence_types": [
+      "E05"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL08"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-jeen2024",
+    "title": "Zero-Shot Reinforcement Learning from Low Quality Data",
+    "authors": [
+      "Scott Jeen",
+      "Tom Bewley",
+      "Jonathan M. Cullen"
+    ],
+    "year": 2024,
+    "publication_date": null,
+    "venue": "NeurIPS 37",
+    "doi": null,
+    "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/1e38b2a0b77541b14a3315c99697b835-Abstract-Conference.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C06",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "データ品質を変えた複数環境で、低品質データでは非保守型を上回り高品質では同等以上と報告。",
+    "research_question": "小規模・均質なofflineデータでFBが劣化する。",
+    "key_contribution": "保守性は欠損経験を作り出せない。質と被覆率を区別して読む。",
+    "methodology": "OOD行動を過信しないvalue-conservativeおよびmeasure-conservative学習を導入。",
+    "main_results": "データ品質を変えた複数環境で、低品質データでは非保守型を上回り高品質では同等以上と報告。",
+    "limitations": null,
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-breeze2025"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": "https://github.com/enjeeneer/zero-shot-rl",
+    "data_url": null,
+    "verification_status": "Partial",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#jeen2024",
+      "Step 1 Research Survey／本文の言及"
+    ],
+    "bibliographic_identifiers": {
+      "unconfirmed_source_doi": "10.52202/079017-0538"
+    }
+  },
+  {
+    "paper_id": "P-simplesf2024",
+    "title": "Learning Successor Features the Simple Way",
+    "authors": [
+      "Raymond Chua",
+      "Arna Ghosh",
+      "Christos Kaplanis",
+      "Blake A. Richards",
+      "Doina Precup"
+    ],
+    "year": 2024,
+    "publication_date": null,
+    "venue": "NeurIPS 37",
+    "doi": null,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/597254dc45be8c166d3ccf0ba2d56325-Abstract-Conference.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C02",
+    "secondary_categories": [
+      "C07"
+    ],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "MiniGrid・MiniWorldの単一・継続タスクで既存SFに同等以上、学習時間の改善を報告。",
+    "research_question": "ピクセルからのSF学習がcollapseしやすく、既存回避策は複雑。",
+    "key_contribution": "報酬で特徴を拘束するため、完全reward-freeなFBとは訓練条件が異なる。事前学習時の報酬範囲外は要検証。",
+    "methodology": "事前学習を省き、特徴TDと報酬予測の損失でSFを学ぶ。",
+    "main_results": "MiniGrid・MiniWorldの単一・継続タスクで既存SFに同等以上、学習時間の改善を報告。",
+    "limitations": null,
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-kulkarni2016"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Partial",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#simplesf2024",
+      "Step 1 Research Survey／本文の言及"
+    ],
+    "bibliographic_identifiers": {
+      "unconfirmed_source_doi": "10.52202/079017-1582"
+    }
+  },
+  {
+    "paper_id": "P-abstractmodels2025",
+    "title": "Humans rationally balance detailed and temporally abstract world models",
+    "authors": [
+      "Ari E. Kahn",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2025,
+    "publication_date": "2025-01-04",
+    "venue": "Communications Psychology",
+    "doi": "10.1038/s44271-024-00169-3",
+    "url": "https://www.nature.com/articles/s44271-024-00169-3",
+    "preprint_url": "https://www.biorxiv.org/content/10.1101/2023.11.28.569070v2",
+    "publication_status": "journal",
+    "primary_category": "C04",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "環境の予測可能性に応じてSR様とMB様の選択の寄与が変化した。",
+    "research_question": null,
+    "key_contribution": "環境の予測可能性に応じてSR様とMB様の選択の寄与が変化した。",
+    "methodology": null,
+    "main_results": "環境の予測可能性に応じてSR様とMB様の選択の寄与が変化した。",
+    "limitations": "課題と比較モデルに依存。正式刊行は2025年。",
+    "evidence_types": [
+      "E03",
+      "E02"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL14"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Verified",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "publisher_correction",
+        "url": "https://doi.org/10.1038/s44271-025-00194-w",
+        "doi": "10.1038/s44271-025-00194-w"
+      },
+      {
+        "kind": "preprint",
+        "url": "https://www.biorxiv.org/content/10.1101/2023.11.28.569070v2",
+        "doi": "10.1101/2023.11.28.569070"
+      }
+    ],
+    "source_locators": [
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-breeze2025",
+    "title": "Towards Robust Zero-Shot Reinforcement Learning",
+    "authors": [
+      "Kexin Zheng",
+      "Lauriane Teyssier",
+      "Yinan Zheng",
+      "Yu Luo",
+      "Xianyuan Zhan"
+    ],
+    "year": 2025,
+    "publication_date": null,
+    "venue": "NeurIPS 38",
+    "doi": null,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bdff657cb9351656c025da8e1dc538a4-Abstract-Conference.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C06",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "ExORL・D4RL Kitchenで強いベースラインに対し最良付近のスコアと頑健性を報告。",
+    "research_question": "offline FBが分布外行動と表現不足の影響を受ける。",
+    "key_contribution": "OOD actionへの頑健性と、テストで遷移核が変わる頑健性は個別に評価が必要。",
+    "methodology": "in-sampleの行動正則化、タスク条件付き拡散方策、attentionによる表現を組み合わせる。",
+    "main_results": "ExORL・D4RL Kitchenで強いベースラインに対し最良付近のスコアと頑健性を報告。",
+    "limitations": null,
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-jeen2024"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": "https://github.com/Whiterrrrr/BREEZE",
+    "data_url": null,
+    "verification_status": "Partial",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#breeze2025"
+    ],
+    "bibliographic_identifiers": {
+      "unconfirmed_source_doi": "10.52202/085713-4365"
+    }
+  },
+  {
+    "paper_id": "P-dvfb2025",
+    "title": "Unsupervised Zero-Shot Reinforcement Learning via Dual-Value Forward-Backward Representation",
+    "authors": [
+      "Jingbo Sun",
+      "Songjun Tu",
+      "Qichao Zhang",
+      "Haoran Li",
+      "Xin Liu",
+      "Yaran Chen",
+      "Ke Chen",
+      "Dongbin Zhao"
+    ],
+    "year": 2025,
+    "publication_date": null,
+    "venue": "ICLR 2025",
+    "doi": null,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/400693b9f90cd47ceae029071950179d-Abstract-Conference.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C06",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "論文の12タスクでzero-shot比較の改善、10タスクでfine-tuning適応の優位を報告。",
+    "research_question": "オンラインreward-free学習で探索が偏り、zero-shot制御に必要な測度が学べない。",
+    "key_contribution": "オンライン収集の改善。既存offlineログの欠損を補完する方法とは条件が異なる。",
+    "methodology": "技能価値と探索価値を分離し、contrastive entropyによる内在報酬で探索範囲を広げる。",
+    "main_results": "論文の12タスクでzero-shot比較の改善、10タスクでfine-tuning適応の優位を報告。",
+    "limitations": null,
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-touati2021"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#dvfb2025"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-kahn2025",
+    "title": "Trial-by-trial learning of successor representations in human behavior",
+    "authors": [
+      "Ari E. Kahn",
+      "Dani S. Bassett",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2025,
+    "publication_date": "2025-11-17",
+    "venue": "PLOS Computational Biology",
+    "doi": "10.1371/journal.pcbi.1013696",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013696",
+    "preprint_url": "https://pubmed.ncbi.nlm.nih.gov/40667003/",
+    "publication_status": "journal",
+    "primary_category": "C04",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "グラフ系列課題で試行ごとの反応時間を解析し、比較した学習則の中で適格度トレースを支持。",
+    "research_question": null,
+    "key_contribution": "グラフ系列課題で試行ごとの反応時間を解析し、比較した学習則の中で適格度トレースを支持。",
+    "methodology": null,
+    "main_results": "グラフ系列課題で試行ごとの反応時間を解析し、比較した学習則の中で適格度トレースを支持。",
+    "limitations": "recencyとの分離とbootstrap比較の検出力に注意。",
+    "evidence_types": [
+      "E03",
+      "E02"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL10"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Verified",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "preprint",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40667003/",
+        "doi": null
+      }
+    ],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録",
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-motivo2025",
+    "title": "Zero-Shot Whole-Body Humanoid Control via Behavioral Foundation Models",
+    "authors": [
+      "Andrea Tirinzoni",
+      "Ahmed Touati",
+      "Jesse Farebrother",
+      "Mateusz Guzek",
+      "Anssi Kanervisto",
+      "Yingchen Xu",
+      "Alessandro Lazaric",
+      "Matteo Pirotta"
+    ],
+    "year": 2025,
+    "publication_date": null,
+    "venue": "ICLR 2025",
+    "doi": null,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/37611b0fc2b65cdbb60865af5f6cf453-Abstract-Conference.html",
+    "preprint_url": null,
+    "publication_status": "conference",
+    "primary_category": "C06",
+    "secondary_categories": [
+      "C07"
+    ],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "仮想ヒューマノイドで追跡、姿勢到達、目標報酬の最適化を実演。",
+    "research_question": "全身制御でzero-shotのタスク幅と人らしい運動を両立させる。",
+    "key_contribution": "シミュレータ内のオンライン学習とモーションキャプチャを使用。実機での結果はこの論文に含まれない。先行公開は2024年。",
+    "methodology": "FB-CPRは観測のみの動作軌跡を報酬・方策と同じ潜在に入れ、条件付き識別器で方策を正則化する。",
+    "main_results": "仮想ヒューマノイドで追跡、姿勢到達、目標報酬の最適化を実演。",
+    "limitations": null,
+    "evidence_types": [
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-touati2021",
+      "P-dvfb2025"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": "https://github.com/facebookresearch/metamotivo",
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "project_announcement_2024",
+        "url": "https://ai.meta.com/research/publications/zero-shot-whole-body-humanoid-control-via-behavioral-foundation-models/",
+        "doi": null
+      }
+    ],
+    "source_locators": [
+      "Step 2 data/papers.json#motivo2025"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-ollivier2025",
+    "title": "Which Features are Best for Successor Features?",
+    "authors": [
+      "Yann Ollivier"
+    ],
+    "year": 2025,
+    "publication_date": null,
+    "venue": "arXiv:2502.10790",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2502.10790",
+    "preprint_url": "https://arxiv.org/abs/2502.10790",
+    "publication_status": "preprint",
+    "primary_category": "C01",
+    "secondary_categories": [
+      "C05",
+      "C06"
+    ],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "主結果は解析。決定的環境でγが1に近い場合の簡約は対称化した逆Laplacianの固有関数。",
+    "research_question": "下流報酬が特徴の線形包に収まらない場合に何を基底にするか。",
+    "key_contribution": "一般のLaplacian固有関数との同一性や、正則化なしでの最適性は導かれない。",
+    "methodology": "強い行動模倣正則化のもと、ランダム目標・密なGaussian・散在疎報酬に共通する最適特徴を作用素で求める。",
+    "main_results": "主結果は解析。決定的環境でγが1に近い場合の簡約は対称化した逆Laplacianの固有関数。",
+    "limitations": null,
+    "evidence_types": [
+      "E01"
+    ],
+    "related_paper_ids": [
+      "P-barreto2017",
+      "P-touati2021"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": "10.48550/arXiv.2502.10790",
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#ollivier2025",
+      "Step 1 Research Survey／本文の言及"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-replaycomp2025",
+    "title": "Constructing future behavior in the hippocampal formation through composition and replay",
+    "authors": [
+      "Jacob J. W. Bakermans",
+      "Joseph Warren",
+      "James C. R. Whittington",
+      "Timothy E. J. Behrens"
+    ],
+    "year": 2025,
+    "publication_date": "2025-03-10",
+    "venue": "Nature Neuroscience",
+    "doi": "10.1038/s41593-025-01908-3",
+    "url": "https://www.nature.com/articles/s41593-025-01908-3",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Related",
+    "learning_level": "Middle",
+    "priority": "reference",
+    "abstract_summary_ja": "再利用可能な構成要素を組み合わせる地図モデルを提案し、既存記録でリプレイに関する予測を検討。",
+    "research_question": null,
+    "key_contribution": "再利用可能な構成要素を組み合わせる地図モデルを提案し、既存記録でリプレイに関する予測を検討。",
+    "methodology": null,
+    "main_results": "再利用可能な構成要素を組み合わせる地図モデルを提案し、既存記録でリプレイに関する予測を検討。",
+    "limitations": "再解析とモデル検証。SR学習の因果介入ではない。",
+    "evidence_types": [
+      "E02",
+      "E05"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL06",
+      "CL14"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-wittkuhn2025",
+    "title": "Replay in the human visual cortex during brief task pauses is linked to implicit learning of successor representations",
+    "authors": [
+      "Lennart Wittkuhn",
+      "Lena M. Krippner",
+      "Christoph Koch",
+      "Nicolas W. Schuck"
+    ],
+    "year": 2025,
+    "publication_date": "2025-08-22",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.2507516122",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40844766/",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "短い休止中の視覚皮質リプレイと暗黙のSR型学習指標の関連を報告。",
+    "research_question": null,
+    "key_contribution": "短い休止中の視覚皮質リプレイと暗黙のSR型学習指標の関連を報告。",
+    "methodology": null,
+    "main_results": "短い休止中の視覚皮質リプレイと暗黙のSR型学習指標の関連を報告。",
+    "limitations": "観察上の関連。リプレイの因果的必要性は未確定。",
+    "evidence_types": [
+      "E04",
+      "E03"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL11"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 1 報告書の本文・引用に対応する書誌を原典から採録",
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-lu2026",
+    "title": "Tackling value estimation bias in successor features by distributional reinforcement learning",
+    "authors": [
+      "Mengxiao Lu",
+      "Yirui Zhou",
+      "Shaorong Xie",
+      "Yaxin Peng",
+      "Xiaofeng Zhang",
+      "Yangchun Zhang"
+    ],
+    "year": 2026,
+    "publication_date": null,
+    "venue": "Applied Soft Computing 193, 114814",
+    "doi": "10.1016/j.asoc.2026.114814",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1568494626002620",
+    "preprint_url": null,
+    "publication_status": "journal",
+    "primary_category": "C02",
+    "secondary_categories": [
+      "C06"
+    ],
+    "relevance": "Related",
+    "learning_level": "Middle",
+    "priority": "reference",
+    "abstract_summary_ja": "原著は理論・実験でバイアスを示し、DSF/DGPIによる軽減を報告。",
+    "research_question": "SF/GPIの価値推定の過小評価を扱う。",
+    "key_contribution": "ここでは出版社の公開要旨を確認。評価ベンチマーク別の効果量は未抽出。",
+    "methodology": "Distributional SFとDistributional GPIを導入し、単一・多目的のSFアルゴリズムに適用する。",
+    "main_results": "原著は理論・実験でバイアスを示し、DSF/DGPIによる軽減を報告。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-barreto2017",
+      "P-dispo2024"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#lu2026"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-onestep2026",
+    "title": "Can We Really Learn One Representation to Optimize All Rewards?",
+    "authors": [
+      "Chongyi Zheng",
+      "Royina Karegoudra Jayanth",
+      "Benjamin Eysenbach"
+    ],
+    "year": 2026,
+    "publication_date": null,
+    "venue": "arXiv:2602.11399v2",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2602.11399v2",
+    "preprint_url": "https://arxiv.org/abs/2602.11399v2",
+    "publication_status": "preprint",
+    "primary_category": "C06",
+    "secondary_categories": [
+      "C01"
+    ],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "著者は例題と10連続制御ドメインで表現誤差が最大規模で小さくなり、v2要旨ではzero-shot平均+24%と報告。",
+    "research_question": "FB表現の存在条件と実際の学習収束は同じか。",
+    "key_contribution": "一段改善を任意報酬の最適制御保証と読まない。採択先を一次情報で確認できた版は未特定。",
+    "methodology": "低ランクのsuccessor measure比の回帰を解析し、one-step FBで固定方策評価と一段改善に分ける。",
+    "main_results": "著者は例題と10連続制御ドメインで表現誤差が最大規模で小さくなり、v2要旨ではzero-shot平均+24%と報告。",
+    "limitations": null,
+    "evidence_types": [
+      "E01",
+      "E02"
+    ],
+    "related_paper_ids": [
+      "P-touati2021"
+    ],
+    "related_formula_ids": [],
+    "related_claim_ids": [],
+    "code_url": "https://chongyi-zheng.github.io/onestep-fb/",
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": "10.48550/arXiv.2602.11399",
+    "versions": [],
+    "source_locators": [
+      "Step 2 data/papers.json#onestep2026"
+    ],
+    "bibliographic_identifiers": {}
+  },
+  {
+    "paper_id": "P-subiculum2026",
+    "title": "Subicular spatial codes arise from predictive mapping",
+    "authors": [
+      "Lauren Bennett",
+      "William de Cothi",
+      "Laurenz Muessig",
+      "Fábio R. Rodrigues",
+      "Francesca Cacucci",
+      "Tom J. Wills",
+      "Yanjun Sun",
+      "Lisa M. Giocomo",
+      "Colin Lever",
+      "Steven Poulter",
+      "Caswell Barry"
+    ],
+    "year": 2026,
+    "publication_date": "2026-08-31",
+    "venue": "Nature Communications",
+    "doi": "10.1038/s41467-026-76686-y",
+    "url": "https://www.nature.com/articles/s41467-026-76686-y",
+    "preprint_url": "https://pubmed.ncbi.nlm.nih.gov/39574744/",
+    "publication_status": "journal",
+    "primary_category": "C03",
+    "secondary_categories": [],
+    "relevance": "Core",
+    "learning_level": "Middle",
+    "priority": "featured",
+    "abstract_summary_ja": "海馬台の空間活動と予測地図モデルの対応を検討。",
+    "research_question": null,
+    "key_contribution": "海馬台の空間活動と予測地図モデルの対応を検討。",
+    "methodology": null,
+    "main_results": "海馬台の空間活動と予測地図モデルの対応を検討。",
+    "limitations": "記録・モデル比較での対応。領域差の一般化には追試が必要。",
+    "evidence_types": [
+      "E05",
+      "E02"
+    ],
+    "related_paper_ids": [],
+    "related_formula_ids": [],
+    "related_claim_ids": [
+      "CL06"
+    ],
+    "code_url": null,
+    "data_url": null,
+    "verification_status": "Verified",
+    "content_verification_status": "Partial",
+    "doi_preprint": null,
+    "versions": [
+      {
+        "kind": "preprint",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39574744/",
+        "doi": null
+      }
+    ],
+    "source_locators": [
+      "Step 3 報告書の本文・引用に対応する書誌を原典から採録"
+    ],
+    "bibliographic_identifiers": {}
+  }
+]

@@ -1,0 +1,47 @@
+name: Deploy inventoried static site
+on:
+  workflow_dispatch:
+    inputs:
+      approved:
+        description: Deploy the approved static files to GitHub Pages
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: inputs.approved && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Inspect exact distribution inventory
+        env:
+          PAGES_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          test "$PAGES_PATH" = /successor-representation-landscape
+          cd site
+          test -z "$(find . -type l -print)"
+          diff -u <(cut -c 67- ../SHA256SUMS | LC_ALL=C sort) <(find . -type f -print | LC_ALL=C sort)
+          sha256sum --strict --check ../SHA256SUMS
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+  deploy:
+    if: inputs.approved
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

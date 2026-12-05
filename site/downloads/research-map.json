@@ -1,0 +1,1737 @@
+{
+  "nodes": [
+    {
+      "node_id": "C01",
+      "label": "数理・強化学習の基礎",
+      "node_type": "Research Area",
+      "entity_id": "C01"
+    },
+    {
+      "node_id": "C02",
+      "label": "転移学習・汎化",
+      "node_type": "Research Area",
+      "entity_id": "C02"
+    },
+    {
+      "node_id": "C03",
+      "label": "神経科学",
+      "node_type": "Research Area",
+      "entity_id": "C03"
+    },
+    {
+      "node_id": "C04",
+      "label": "認知・意思決定",
+      "node_type": "Research Area",
+      "entity_id": "C04"
+    },
+    {
+      "node_id": "C05",
+      "label": "グラフ・スペクトル解析・時間抽象化",
+      "node_type": "Research Area",
+      "entity_id": "C05"
+    },
+    {
+      "node_id": "C06",
+      "label": "Zero-shot・教師なし・Generalist RL",
+      "node_type": "Research Area",
+      "entity_id": "C06"
+    },
+    {
+      "node_id": "C07",
+      "label": "応用・他領域との統合",
+      "node_type": "Research Area",
+      "entity_id": "C07"
+    },
+    {
+      "node_id": "P-sutton1988",
+      "label": "Learning to Predict by the Methods of Temporal Differences",
+      "node_type": "Research Paper",
+      "entity_id": "P-sutton1988"
+    },
+    {
+      "node_id": "P-dayan1993",
+      "label": "Improving Generalization for Temporal Difference Learning: The Successor Representation",
+      "node_type": "Research Paper",
+      "entity_id": "P-dayan1993"
+    },
+    {
+      "node_id": "P-sutton1999",
+      "label": "Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning",
+      "node_type": "Research Paper",
+      "entity_id": "P-sutton1999"
+    },
+    {
+      "node_id": "P-mahadevan2007",
+      "label": "Proto-value Functions: A Laplacian Framework for Learning Representation and Control in Markov Decision Processes",
+      "node_type": "Research Paper",
+      "entity_id": "P-mahadevan2007"
+    },
+    {
+      "node_id": "P-kulkarni2016",
+      "label": "Deep Successor Reinforcement Learning",
+      "node_type": "Research Paper",
+      "entity_id": "P-kulkarni2016"
+    },
+    {
+      "node_id": "P-barreto2017",
+      "label": "Successor Features for Transfer in Reinforcement Learning",
+      "node_type": "Research Paper",
+      "entity_id": "P-barreto2017"
+    },
+    {
+      "node_id": "P-russek2017",
+      "label": "Predictive representations can link model-based reinforcement learning to model-free mechanisms",
+      "node_type": "Research Paper",
+      "entity_id": "P-russek2017"
+    },
+    {
+      "node_id": "P-momennejad2017",
+      "label": "The successor representation in human reinforcement learning",
+      "node_type": "Research Paper",
+      "entity_id": "P-momennejad2017"
+    },
+    {
+      "node_id": "P-stachenfeld2017",
+      "label": "The hippocampus as a predictive map",
+      "node_type": "Research Paper",
+      "entity_id": "P-stachenfeld2017"
+    },
+    {
+      "node_id": "P-machado2017",
+      "label": "A Laplacian Framework for Option Discovery in Reinforcement Learning",
+      "node_type": "Research Paper",
+      "entity_id": "P-machado2017"
+    },
+    {
+      "node_id": "P-machado2018",
+      "label": "Eigenoption Discovery through the Deep Successor Representation",
+      "node_type": "Research Paper",
+      "entity_id": "P-machado2018"
+    },
+    {
+      "node_id": "P-gershman2018",
+      "label": "The Successor Representation: Its Computational Logic and Neural Substrates",
+      "node_type": "Research Paper",
+      "entity_id": "P-gershman2018"
+    },
+    {
+      "node_id": "P-barreto2018",
+      "label": "Transfer in Deep Reinforcement Learning Using Successor Features and Generalised Policy Improvement",
+      "node_type": "Research Paper",
+      "entity_id": "P-barreto2018"
+    },
+    {
+      "node_id": "P-borsa2019",
+      "label": "Universal Successor Features Approximators",
+      "node_type": "Research Paper",
+      "entity_id": "P-borsa2019"
+    },
+    {
+      "node_id": "P-option2019",
+      "label": "The Option Keyboard: Combining Skills in Reinforcement Learning",
+      "node_type": "Research Paper",
+      "entity_id": "P-option2019"
+    },
+    {
+      "node_id": "P-barreto2020",
+      "label": "Fast reinforcement learning with generalized policy updates",
+      "node_type": "Research Paper",
+      "entity_id": "P-barreto2020"
+    },
+    {
+      "node_id": "P-momennejad2020",
+      "label": "Learning Structures: Predictive Representations, Replay, and Generalization",
+      "node_type": "Research Paper",
+      "entity_id": "P-momennejad2020"
+    },
+    {
+      "node_id": "P-janner2020",
+      "label": "Gamma-Models: Generative Temporal Difference Learning for Infinite-Horizon Prediction",
+      "node_type": "Research Paper",
+      "entity_id": "P-janner2020"
+    },
+    {
+      "node_id": "P-touati2021",
+      "label": "Learning One Representation to Optimize All Rewards",
+      "node_type": "Research Paper",
+      "entity_id": "P-touati2021"
+    },
+    {
+      "node_id": "P-carvalho2024",
+      "label": "Predictive Representations: Building Blocks of Intelligence",
+      "node_type": "Research Paper",
+      "entity_id": "P-carvalho2024"
+    },
+    {
+      "node_id": "P-simplesf2024",
+      "label": "Learning Successor Features the Simple Way",
+      "node_type": "Research Paper",
+      "entity_id": "P-simplesf2024"
+    },
+    {
+      "node_id": "P-dispo2024",
+      "label": "Distributional Successor Features Enable Zero-Shot Policy Optimization",
+      "node_type": "Research Paper",
+      "entity_id": "P-dispo2024"
+    },
+    {
+      "node_id": "P-jeen2024",
+      "label": "Zero-Shot Reinforcement Learning from Low Quality Data",
+      "node_type": "Research Paper",
+      "entity_id": "P-jeen2024"
+    },
+    {
+      "node_id": "P-fre2024",
+      "label": "Unsupervised Zero-Shot Reinforcement Learning via Functional Reward Encodings",
+      "node_type": "Research Paper",
+      "entity_id": "P-fre2024"
+    },
+    {
+      "node_id": "P-dvfb2025",
+      "label": "Unsupervised Zero-Shot Reinforcement Learning via Dual-Value Forward-Backward Representation",
+      "node_type": "Research Paper",
+      "entity_id": "P-dvfb2025"
+    },
+    {
+      "node_id": "P-breeze2025",
+      "label": "Towards Robust Zero-Shot Reinforcement Learning",
+      "node_type": "Research Paper",
+      "entity_id": "P-breeze2025"
+    },
+    {
+      "node_id": "P-motivo2025",
+      "label": "Zero-Shot Whole-Body Humanoid Control via Behavioral Foundation Models",
+      "node_type": "Research Paper",
+      "entity_id": "P-motivo2025"
+    },
+    {
+      "node_id": "P-ollivier2025",
+      "label": "Which Features are Best for Successor Features?",
+      "node_type": "Research Paper",
+      "entity_id": "P-ollivier2025"
+    },
+    {
+      "node_id": "P-lu2026",
+      "label": "Tackling value estimation bias in successor features by distributional reinforcement learning",
+      "node_type": "Research Paper",
+      "entity_id": "P-lu2026"
+    },
+    {
+      "node_id": "P-onestep2026",
+      "label": "Can We Really Learn One Representation to Optimize All Rewards?",
+      "node_type": "Research Paper",
+      "entity_id": "P-onestep2026"
+    },
+    {
+      "node_id": "P-tolman1948",
+      "label": "Cognitive maps in rats and men",
+      "node_type": "Research Paper",
+      "entity_id": "P-tolman1948"
+    },
+    {
+      "node_id": "P-okeefe1971",
+      "label": "The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-moving rat",
+      "node_type": "Research Paper",
+      "entity_id": "P-okeefe1971"
+    },
+    {
+      "node_id": "P-hafting2005",
+      "label": "Microstructure of a spatial map in the entorhinal cortex",
+      "node_type": "Research Paper",
+      "entity_id": "P-hafting2005"
+    },
+    {
+      "node_id": "P-gershman2012",
+      "label": "The successor representation and temporal context",
+      "node_type": "Research Paper",
+      "entity_id": "P-gershman2012"
+    },
+    {
+      "node_id": "P-schapiro2013",
+      "label": "Neural representations of events arise from temporal community structure",
+      "node_type": "Research Paper",
+      "entity_id": "P-schapiro2013"
+    },
+    {
+      "node_id": "P-garvert2017",
+      "label": "A map of abstract relational knowledge in the human hippocampal–entorhinal cortex",
+      "node_type": "Research Paper",
+      "entity_id": "P-garvert2017"
+    },
+    {
+      "node_id": "P-ekman2023",
+      "label": "Successor-like representation guides the prediction of future events in human visual cortex and hippocampus",
+      "node_type": "Research Paper",
+      "entity_id": "P-ekman2023"
+    },
+    {
+      "node_id": "P-kahn2025",
+      "label": "Trial-by-trial learning of successor representations in human behavior",
+      "node_type": "Research Paper",
+      "entity_id": "P-kahn2025"
+    },
+    {
+      "node_id": "P-wittkuhn2025",
+      "label": "Replay in the human visual cortex during brief task pauses is linked to implicit learning of successor representations",
+      "node_type": "Research Paper",
+      "entity_id": "P-wittkuhn2025"
+    },
+    {
+      "node_id": "P-brunec2022",
+      "label": "Predictive Representations in Hippocampal and Prefrontal Hierarchies",
+      "node_type": "Research Paper",
+      "entity_id": "P-brunec2022"
+    },
+    {
+      "node_id": "P-neuralrules2023",
+      "label": "Neural learning rules for generating flexible predictions and computing the successor representation",
+      "node_type": "Research Paper",
+      "entity_id": "P-neuralrules2023"
+    },
+    {
+      "node_id": "P-subiculum2026",
+      "label": "Subicular spatial codes arise from predictive mapping",
+      "node_type": "Research Paper",
+      "entity_id": "P-subiculum2026"
+    },
+    {
+      "node_id": "P-hippotemporal2024",
+      "label": "Human hippocampal and entorhinal neurons encode the temporal structure of experience",
+      "node_type": "Research Paper",
+      "entity_id": "P-hippotemporal2024"
+    },
+    {
+      "node_id": "P-abstractmodels2025",
+      "label": "Humans rationally balance detailed and temporally abstract world models",
+      "node_type": "Research Paper",
+      "entity_id": "P-abstractmodels2025"
+    },
+    {
+      "node_id": "P-gardner2018",
+      "label": "Rethinking dopamine as generalized prediction error",
+      "node_type": "Research Paper",
+      "entity_id": "P-gardner2018"
+    },
+    {
+      "node_id": "P-replaycomp2025",
+      "label": "Constructing future behavior in the hippocampal formation through composition and replay",
+      "node_type": "Research Paper",
+      "entity_id": "P-replaycomp2025"
+    },
+    {
+      "node_id": "P-psr2001",
+      "label": "Predictive Representations of State",
+      "node_type": "Research Paper",
+      "entity_id": "P-psr2001"
+    },
+    {
+      "node_id": "P-worldmodels2018",
+      "label": "Recurrent World Models Facilitate Policy Evolution",
+      "node_type": "Research Paper",
+      "entity_id": "P-worldmodels2018"
+    },
+    {
+      "node_id": "P-lecun2022",
+      "label": "A Path Towards Autonomous Machine Intelligence",
+      "node_type": "Research Paper",
+      "entity_id": "P-lecun2022"
+    },
+    {
+      "node_id": "A01",
+      "label": "Tabular SR",
+      "node_type": "Algorithm",
+      "entity_id": "A01"
+    },
+    {
+      "node_id": "A02",
+      "label": "Monte Carlo SR",
+      "node_type": "Algorithm",
+      "entity_id": "A02"
+    },
+    {
+      "node_id": "A03",
+      "label": "TD-SR",
+      "node_type": "Algorithm",
+      "entity_id": "A03"
+    },
+    {
+      "node_id": "A04",
+      "label": "SR-Dyna",
+      "node_type": "Algorithm",
+      "entity_id": "A04"
+    },
+    {
+      "node_id": "A05",
+      "label": "Deep SR",
+      "node_type": "Algorithm",
+      "entity_id": "A05"
+    },
+    {
+      "node_id": "A06",
+      "label": "Successor Features",
+      "node_type": "Algorithm",
+      "entity_id": "A06"
+    },
+    {
+      "node_id": "A07",
+      "label": "SF + GPI",
+      "node_type": "Algorithm",
+      "entity_id": "A07"
+    },
+    {
+      "node_id": "A08",
+      "label": "Universal SF",
+      "node_type": "Algorithm",
+      "entity_id": "A08"
+    },
+    {
+      "node_id": "A09",
+      "label": "Eigenoptions",
+      "node_type": "Algorithm",
+      "entity_id": "A09"
+    },
+    {
+      "node_id": "A10",
+      "label": "Option Keyboard",
+      "node_type": "Algorithm",
+      "entity_id": "A10"
+    },
+    {
+      "node_id": "A11",
+      "label": "Forward-Backward Representation",
+      "node_type": "Algorithm",
+      "entity_id": "A11"
+    },
+    {
+      "node_id": "A12",
+      "label": "遷移が変化したときのSF評価",
+      "node_type": "Algorithm",
+      "entity_id": "A12"
+    },
+    {
+      "node_id": "R-dayan",
+      "label": "Peter Dayan",
+      "node_type": "Researcher",
+      "entity_id": "R-dayan"
+    },
+    {
+      "node_id": "R-momennejad",
+      "label": "Ida Momennejad",
+      "node_type": "Researcher",
+      "entity_id": "R-momennejad"
+    },
+    {
+      "node_id": "R-gershman",
+      "label": "Samuel J. Gershman",
+      "node_type": "Researcher",
+      "entity_id": "R-gershman"
+    },
+    {
+      "node_id": "R-barreto",
+      "label": "André Barreto",
+      "node_type": "Researcher",
+      "entity_id": "R-barreto"
+    },
+    {
+      "node_id": "R-stachenfeld",
+      "label": "Kimberly L. Stachenfeld",
+      "node_type": "Researcher",
+      "entity_id": "R-stachenfeld"
+    },
+    {
+      "node_id": "R-russek",
+      "label": "Evan M. Russek",
+      "node_type": "Researcher",
+      "entity_id": "R-russek"
+    },
+    {
+      "node_id": "R-machado",
+      "label": "Marlos C. Machado",
+      "node_type": "Researcher",
+      "entity_id": "R-machado"
+    },
+    {
+      "node_id": "R-touati",
+      "label": "Ahmed Touati",
+      "node_type": "Researcher",
+      "entity_id": "R-touati"
+    },
+    {
+      "node_id": "R-ollivier",
+      "label": "Yann Ollivier",
+      "node_type": "Researcher",
+      "entity_id": "R-ollivier"
+    },
+    {
+      "node_id": "R-daw",
+      "label": "Nathaniel D. Daw",
+      "node_type": "Researcher",
+      "entity_id": "R-daw"
+    },
+    {
+      "node_id": "R-ekman",
+      "label": "Matthias Ekman",
+      "node_type": "Researcher",
+      "entity_id": "R-ekman"
+    },
+    {
+      "node_id": "R-carvalho",
+      "label": "Wilka Carvalho",
+      "node_type": "Researcher",
+      "entity_id": "R-carvalho"
+    },
+    {
+      "node_id": "concept:revaluation",
+      "label": "人間の報酬・遷移・方策の再評価",
+      "node_type": "Experimental Paradigm",
+      "entity_id": null
+    },
+    {
+      "node_id": "concept:predictive-map",
+      "label": "海馬の予測地図仮説",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "concept:psr",
+      "label": "Predictive State Representations",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "concept:world-models",
+      "label": "World Models",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "concept:dreamer",
+      "label": "Dreamer",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "concept:muzero",
+      "label": "MuZero",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "concept:jepa",
+      "label": "Joint-Embedding Predictive Architecture",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "concept:predictive-coding",
+      "label": "Predictive Coding",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "concept:active-inference",
+      "label": "Active Inference",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "concept:alternatives",
+      "label": "再評価に対する競合機構",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-SR",
+      "label": "割引占有度",
+      "node_type": "Mathematical Concept",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-SPECTRAL",
+      "label": "遷移演算子のスペクトル",
+      "node_type": "Mathematical Concept",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-ZERO",
+      "label": "Zero-shot RL",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-HPC",
+      "label": "海馬",
+      "node_type": "Brain Region",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-EC",
+      "label": "内嗅皮質",
+      "node_type": "Brain Region",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-VIS",
+      "label": "視覚皮質",
+      "node_type": "Brain Region",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-MAP",
+      "label": "認知地図",
+      "node_type": "Cognitive Function",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-REPLAY",
+      "label": "リプレイ",
+      "node_type": "Cognitive Function",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-MEMORY",
+      "label": "系列記憶",
+      "node_type": "Cognitive Function",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-TIME",
+      "label": "予測時間尺度",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-CAUSAL",
+      "label": "リプレイの因果的役割",
+      "node_type": "Research Question",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-GRAPH",
+      "label": "系列・抽象グラフ課題",
+      "node_type": "Experimental Paradigm",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-PFC",
+      "label": "前頭前領域",
+      "node_type": "Brain Region",
+      "entity_id": null
+    },
+    {
+      "node_id": "N-SUB",
+      "label": "海馬台",
+      "node_type": "Brain Region",
+      "entity_id": null
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "ME001",
+      "source_node_id": "P-barreto2017",
+      "target_node_id": "P-dayan1993",
+      "relation_type": "Citation",
+      "description": "Barreto §3の参照[7]。引用元→引用先。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-barreto2017",
+        "P-dayan1993"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": "https://papers.neurips.cc/paper_files/paper/2017/hash/350db081a661525235354dd3e19b8c05-Abstract.html"
+    },
+    {
+      "edge_id": "ME002",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "P-barreto2017",
+      "relation_type": "Extension",
+      "description": "状態占有を遷移特徴の累積へ拡張。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993",
+        "P-barreto2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://papers.neurips.cc/paper_files/paper/2017/hash/350db081a661525235354dd3e19b8c05-Abstract.html"
+    },
+    {
+      "edge_id": "ME003",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "P-barreto2017",
+      "relation_type": "Mathematical Relation",
+      "description": "one-hot特徴で状態またはペア占有へ還元。F15–F17。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993",
+        "P-barreto2017"
+      ],
+      "assumptions": "定義・時刻0と時刻1、参照分布、方策・遷移核を出典の対応式に揃える。",
+      "verification_status": "Partial",
+      "source_url": "https://papers.neurips.cc/paper_files/paper/2017/hash/350db081a661525235354dd3e19b8c05-Abstract.html"
+    },
+    {
+      "edge_id": "ME004",
+      "source_node_id": "P-barreto2017",
+      "target_node_id": "P-barreto2018",
+      "relation_type": "Extension",
+      "description": "深層転移と報酬自体の基底への拡張。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-barreto2017",
+        "P-barreto2018"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://proceedings.mlr.press/v80/barreto18a.html"
+    },
+    {
+      "edge_id": "ME005",
+      "source_node_id": "P-barreto2017",
+      "target_node_id": "P-borsa2019",
+      "relation_type": "Extension",
+      "description": "方策を引数に取る共有SF近似に拡張。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-barreto2017",
+        "P-borsa2019"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://openreview.net/pdf/70175fb6b53961f2a1af03e5550716938c3a5158.pdf"
+    },
+    {
+      "edge_id": "ME006",
+      "source_node_id": "P-barreto2017",
+      "target_node_id": "P-option2019",
+      "relation_type": "Extension",
+      "description": "cumulantで定義するオプションの組み合わせへ転用。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-barreto2017",
+        "P-option2019"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/251c5ffd6b62cc21c446c963c76cf214-Abstract.html"
+    },
+    {
+      "edge_id": "ME007",
+      "source_node_id": "P-mahadevan2007",
+      "target_node_id": "P-machado2017",
+      "relation_type": "Extension",
+      "description": "PVFを固有目的・オプションの発見に利用。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-mahadevan2007",
+        "P-machado2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://proceedings.mlr.press/v70/machado17a.html"
+    },
+    {
+      "edge_id": "ME008",
+      "source_node_id": "P-machado2018",
+      "target_node_id": "P-machado2017",
+      "relation_type": "Citation",
+      "description": "Deep eigenoption原著が以前の固有目的を参照。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-machado2018",
+        "P-machado2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://openreview.net/forum?id=Bk8ZcAxR-"
+    },
+    {
+      "edge_id": "ME009",
+      "source_node_id": "P-machado2017",
+      "target_node_id": "P-machado2018",
+      "relation_type": "Extension",
+      "description": "確率的遷移・画素特徴に固有目的を拡張。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-machado2017",
+        "P-machado2018"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://openreview.net/forum?id=Bk8ZcAxR-"
+    },
+    {
+      "edge_id": "ME010",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "P-machado2018",
+      "relation_type": "Mathematical Relation",
+      "description": "同じ遷移作用素のPとSRは固有方向を共有。F22。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993",
+        "P-machado2018"
+      ],
+      "assumptions": "定義・時刻0と時刻1、参照分布、方策・遷移核を出典の対応式に揃える。",
+      "verification_status": "Partial",
+      "source_url": "https://openreview.net/forum?id=Bk8ZcAxR-"
+    },
+    {
+      "edge_id": "ME011",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "P-janner2020",
+      "relation_type": "Mathematical Relation",
+      "description": "時刻1に揃え正規化した割引占有を生成分布として扱う。F06–F07。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993",
+        "P-janner2020"
+      ],
+      "assumptions": "定義・時刻0と時刻1、参照分布、方策・遷移核を出典の対応式に揃える。",
+      "verification_status": "Partial",
+      "source_url": "https://proceedings.neurips.cc/paper/2020/hash/12ffb0968f2f56e51a59a6beb37b2859-Abstract.html"
+    },
+    {
+      "edge_id": "ME012",
+      "source_node_id": "P-momennejad2017",
+      "target_node_id": "concept:revaluation",
+      "relation_type": "Empirical Support",
+      "description": "行動パターンが比較対象内のSR–MB混合モデルと整合。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-momennejad2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/"
+    },
+    {
+      "edge_id": "ME013",
+      "source_node_id": "P-momennejad2017",
+      "target_node_id": "concept:alternatives",
+      "relation_type": "Empirical Challenge",
+      "description": "遷移・方策条件の行動は固定した純粋SRだけでは捉えにくく、追加的な説明を要する。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-momennejad2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/"
+    },
+    {
+      "edge_id": "ME014",
+      "source_node_id": "P-stachenfeld2017",
+      "target_node_id": "concept:predictive-map",
+      "relation_type": "Computational Explanation",
+      "description": "SRの行・固有方向と場所野・グリッド様活動を結びつける計算モデル。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-stachenfeld2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://www.nature.com/articles/nn.4650"
+    },
+    {
+      "edge_id": "ME015",
+      "source_node_id": "P-barreto2017",
+      "target_node_id": "P-touati2021",
+      "relation_type": "Mathematical Relation",
+      "description": "共有BのSFはGram行列を通じてFと対応。F28。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-barreto2017",
+        "P-touati2021"
+      ],
+      "assumptions": "定義・時刻0と時刻1、参照分布、方策・遷移核を出典の対応式に揃える。",
+      "verification_status": "Partial",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/003dd617c12d444ff9c80f717c3fa982-Abstract.html"
+    },
+    {
+      "edge_id": "ME017",
+      "source_node_id": "P-touati2021",
+      "target_node_id": "P-motivo2025",
+      "relation_type": "Extension",
+      "description": "FBを観測軌跡に条件付けて方策を正則化。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-touati2021",
+        "P-motivo2025"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/37611b0fc2b65cdbb60865af5f6cf453-Abstract-Conference.html"
+    },
+    {
+      "edge_id": "ME018",
+      "source_node_id": "P-touati2021",
+      "target_node_id": "P-onestep2026",
+      "relation_type": "Extension",
+      "description": "FBの事前学習を解析し一段改善の方法へ。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-touati2021",
+        "P-onestep2026"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://arxiv.org/abs/2602.11399v2"
+    },
+    {
+      "edge_id": "ME020",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "concept:psr",
+      "relation_type": "Conceptual Relation",
+      "description": "将来予測を状態の記述に用いる。観測テスト確率と占有度は別。",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://proceedings.neurips.cc/paper/2001/hash/1e4d36177d71bbb3558e43af9577d70e-Abstract.html"
+    },
+    {
+      "edge_id": "ME021",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "concept:world-models",
+      "relation_type": "Conceptual Relation",
+      "description": "将来の情報の圧縮と意思決定への活用を共有。",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2018/hash/2de5d16682c3c35007e4e92982f1a2ba-Abstract.html"
+    },
+    {
+      "edge_id": "ME022",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "concept:dreamer",
+      "relation_type": "Conceptual Relation",
+      "description": "将来の予測を制御へ使う。逐次潜在rolloutと長期占有を比較。",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://openreview.net/pdf?id=S1lOTC4tDS"
+    },
+    {
+      "edge_id": "ME023",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "concept:muzero",
+      "relation_type": "Conceptual Relation",
+      "description": "タスクに必要な未来を表す。探索と占有読出しの差。",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://www.nature.com/articles/s41586-020-03051-4"
+    },
+    {
+      "edge_id": "ME024",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "concept:jepa",
+      "relation_type": "Conceptual Relation",
+      "description": "観測の全ピクセル再構成に依らない予測で共通課題を持つ。",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-dayan1993",
+        "P-lecun2022"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://arxiv.org/abs/2301.08243"
+    },
+    {
+      "edge_id": "ME025",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "concept:jepa",
+      "relation_type": "Potential Integration",
+      "description": "行動条件付きの潜在特徴上でSFを構成する仮説。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993",
+        "P-lecun2022"
+      ],
+      "assumptions": "研究仮説。",
+      "verification_status": "Partial",
+      "source_url": "https://openreview.net/pdf?id=BZ5a1r-kVsf"
+    },
+    {
+      "edge_id": "ME026",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "concept:predictive-coding",
+      "relation_type": "Conceptual Relation",
+      "description": "予測誤差を使う広い共通性。対象と更新則は個別。",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": "https://www.nature.com/articles/nn0199_79"
+    },
+    {
+      "edge_id": "ME027",
+      "source_node_id": "P-dayan1993",
+      "target_node_id": "concept:active-inference",
+      "relation_type": "Potential Integration",
+      "description": "原典系統の主張とは分け、SRを組み込む個別提案に対応。",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": "研究仮説。",
+      "verification_status": "Partial",
+      "source_url": "https://arxiv.org/abs/2207.09897"
+    },
+    {
+      "edge_id": "ME028",
+      "source_node_id": "C01",
+      "target_node_id": "N-SR",
+      "relation_type": "Conceptual Relation",
+      "description": "数理基礎から割引占有の定義へ",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME029",
+      "source_node_id": "C02",
+      "target_node_id": "A07",
+      "relation_type": "Conceptual Relation",
+      "description": "報酬転移を候補方策群から学ぶ",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-barreto2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME030",
+      "source_node_id": "C03",
+      "target_node_id": "N-HPC",
+      "relation_type": "Conceptual Relation",
+      "description": "海馬を中心に神経表象モデルと計測を比べる",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-stachenfeld2017",
+        "P-ekman2023"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME031",
+      "source_node_id": "C04",
+      "target_node_id": "concept:revaluation",
+      "relation_type": "Conceptual Relation",
+      "description": "選択が新しい報酬・遷移にどう反応するか測る",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-momennejad2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME032",
+      "source_node_id": "C05",
+      "target_node_id": "N-SPECTRAL",
+      "relation_type": "Conceptual Relation",
+      "description": "グラフの固有方向を予測表現・時間抽象化に使う",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-mahadevan2007",
+        "P-machado2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME033",
+      "source_node_id": "C06",
+      "target_node_id": "N-ZERO",
+      "relation_type": "Conceptual Relation",
+      "description": "事前表現と新しい報酬で方策を求める",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-touati2021"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME034",
+      "source_node_id": "C07",
+      "target_node_id": "concept:jepa",
+      "relation_type": "Conceptual Relation",
+      "description": "予測対象を設計する共通課題から隣接研究へ",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-lecun2022",
+        "P-carvalho2024"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME035",
+      "source_node_id": "N-SR",
+      "target_node_id": "A01",
+      "relation_type": "Special Case",
+      "description": "有限状態で行列として厳密に扱う",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": "定常・固定方策、有限状態。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME036",
+      "source_node_id": "A01",
+      "target_node_id": "A02",
+      "relation_type": "Approximation",
+      "description": "実現した割引訪問の平均で行を推定",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": "独立なオン方策標本、打ち切り残差を別途評価。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME037",
+      "source_node_id": "A01",
+      "target_node_id": "A03",
+      "relation_type": "Approximation",
+      "description": "一歩の標本で占有を逐次更新",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993",
+        "P-russek2017"
+      ],
+      "assumptions": "表形式、指定方策下のカバレッジ。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME038",
+      "source_node_id": "A03",
+      "target_node_id": "A04",
+      "relation_type": "Extension",
+      "description": "直接経験以外にリプレイの更新を加える",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-russek2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME039",
+      "source_node_id": "N-SR",
+      "target_node_id": "A06",
+      "relation_type": "Generalization",
+      "description": "状態one-hot集計から遷移特徴の期待累積へ",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993",
+        "P-barreto2017"
+      ],
+      "assumptions": "特徴と報酬の時刻規約を明記。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME040",
+      "source_node_id": "A01",
+      "target_node_id": "A06",
+      "relation_type": "Mathematical Equivalence",
+      "description": "状態one-hotのSFは対応する状態占有を返す",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-barreto2017",
+        "P-dayan1993"
+      ],
+      "assumptions": "同じ定常方策・割引・時刻0、同じ状態特徴。初期行動を方策で平均して状態起点に揃える。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME041",
+      "source_node_id": "A06",
+      "target_node_id": "A07",
+      "relation_type": "Problem-Solution",
+      "description": "評価した候補ポリシー群をGPIで改善する",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-barreto2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME042",
+      "source_node_id": "A06",
+      "target_node_id": "A08",
+      "relation_type": "Generalization",
+      "description": "方策ごとの特徴を共有近似器で予測",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-borsa2019"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME043",
+      "source_node_id": "A07",
+      "target_node_id": "A10",
+      "relation_type": "Extension",
+      "description": "擬似報酬を合成してオプションを作る",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-option2019"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME044",
+      "source_node_id": "N-SR",
+      "target_node_id": "N-SPECTRAL",
+      "relation_type": "Mathematical Relation",
+      "description": "右固有対の写像を通じて同じ方向を持つ",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-dayan1993",
+        "P-stachenfeld2017"
+      ],
+      "assumptions": "同じP、γ<1。直交展開は可逆性等の条件。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME045",
+      "source_node_id": "N-SPECTRAL",
+      "target_node_id": "A09",
+      "relation_type": "Problem-Solution",
+      "description": "固有方向の増分から内部報酬を作る",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-machado2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME046",
+      "source_node_id": "A11",
+      "target_node_id": "N-ZERO",
+      "relation_type": "Problem-Solution",
+      "description": "報酬を埋め込み、自己greedyな方策を得る",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-touati2021"
+      ],
+      "assumptions": "厳密分解と報酬積分が成立する条件。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME047",
+      "source_node_id": "P-tolman1948",
+      "target_node_id": "N-MAP",
+      "relation_type": "Conceptual Relation",
+      "description": "迷路の行動から内部地図を議論した前史",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-tolman1948"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME048",
+      "source_node_id": "N-HPC",
+      "target_node_id": "concept:predictive-map",
+      "relation_type": "Computational Explanation",
+      "description": "海馬の応答を将来占有の行としてモデル化する",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-stachenfeld2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME049",
+      "source_node_id": "N-EC",
+      "target_node_id": "N-SPECTRAL",
+      "relation_type": "Computational Explanation",
+      "description": "内嗅皮質の格子様構造を一部の固有方向から説明する仮説",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-stachenfeld2017",
+        "P-hafting2005"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME050",
+      "source_node_id": "P-ekman2023",
+      "target_node_id": "N-VIS",
+      "relation_type": "Empirical Support",
+      "description": "視覚皮質の未来方向の系列活性",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-ekman2023"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME051",
+      "source_node_id": "P-ekman2023",
+      "target_node_id": "N-HPC",
+      "relation_type": "Empirical Support",
+      "description": "海馬のsuccessor-like信号を報告",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-ekman2023"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME052",
+      "source_node_id": "P-garvert2017",
+      "target_node_id": "N-GRAPH",
+      "relation_type": "Empirical Support",
+      "description": "抽象グラフ上の関係構造をfMRIで推定",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-garvert2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME053",
+      "source_node_id": "P-schapiro2013",
+      "target_node_id": "N-GRAPH",
+      "relation_type": "Empirical Support",
+      "description": "統計的コミュニティ構造に応じた表象",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-schapiro2013"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME054",
+      "source_node_id": "P-kahn2025",
+      "target_node_id": "N-GRAPH",
+      "relation_type": "Empirical Support",
+      "description": "系列反応時間から学習則を比較",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-kahn2025"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME055",
+      "source_node_id": "P-wittkuhn2025",
+      "target_node_id": "N-REPLAY",
+      "relation_type": "Empirical Support",
+      "description": "短い休止の視覚リプレイと行動指標の関連",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-wittkuhn2025"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME056",
+      "source_node_id": "N-REPLAY",
+      "target_node_id": "N-CAUSAL",
+      "relation_type": "Potential Integration",
+      "description": "選択的介入で予測表象形成への寄与を識別する案",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-wittkuhn2025",
+        "P-russek2017"
+      ],
+      "assumptions": "既存の関連証拠から因果を推定しない。",
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME057",
+      "source_node_id": "P-brunec2022",
+      "target_node_id": "N-TIME",
+      "relation_type": "Empirical Support",
+      "description": "異なる予測時間尺度に整合するfMRI活動",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-brunec2022"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME058",
+      "source_node_id": "N-PFC",
+      "target_node_id": "N-TIME",
+      "relation_type": "Conceptual Relation",
+      "description": "前頭前領域の尺度の違いを比較",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-brunec2022"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME059",
+      "source_node_id": "P-subiculum2026",
+      "target_node_id": "N-SUB",
+      "relation_type": "Empirical Support",
+      "description": "海馬台の空間符号と予測を比較",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-subiculum2026"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME060",
+      "source_node_id": "P-hippotemporal2024",
+      "target_node_id": "N-MEMORY",
+      "relation_type": "Empirical Support",
+      "description": "経験の系列構造を単一ニューロン活動が反映",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-hippotemporal2024"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME061",
+      "source_node_id": "P-replaycomp2025",
+      "target_node_id": "concept:alternatives",
+      "relation_type": "Alternative Explanation",
+      "description": "構成単位の再利用による予測・リプレイ",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-replaycomp2025"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME062",
+      "source_node_id": "P-abstractmodels2025",
+      "target_node_id": "concept:alternatives",
+      "relation_type": "Empirical Challenge",
+      "description": "予測可能性に応じてSR様成分と選択的計画の寄与が変わる",
+      "directionality": "directed",
+      "supporting_paper_ids": [
+        "P-abstractmodels2025"
+      ],
+      "assumptions": null,
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME063",
+      "source_node_id": "R-dayan",
+      "target_node_id": "P-dayan1993",
+      "relation_type": "Conceptual Relation",
+      "description": "著者と代表論文の詳細を結ぶ",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-dayan1993"
+      ],
+      "assumptions": "著者関係。理論上・歴史上の継承を表さない。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME064",
+      "source_node_id": "R-barreto",
+      "target_node_id": "P-barreto2017",
+      "relation_type": "Conceptual Relation",
+      "description": "著者と代表論文の詳細を結ぶ",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-barreto2017"
+      ],
+      "assumptions": "著者関係。理論上・歴史上の継承を表さない。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME065",
+      "source_node_id": "R-momennejad",
+      "target_node_id": "P-momennejad2017",
+      "relation_type": "Conceptual Relation",
+      "description": "著者と代表論文の詳細を結ぶ",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-momennejad2017"
+      ],
+      "assumptions": "著者関係。理論上・歴史上の継承を表さない。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME066",
+      "source_node_id": "R-gershman",
+      "target_node_id": "P-gershman2018",
+      "relation_type": "Conceptual Relation",
+      "description": "著者と代表論文の詳細を結ぶ",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-gershman2018"
+      ],
+      "assumptions": "著者関係。理論上・歴史上の継承を表さない。",
+      "verification_status": "Verified",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME067",
+      "source_node_id": "N-SR",
+      "target_node_id": "A07",
+      "relation_type": "Conceptual Relation",
+      "description": "固定方策の占有と、候補方策群を使う報酬転移の数学的な接点",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-barreto2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME068",
+      "source_node_id": "N-SR",
+      "target_node_id": "N-HPC",
+      "relation_type": "Conceptual Relation",
+      "description": "方策依存の予測表現を海馬モデルの説明に用いる",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-stachenfeld2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME069",
+      "source_node_id": "N-SR",
+      "target_node_id": "concept:revaluation",
+      "relation_type": "Conceptual Relation",
+      "description": "報酬の変更と予測占有の更新を行動課題で検討する",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-momennejad2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME070",
+      "source_node_id": "N-SR",
+      "target_node_id": "N-ZERO",
+      "relation_type": "Conceptual Relation",
+      "description": "事前の占有表現を新しい報酬に使う",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-touati2021"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME071",
+      "source_node_id": "N-MAP",
+      "target_node_id": "concept:predictive-map",
+      "relation_type": "Conceptual Relation",
+      "description": "関係を覚える認知地図に、訪問の予測を加える考え方",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-stachenfeld2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME072",
+      "source_node_id": "N-GRAPH",
+      "target_node_id": "N-MAP",
+      "relation_type": "Conceptual Relation",
+      "description": "非空間の関係表象を調べるためにグラフを使う",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-garvert2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME073",
+      "source_node_id": "N-HPC",
+      "target_node_id": "N-TIME",
+      "relation_type": "Conceptual Relation",
+      "description": "海馬内で予測時間尺度の差を調べる",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-brunec2022"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    },
+    {
+      "edge_id": "ME074",
+      "source_node_id": "N-EC",
+      "target_node_id": "concept:predictive-map",
+      "relation_type": "Conceptual Relation",
+      "description": "グリッド様の構造を空間予測と対応づける",
+      "directionality": "bidirectional",
+      "supporting_paper_ids": [
+        "P-stachenfeld2017"
+      ],
+      "assumptions": null,
+      "verification_status": "Partial",
+      "source_url": null
+    }
+  ],
+  "views": [
+    {
+      "view_id": "overview",
+      "name": "Overview Map",
+      "initial_node_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "N-SR",
+        "A07",
+        "N-HPC",
+        "concept:revaluation",
+        "N-SPECTRAL",
+        "N-ZERO",
+        "concept:jepa"
+      ]
+    },
+    {
+      "view_id": "ai",
+      "name": "AI Research Map",
+      "initial_node_ids": [
+        "N-SR",
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "A08",
+        "N-SPECTRAL",
+        "A09",
+        "A11",
+        "N-ZERO"
+      ]
+    },
+    {
+      "view_id": "brain",
+      "name": "Brain & Mind Map",
+      "initial_node_ids": [
+        "N-MAP",
+        "N-HPC",
+        "N-EC",
+        "N-VIS",
+        "N-REPLAY",
+        "N-TIME",
+        "N-GRAPH",
+        "concept:predictive-map",
+        "concept:revaluation",
+        "P-momennejad2017",
+        "P-ekman2023",
+        "N-SPECTRAL",
+        "N-CAUSAL"
+      ]
+    }
+  ],
+  "relation_types": [
+    "Citation",
+    "Extension",
+    "Generalization",
+    "Special Case",
+    "Mathematical Equivalence",
+    "Mathematical Relation",
+    "Approximation",
+    "Computational Explanation",
+    "Empirical Support",
+    "Empirical Challenge",
+    "Alternative Explanation",
+    "Problem-Solution",
+    "Conceptual Relation",
+    "Potential Integration"
+  ]
+}

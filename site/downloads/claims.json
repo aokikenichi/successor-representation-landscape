@@ -1,0 +1,513 @@
+[
+  {
+    "claim_id": "CL01",
+    "claim_ja": "有限の定常Markov連鎖で、SRは固定方策に条件づけた割引占有の行列として表せる。",
+    "claim_status": "Established Result",
+    "domain": "C01",
+    "supporting_evidence_ids": [
+      "EV01"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "非定常な場合は時刻や文脈の状態化を検討。",
+    "limitations": "有界報酬、時刻0、割引率または吸収の規約を定義する。",
+    "related_paper_ids": [
+      "P-dayan1993"
+    ],
+    "related_formula_ids": [
+      "F01",
+      "F03",
+      "F04",
+      "F05",
+      "F12"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-dayan1993",
+        "locator": "§§2–4"
+      }
+    ],
+    "verification_status": "Verified"
+  },
+  {
+    "claim_id": "CL02",
+    "claim_ja": "遷移と方策が固定されると、SRに新しい報酬ベクトルを掛けて価値を再評価できる。",
+    "claim_status": "Established Result",
+    "domain": "C01",
+    "supporting_evidence_ids": [
+      "EV01"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "既学習の1ステップモデルによる再計算。",
+    "limitations": "報酬変更で最適方策も変われば固定方策の評価と制御が分かれる。",
+    "related_paper_ids": [
+      "P-dayan1993"
+    ],
+    "related_formula_ids": [
+      "F08",
+      "F11"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-dayan1993",
+        "locator": "§§2–4"
+      }
+    ],
+    "verification_status": "Verified"
+  },
+  {
+    "claim_id": "CL03",
+    "claim_ja": "SFとGPIは対象タスクにおける候補Qの一様近似誤差の下で性能下限を保証する。",
+    "claim_status": "Established Result",
+    "domain": "C02",
+    "supporting_evidence_ids": [
+      "EV02"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "新しい遷移で候補を評価し直す方法。",
+    "limitations": "定理1の候補改善と定理2の源タスクとの距離を区別。",
+    "related_paper_ids": [
+      "P-barreto2017"
+    ],
+    "related_formula_ids": [
+      "F14",
+      "F15",
+      "F16",
+      "F18",
+      "F19",
+      "F20"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-barreto2017",
+        "locator": "§§4.1–4.2 Theorems 1–2"
+      }
+    ],
+    "verification_status": "Verified"
+  },
+  {
+    "claim_id": "CL04",
+    "claim_ja": "厳密なFB測度分解と方策の自己整合があるとき、報酬の埋め込みで最適方策を得られる。",
+    "claim_status": "Established Result",
+    "domain": "C06",
+    "supporting_evidence_ids": [
+      "EV03"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "明示的モデルによる計画。",
+    "limitations": "可積分性、参照支持、密度誤差の条件。近似学習の成功は別。",
+    "related_paper_ids": [
+      "P-touati2021"
+    ],
+    "related_formula_ids": [
+      "F24",
+      "F25",
+      "F26",
+      "F27"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-touati2021",
+        "locator": "Definition 1, Theorem 2; Appendix Theorem 8"
+      }
+    ],
+    "verification_status": "Verified"
+  },
+  {
+    "claim_id": "CL05",
+    "claim_ja": "Momennejadらの二つの行動課題では、報酬の再評価が遷移の再評価より高かった。",
+    "claim_status": "Empirically Supported",
+    "domain": "C04",
+    "supporting_evidence_ids": [
+      "EV04",
+      "EV05",
+      "EV06"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "選択的計画、エピソードサンプリング、文脈推論。",
+    "limitations": "実験1の連続得点と実験2の割合は別尺度。二つの課題は同じ論文。",
+    "related_paper_ids": [
+      "P-momennejad2017"
+    ],
+    "related_formula_ids": [
+      "F08",
+      "F10",
+      "F11"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-momennejad2017",
+        "locator": "PDF pp.5–6, 13, 27–28 / Figs.3–4"
+      },
+      {
+        "paper_id": "P-momennejad2017",
+        "locator": "PDF pp.8–9, 16–17, 30–31 / Figs.6–7"
+      },
+      {
+        "paper_id": "P-momennejad2017",
+        "locator": "PDF pp.6–7, 9, 16, 19 / Figs.5,8"
+      }
+    ],
+    "verification_status": "Verified"
+  },
+  {
+    "claim_id": "CL06",
+    "claim_ja": "海馬の場所表象は方策に依存する予測地図として形成されうる。",
+    "claim_status": "Hypothesis",
+    "domain": "C03",
+    "supporting_evidence_ids": [
+      "EV07",
+      "EV10",
+      "EV12",
+      "EV23"
+    ],
+    "challenging_evidence_ids": [
+      "EV22"
+    ],
+    "alternative_explanations": "構成的地図、幾何的・エピソード的符号化。",
+    "limitations": "計算モデルと神経計測の役割を分ける。実装の一意性は未確定。",
+    "related_paper_ids": [
+      "P-stachenfeld2017",
+      "P-garvert2017",
+      "P-ekman2023",
+      "P-subiculum2026",
+      "P-replaycomp2025"
+    ],
+    "related_formula_ids": [
+      "F03",
+      "F21",
+      "F22"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-stachenfeld2017",
+        "locator": "モデル結果・Fig.1–4、Author Correction"
+      },
+      {
+        "paper_id": "P-garvert2017",
+        "locator": "Results「Neural representation of a relational map」・Abstract"
+      },
+      {
+        "paper_id": "P-ekman2023",
+        "locator": "Abstract・Results、系列省略試行"
+      },
+      {
+        "paper_id": "P-subiculum2026",
+        "locator": "Abstract・Results"
+      },
+      {
+        "paper_id": "P-replaycomp2025",
+        "locator": "Results「Model of hippocampal compositions」"
+      }
+    ],
+    "verification_status": "Partial"
+  },
+  {
+    "claim_id": "CL07",
+    "claim_ja": "グリッド様の構造と予測演算子のスペクトル基底にはモデル上の接点がある。",
+    "claim_status": "Consistent but Non-specific",
+    "domain": "C03",
+    "supporting_evidence_ids": [
+      "EV07",
+      "EV09"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "連続アトラクター、振動干渉、ほかのスペクトル基底。",
+    "limitations": "可逆性と作用素の定義を明示。生理学的原因の特定は別。",
+    "related_paper_ids": [
+      "P-stachenfeld2017",
+      "P-hafting2005"
+    ],
+    "related_formula_ids": [
+      "F21",
+      "F22",
+      "F23"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-stachenfeld2017",
+        "locator": "モデル結果・Fig.1–4、Author Correction"
+      },
+      {
+        "paper_id": "P-hafting2005",
+        "locator": "Abstract・Figs.1–2"
+      }
+    ],
+    "verification_status": "Partial"
+  },
+  {
+    "claim_id": "CL08",
+    "claim_ja": "一部の視覚・海馬課題では、将来事象の順序や距離を反映する神経信号が観測される。",
+    "claim_status": "Empirically Supported",
+    "domain": "C03",
+    "supporting_evidence_ids": [
+      "EV12",
+      "EV13"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "系列連合、感覚予測、文脈モデル。",
+    "limitations": "fMRIと単一ニューロンの観測単位・課題が異なる。",
+    "related_paper_ids": [
+      "P-ekman2023",
+      "P-hippotemporal2024"
+    ],
+    "related_formula_ids": [
+      "F03",
+      "F07"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-ekman2023",
+        "locator": "Abstract・Results、系列省略試行"
+      },
+      {
+        "paper_id": "P-hippotemporal2024",
+        "locator": "Abstract・Results"
+      }
+    ],
+    "verification_status": "Partial"
+  },
+  {
+    "claim_id": "CL09",
+    "claim_ja": "ヒトは非空間の関係グラフの構造も学習できる。",
+    "claim_status": "Consistent but Non-specific",
+    "domain": "C04",
+    "supporting_evidence_ids": [
+      "EV10",
+      "EV11"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "コミュニティのクラスタリング、関係距離、系列連合。",
+    "limitations": "SRと代替表象で同じ結果が生じうる。",
+    "related_paper_ids": [
+      "P-garvert2017",
+      "P-schapiro2013"
+    ],
+    "related_formula_ids": [
+      "F03",
+      "F22"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-garvert2017",
+        "locator": "Results「Neural representation of a relational map」・Abstract"
+      },
+      {
+        "paper_id": "P-schapiro2013",
+        "locator": "Abstract・Results"
+      }
+    ],
+    "verification_status": "Partial"
+  },
+  {
+    "claim_id": "CL10",
+    "claim_ja": "一つの試行系列データでは、反応時間が単純なTD(0)より適格度トレースに整合した。",
+    "claim_status": "Empirically Supported",
+    "domain": "C04",
+    "supporting_evidence_ids": [
+      "EV15"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "長期recency、別の系列予測器。",
+    "limitations": "特定課題の学習則比較。非有意のbootstrap検定の検出力に制約。",
+    "related_paper_ids": [
+      "P-kahn2025"
+    ],
+    "related_formula_ids": [
+      "F10"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-kahn2025",
+        "locator": "Results Fig.4, Discussion"
+      }
+    ],
+    "verification_status": "Verified"
+  },
+  {
+    "claim_id": "CL11",
+    "claim_ja": "短い休止中のリプレイは予測表象の形成に因果的に寄与しうる。",
+    "claim_status": "Hypothesis",
+    "domain": "C03",
+    "supporting_evidence_ids": [
+      "EV16",
+      "EV18",
+      "EV25"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "既に学習された表象が休止時のリプレイと行動を共に予測。",
+    "limitations": "関連・時系列・必要性・十分性を別々に検証。介入の直接根拠はこの収録範囲で未確認。",
+    "related_paper_ids": [
+      "P-wittkuhn2025",
+      "P-russek2017",
+      "P-momennejad2020"
+    ],
+    "related_formula_ids": [
+      "F04",
+      "F10"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-wittkuhn2025",
+        "locator": "Abstract・Results"
+      },
+      {
+        "paper_id": "P-russek2017",
+        "locator": "Algorithms 1–3、Results"
+      },
+      {
+        "paper_id": "P-momennejad2020",
+        "locator": "Abstract・統合議論"
+      }
+    ],
+    "verification_status": "Partial"
+  },
+  {
+    "claim_id": "CL12",
+    "claim_ja": "ドーパミンの教示信号がSRの特徴予測誤差を担う回路がありうる。",
+    "claim_status": "Hypothesis",
+    "domain": "C03",
+    "supporting_evidence_ids": [
+      "EV19",
+      "EV20"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "報酬予測誤差、注意・顕著性、状態推定に関与する別機構。",
+    "limitations": "スカラー報酬予測誤差からベクトル誤差の実装を導けない。",
+    "related_paper_ids": [
+      "P-neuralrules2023",
+      "P-gardner2018"
+    ],
+    "related_formula_ids": [
+      "F10",
+      "F15",
+      "F16"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-neuralrules2023",
+        "locator": "Abstract・モデル結果"
+      },
+      {
+        "paper_id": "P-gardner2018",
+        "locator": "Abstract・Discussion"
+      }
+    ],
+    "verification_status": "Partial"
+  },
+  {
+    "claim_id": "CL13",
+    "claim_ja": "ヒトの海馬・前頭前領域の活動は複数の予測時間尺度に整合する。",
+    "claim_status": "Empirically Supported",
+    "domain": "C03",
+    "supporting_evidence_ids": [
+      "EV14",
+      "EV19"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "経路の時間・空間構造、複数の潜在状態。",
+    "limitations": "γと神経時定数・主観割引の同一視は避ける。",
+    "related_paper_ids": [
+      "P-brunec2022",
+      "P-neuralrules2023"
+    ],
+    "related_formula_ids": [
+      "F03",
+      "F07"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-brunec2022",
+        "locator": "Abstract、The Journal of Neuroscience 42"
+      },
+      {
+        "paper_id": "P-neuralrules2023",
+        "locator": "Abstract・モデル結果"
+      }
+    ],
+    "verification_status": "Partial"
+  },
+  {
+    "claim_id": "CL14",
+    "claim_ja": "固定方策・単一時間尺度のSRで説明できる海馬・意思決定現象の範囲には限界がある。",
+    "claim_status": "Mixed Evidence",
+    "domain": "C03",
+    "supporting_evidence_ids": [
+      "EV07",
+      "EV10"
+    ],
+    "challenging_evidence_ids": [
+      "EV14",
+      "EV21",
+      "EV22"
+    ],
+    "alternative_explanations": "複数時間尺度、急速な文脈切替、構成的地図、選択的MB計画。",
+    "limitations": "挑戦側は単純版の適用範囲を示す。SRファミリー全体の棄却ではない。",
+    "related_paper_ids": [
+      "P-stachenfeld2017",
+      "P-garvert2017",
+      "P-brunec2022",
+      "P-abstractmodels2025",
+      "P-replaycomp2025"
+    ],
+    "related_formula_ids": [
+      "F03",
+      "F11"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-stachenfeld2017",
+        "locator": "モデル結果・Fig.1–4、Author Correction"
+      },
+      {
+        "paper_id": "P-garvert2017",
+        "locator": "Results「Neural representation of a relational map」・Abstract"
+      },
+      {
+        "paper_id": "P-brunec2022",
+        "locator": "Abstract、The Journal of Neuroscience 42"
+      },
+      {
+        "paper_id": "P-abstractmodels2025",
+        "locator": "Figs.2–4、Results"
+      },
+      {
+        "paper_id": "P-replaycomp2025",
+        "locator": "Results「Model of hippocampal compositions」"
+      }
+    ],
+    "verification_status": "Partial"
+  },
+  {
+    "claim_id": "CL15",
+    "claim_ja": "SRの方策条件付き占有を、JEPA型の潜在予測と組み合わせることは研究仮説として検討できる。",
+    "claim_status": "Speculative Integration",
+    "domain": "C07",
+    "supporting_evidence_ids": [
+      "EV24",
+      "EV26"
+    ],
+    "challenging_evidence_ids": [],
+    "alternative_explanations": "潜在ダイナミクスから必要に応じ占有を計算する方法。",
+    "limitations": "出力・目的・時間集約、報酬・方策条件を明示した実証が必要。",
+    "related_paper_ids": [
+      "P-lecun2022",
+      "P-carvalho2024"
+    ],
+    "related_formula_ids": [
+      "F03",
+      "F15",
+      "F24"
+    ],
+    "source_locators": [
+      {
+        "paper_id": "P-lecun2022",
+        "locator": "JEPAの設計節"
+      },
+      {
+        "paper_id": "P-carvalho2024",
+        "locator": "Abstract・総説の分類"
+      }
+    ],
+    "verification_status": "Partial"
+  }
+]

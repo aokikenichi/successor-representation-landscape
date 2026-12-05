@@ -1,0 +1,51 @@
+[
+  {
+    "evidence_type": "E01",
+    "name": "Theory / Mathematical",
+    "name_ja": "数理・理論",
+    "definition": "前提を置いた導出・保証",
+    "example": "割引占有度の分解"
+  },
+  {
+    "evidence_type": "E02",
+    "name": "Computational Model",
+    "name_ja": "計算モデル",
+    "definition": "アルゴリズムのシミュレーションやモデル比較",
+    "example": "海馬の予測地図モデル"
+  },
+  {
+    "evidence_type": "E03",
+    "name": "Behavioral",
+    "name_ja": "行動",
+    "definition": "人や動物の選択・反応時間など",
+    "example": "再評価課題の選択変更"
+  },
+  {
+    "evidence_type": "E04",
+    "name": "Neuroimaging",
+    "name_ja": "神経画像",
+    "definition": "神経画像を用いた空間・時間パターンの推定",
+    "example": "系列のfMRIパターン"
+  },
+  {
+    "evidence_type": "E05",
+    "name": "Electrophysiology",
+    "name_ja": "電気生理",
+    "definition": "細胞・集団の活動を電極などで記録",
+    "example": "海馬の単一ニューロン記録"
+  },
+  {
+    "evidence_type": "E06",
+    "name": "Intervention",
+    "name_ja": "介入",
+    "definition": "神経系等への操作と識別課題で因果仮説を試す",
+    "example": "リプレイの必要性を試す選択的妨害（実験案）"
+  },
+  {
+    "evidence_type": "E07",
+    "name": "Review / Synthesis",
+    "name_ja": "レビュー・総合",
+    "definition": "既発表研究の統合と整理",
+    "example": "予測表象の横断レビュー"
+  }
+]

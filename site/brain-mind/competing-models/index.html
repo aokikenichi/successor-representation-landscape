@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fafbf9"><meta name="description" content="AI・強化学習・計算論的神経科学・認知科学を横断するサクセサ表象の研究ポータル。">
+<link rel="canonical" href="https://aokikenichi.github.io/successor-representation-landscape/brain-mind/competing-models/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>競合理論の比較 | Successor Representation Research Landscape</title><link rel="icon" href="/successor-representation-landscape/assets/mark.svg">
+<link rel="stylesheet" href="/successor-representation-landscape/assets/katex/katex.min.css"><link rel="stylesheet" href="/successor-representation-landscape/assets/site.css">
+<script type="module" src="/successor-representation-landscape/assets/site.mjs"></script></head>
+<body data-base="/successor-representation-landscape/" data-mode="">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="/successor-representation-landscape/" aria-label="Successor Representation Research Landscape ホーム">
+<img src="/successor-representation-landscape/assets/mark.svg" alt="" width="33" height="33"><span>Research Landscape<small>Successor Representation</small></span></a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="main-nav" hidden>メニュー</button>
+<nav id="main-nav" aria-label="グローバルナビゲーション"><a href="/successor-representation-landscape/introduction/">学ぶ</a><a href="/successor-representation-landscape/research-map/">研究の全体像</a><a href="/successor-representation-landscape/mathematics-ai/" class="active">数理と脳</a><a href="/successor-representation-landscape/papers/">論文と根拠</a><a href="/successor-representation-landscape/labs/">実験</a></nav></div><nav class="subnav wrap" aria-label="関連ページ"><a href="/successor-representation-landscape/mathematics-ai/">数理とAI</a><a href="/successor-representation-landscape/brain-mind/">脳と認知</a><a href="/successor-representation-landscape/featured-paper/momennejad-2017/">原著特集</a><a href="/successor-representation-landscape/mathematics-ai/conditions/">数式の成立条件</a><a href="/successor-representation-landscape/brain-mind/competing-models/" aria-current="page">競合理論の比較</a></nav></header>
+<main id="main" tabindex="-1"><div class="wrap page-wrap"><article class="reading"><h1>同じ行動を説明する競合理論</h1>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表"><table><thead>
+<tr>
+<th>候補</th>
+<th>表現・計算</th>
+<th>比較に使う操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model-free TD</td>
+<td>直接学んだ価値</td>
+<td>未再訪の起点で報酬変更の影響を調べる</td>
+</tr>
+<tr>
+<td>Model-based</td>
+<td>接続と報酬から必要時に計画</td>
+<td>接続が急に変わる条件の価値と反応時間を測る</td>
+</tr>
+<tr>
+<td>固定SR</td>
+<td>方策に条件づく複数ステップの占有</td>
+<td>報酬変更・遷移変更・下流方策変更を独立に比較</td>
+</tr>
+<tr>
+<td>SR＋選択的計画</td>
+<td>占有キャッシュと必要箇所の再計算</td>
+<td>時間制約や計画負荷を操作する</td>
+</tr>
+<tr>
+<td>エピソードサンプリング</td>
+<td>個別の過去経験を検索</td>
+<td>頻度と、少数の特徴的な経験を切り離す</td>
+</tr>
+<tr>
+<td>時間文脈モデル</td>
+<td>徐々に変化する文脈と連合</td>
+<td>過去・未来の非対称性、間隔、文脈の切替を比較</td>
+</tr>
+<tr>
+<td>潜在状態推定</td>
+<td>観測されない課題状態を推定</td>
+<td>同じ表面の刺激に異なる文脈を割り当てる</td>
+</tr>
+<tr>
+<td>PSR</td>
+<td>観測できる行動・観測テストの予測</td>
+<td>テスト系列と固定方策の占有を別々に操作する</td>
+</tr>
+<tr>
+<td>予測符号化</td>
+<td>階層的な感覚・潜在予測の誤差</td>
+<td>感覚上の驚きと長期占有の予測を分離する</td>
+</tr>
+<tr>
+<td>Active Inference</td>
+<td>生成モデルと期待自由エネルギーによる方策選択</td>
+<td>信念・観測の価値と報酬を独立に比較</td>
+</tr>
+<tr>
+<td>構成的認知地図</td>
+<td>再利用可能な関係を新しい組合せへ構成</td>
+<td>初めての組合せで即時の汎化を見る</td>
+</tr>
+</tbody>
+</table></div>
+<p>モデルを比較する際は、更新に使えた情報、候補の柔軟性、標本外での評価を揃えます。<a href="/successor-representation-landscape/papers/P-momennejad2017/">Momennejadら</a> · <a href="/successor-representation-landscape/papers/P-abstractmodels2025/">KahnとDaw</a> · <a href="/successor-representation-landscape/papers/P-replaycomp2025/">Bakermansら</a></p>
+</article></div></main>
+<footer class="site-footer"><div class="wrap footer-row"><strong>Research Landscape <span>Vol. 02</span></strong>
+<nav aria-label="フッター"><a href="/successor-representation-landscape/about/">About &amp; Data</a><a href="/successor-representation-landscape/about/#glossary">用語集</a><a href="https://aokikenichi.github.io/jepa-research-landscape/">JEPA Research Landscape</a></nav></div></footer>
+</body></html>

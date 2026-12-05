@@ -1,0 +1,251 @@
+[
+  {
+    "algorithm_id": "A01",
+    "name": "Tabular SR",
+    "inputs": "有限状態の遷移行列、固定方策",
+    "method_ja": "線形方程式で厳密Mを求める",
+    "limitations": "状態数が多いと保存は二乗、密な解法は三乗",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-dayan1993"
+    ],
+    "related_formulas": [
+      "F01",
+      "F03",
+      "F04",
+      "F05",
+      "F08"
+    ],
+    "related_labs": [
+      "L01",
+      "L03"
+    ],
+    "lab_relationship": "finite_example"
+  },
+  {
+    "algorithm_id": "A02",
+    "name": "Monte Carlo SR",
+    "inputs": "方策下の独立軌跡、開始状態",
+    "method_ja": "実現した割引占有を平均",
+    "limitations": "打ち切りバイアスと標本分散",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-dayan1993"
+    ],
+    "related_formulas": [
+      "F03",
+      "F07",
+      "F09"
+    ],
+    "related_labs": [
+      "L01"
+    ],
+    "lab_relationship": "finite_example"
+  },
+  {
+    "algorithm_id": "A03",
+    "name": "TD-SR",
+    "inputs": "遷移標本と現在の占有行",
+    "method_ja": "ベクトル型TD(0)で行を更新",
+    "limitations": "方策外・非線形近似では別の条件が必要",
+    "learning_level": "Entry",
+    "related_papers": [
+      "P-dayan1993",
+      "P-russek2017"
+    ],
+    "related_formulas": [
+      "F04",
+      "F10"
+    ],
+    "related_labs": [
+      "L01",
+      "L02"
+    ],
+    "lab_relationship": "finite_example"
+  },
+  {
+    "algorithm_id": "A04",
+    "name": "SR-Dyna",
+    "inputs": "SRと経験またはモデルに基づくリプレイ",
+    "method_ja": "合成遷移で占有の更新を伝播",
+    "limitations": "何をどの頻度で再生するかに依存",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-russek2017"
+    ],
+    "related_formulas": [
+      "F04",
+      "F08",
+      "F10",
+      "F11"
+    ],
+    "related_labs": [
+      "L02"
+    ],
+    "lab_relationship": "educational_analogy"
+  },
+  {
+    "algorithm_id": "A05",
+    "name": "Deep SR",
+    "inputs": "高次元観測、特徴、共有ニューラル近似",
+    "method_ja": "累積特徴予測と報酬読み出し",
+    "limitations": "特徴の潰れ、方策の変化、近似の不安定性",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-kulkarni2016",
+      "P-machado2018"
+    ],
+    "related_formulas": [
+      "F10",
+      "F14",
+      "F15",
+      "F16"
+    ],
+    "related_labs": [],
+    "lab_relationship": "none"
+  },
+  {
+    "algorithm_id": "A06",
+    "name": "Successor Features",
+    "inputs": "特徴と方策、線形な報酬重み",
+    "method_ja": "割引累積特徴でQを評価",
+    "limitations": "特徴スパンで表せない報酬の誤差",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-barreto2017"
+    ],
+    "related_formulas": [
+      "F14",
+      "F15",
+      "F16",
+      "F17"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "lab_relationship": "finite_example"
+  },
+  {
+    "algorithm_id": "A07",
+    "name": "SF + GPI",
+    "inputs": "既学習方策群、候補Q、報酬重み",
+    "method_ja": "行動ごとに候補Qの最大値を取りgreedy",
+    "limitations": "共有核、近似誤差、ライブラリの被覆",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-barreto2017",
+      "P-barreto2018"
+    ],
+    "related_formulas": [
+      "F16",
+      "F18",
+      "F19",
+      "F20"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "lab_relationship": "finite_example"
+  },
+  {
+    "algorithm_id": "A08",
+    "name": "Universal SF",
+    "inputs": "状態・行動に加え評価対象方策を記述する座標",
+    "method_ja": "方策で条件づけたSFを関数近似",
+    "limitations": "未観測の方策への外挿に注意",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-borsa2019"
+    ],
+    "related_formulas": [
+      "F15",
+      "F16",
+      "F18"
+    ],
+    "related_labs": [],
+    "lab_relationship": "none"
+  },
+  {
+    "algorithm_id": "A09",
+    "name": "Eigenoptions",
+    "inputs": "グラフまたはSR/近似特徴の固有方向",
+    "method_ja": "固有方向の増分を報酬に停止付き制御",
+    "limitations": "符号、縮退、可逆性、探索性能の個別評価",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-machado2017",
+      "P-machado2018"
+    ],
+    "related_formulas": [
+      "F21",
+      "F22",
+      "F23"
+    ],
+    "related_labs": [
+      "L03"
+    ],
+    "lab_relationship": "finite_example"
+  },
+  {
+    "algorithm_id": "A10",
+    "name": "Option Keyboard",
+    "inputs": "広い行動・停止集合、複数のcumulant",
+    "method_ja": "線形合成した内在報酬をSF＋GPIで評価",
+    "limitations": "合成可能範囲と候補の被覆に依存",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-option2019"
+    ],
+    "related_formulas": [
+      "F14",
+      "F16",
+      "F18",
+      "F23"
+    ],
+    "related_labs": [],
+    "lab_relationship": "none"
+  },
+  {
+    "algorithm_id": "A11",
+    "name": "Forward-Backward Representation",
+    "inputs": "参照分布、方策で条件づけたF、共有B",
+    "method_ja": "自己greedy条件を満たす分解で報酬を埋め込む",
+    "limitations": "参照支持・次元・最適化・報酬サンプル",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-touati2021",
+      "P-onestep2026"
+    ],
+    "related_formulas": [
+      "F24",
+      "F25",
+      "F26",
+      "F27",
+      "F28"
+    ],
+    "related_labs": [
+      "L05"
+    ],
+    "lab_relationship": "finite_example"
+  },
+  {
+    "algorithm_id": "A12",
+    "name": "遷移が変化したときのSF評価",
+    "inputs": "変更前後の遷移、報酬特徴、候補方策",
+    "method_ja": "変更後の環境で、旧SFによる選択とSFを再評価した選択の実行価値を比較する。",
+    "limitations": "共有ダイナミクスを前提にした転移の保証は、遷移変更後には適用できない。",
+    "learning_level": "Middle",
+    "related_papers": [
+      "P-barreto2017"
+    ],
+    "related_formulas": [
+      "F14",
+      "F19",
+      "F20"
+    ],
+    "related_labs": [
+      "L04"
+    ],
+    "lab_relationship": "educational_analogy"
+  }
+]

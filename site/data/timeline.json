@@ -1,0 +1,326 @@
+{
+  "eras": [
+    {
+      "era_id": "T00",
+      "label": "前史",
+      "display_range": "1948–1992"
+    },
+    {
+      "era_id": "T01",
+      "label": "SRの数理的提案",
+      "display_range": "1993年前後"
+    },
+    {
+      "era_id": "T02",
+      "label": "隣接研究と認知科学への接続",
+      "display_range": "2000–2013"
+    },
+    {
+      "era_id": "T03",
+      "label": "AI・脳科学における再興",
+      "display_range": "2014–2018"
+    },
+    {
+      "era_id": "T04",
+      "label": "一般化・Zero-shot・神経表象",
+      "display_range": "2019–2023"
+    },
+    {
+      "era_id": "T05",
+      "label": "Predictive Representationsへの展開",
+      "display_range": "2024–2026"
+    }
+  ],
+  "tracks": [
+    "ai",
+    "cognition",
+    "neuroscience",
+    "graph"
+  ],
+  "editorial_note": "前史と五時代は本ポータルの編集区分。トラックの並行を示す。",
+  "events": [
+    {
+      "event_id": "TE01",
+      "era_id": "T00",
+      "year": 1948,
+      "track": "cognition",
+      "title_jp": "認知地図をめぐる迷路学習",
+      "paper_ids": [
+        "P-tolman1948"
+      ]
+    },
+    {
+      "event_id": "TE02",
+      "era_id": "T00",
+      "year": 1971,
+      "track": "neuroscience",
+      "title_jp": "海馬の場所に選択的な活動",
+      "paper_ids": [
+        "P-okeefe1971"
+      ]
+    },
+    {
+      "event_id": "TE03",
+      "era_id": "T00",
+      "year": 1988,
+      "track": "ai",
+      "title_jp": "時間差分による逐次予測",
+      "paper_ids": [
+        "P-sutton1988"
+      ]
+    },
+    {
+      "event_id": "TE04",
+      "era_id": "T01",
+      "year": 1993,
+      "track": "ai",
+      "title_jp": "将来の占有で状態を表す",
+      "paper_ids": [
+        "P-dayan1993"
+      ]
+    },
+    {
+      "event_id": "TE05",
+      "era_id": "T01",
+      "year": 1999,
+      "track": "graph",
+      "title_jp": "SMDPとオプションによる時間抽象化",
+      "paper_ids": [
+        "P-sutton1999"
+      ]
+    },
+    {
+      "event_id": "TE06",
+      "era_id": "T02",
+      "year": 2001,
+      "track": "ai",
+      "title_jp": "観測テストの予測で状態を記述する別系統",
+      "paper_ids": [
+        "P-psr2001"
+      ]
+    },
+    {
+      "event_id": "TE07",
+      "era_id": "T02",
+      "year": 2005,
+      "track": "neuroscience",
+      "title_jp": "内嗅皮質の格子状発火",
+      "paper_ids": [
+        "P-hafting2005"
+      ]
+    },
+    {
+      "event_id": "TE08",
+      "era_id": "T02",
+      "year": 2007,
+      "track": "graph",
+      "title_jp": "Laplacianを価値関数の基底に活用",
+      "paper_ids": [
+        "P-mahadevan2007"
+      ]
+    },
+    {
+      "event_id": "TE09",
+      "era_id": "T02",
+      "year": 2012,
+      "track": "cognition",
+      "title_jp": "時間文脈モデルとSRの数理的接点",
+      "paper_ids": [
+        "P-gershman2012"
+      ]
+    },
+    {
+      "event_id": "TE10",
+      "era_id": "T02",
+      "year": 2013,
+      "track": "cognition",
+      "title_jp": "時間的コミュニティとイベント表象",
+      "paper_ids": [
+        "P-schapiro2013"
+      ]
+    },
+    {
+      "event_id": "TE11",
+      "era_id": "T03",
+      "year": 2016,
+      "track": "ai",
+      "title_jp": "観測特徴と累積特徴を深層学習へ拡張",
+      "paper_ids": [
+        "P-kulkarni2016"
+      ]
+    },
+    {
+      "event_id": "TE12",
+      "era_id": "T03",
+      "year": 2017,
+      "track": "ai",
+      "title_jp": "SF＋GPIによる報酬転移の整理",
+      "paper_ids": [
+        "P-barreto2017"
+      ]
+    },
+    {
+      "event_id": "TE13",
+      "era_id": "T03",
+      "year": 2017,
+      "track": "cognition",
+      "title_jp": "ヒトの報酬・遷移・方策の再評価",
+      "paper_ids": [
+        "P-momennejad2017"
+      ]
+    },
+    {
+      "event_id": "TE14",
+      "era_id": "T03",
+      "year": 2017,
+      "track": "neuroscience",
+      "title_jp": "海馬の予測地図モデル",
+      "paper_ids": [
+        "P-stachenfeld2017"
+      ]
+    },
+    {
+      "event_id": "TE15",
+      "era_id": "T03",
+      "year": 2017,
+      "track": "graph",
+      "title_jp": "固有方向を探索オプションへ",
+      "paper_ids": [
+        "P-machado2017"
+      ]
+    },
+    {
+      "event_id": "TE16",
+      "era_id": "T03",
+      "year": 2018,
+      "track": "ai",
+      "title_jp": "深層強化学習でのSF/GPI",
+      "paper_ids": [
+        "P-barreto2018"
+      ]
+    },
+    {
+      "event_id": "TE17",
+      "era_id": "T04",
+      "year": 2019,
+      "track": "ai",
+      "title_jp": "方策条件付きSFとオプションの合成",
+      "paper_ids": [
+        "P-borsa2019",
+        "P-option2019"
+      ]
+    },
+    {
+      "event_id": "TE18",
+      "era_id": "T04",
+      "year": 2020,
+      "track": "cognition",
+      "title_jp": "予測表象・リプレイ・汎化の総説",
+      "paper_ids": [
+        "P-momennejad2020"
+      ]
+    },
+    {
+      "event_id": "TE19",
+      "era_id": "T04",
+      "year": 2021,
+      "track": "ai",
+      "title_jp": "FBとzero-shot RLの理論",
+      "paper_ids": [
+        "P-touati2021"
+      ]
+    },
+    {
+      "event_id": "TE20",
+      "era_id": "T04",
+      "year": 2022,
+      "track": "neuroscience",
+      "title_jp": "脳領域間の予測時間尺度",
+      "paper_ids": [
+        "P-brunec2022"
+      ]
+    },
+    {
+      "event_id": "TE21",
+      "era_id": "T04",
+      "year": 2023,
+      "track": "neuroscience",
+      "title_jp": "視覚皮質と海馬の先行活性",
+      "paper_ids": [
+        "P-ekman2023"
+      ]
+    },
+    {
+      "event_id": "TE22",
+      "era_id": "T05",
+      "year": 2024,
+      "track": "ai",
+      "title_jp": "予測表象の横断的総説と分布型SF",
+      "paper_ids": [
+        "P-carvalho2024",
+        "P-dispo2024"
+      ]
+    },
+    {
+      "event_id": "TE23",
+      "era_id": "T05",
+      "year": 2024,
+      "track": "neuroscience",
+      "title_jp": "ヒト海馬・内嗅皮質の系列表現",
+      "paper_ids": [
+        "P-hippotemporal2024"
+      ]
+    },
+    {
+      "event_id": "TE24",
+      "era_id": "T05",
+      "year": 2025,
+      "track": "cognition",
+      "title_jp": "試行単位でのSR学習則の比較",
+      "paper_ids": [
+        "P-kahn2025"
+      ]
+    },
+    {
+      "event_id": "TE25",
+      "era_id": "T05",
+      "year": 2025,
+      "track": "neuroscience",
+      "title_jp": "短い休止の視覚リプレイとSR型学習",
+      "paper_ids": [
+        "P-wittkuhn2025"
+      ]
+    },
+    {
+      "event_id": "TE26",
+      "era_id": "T05",
+      "year": 2025,
+      "track": "ai",
+      "title_jp": "zero-shotのロバスト性と全身制御",
+      "paper_ids": [
+        "P-breeze2025",
+        "P-motivo2025"
+      ]
+    },
+    {
+      "event_id": "TE27",
+      "era_id": "T05",
+      "year": 2026,
+      "track": "neuroscience",
+      "title_jp": "海馬台の空間符号を予測地図で検討",
+      "paper_ids": [
+        "P-subiculum2026"
+      ]
+    },
+    {
+      "event_id": "TE28",
+      "era_id": "T05",
+      "year": 2026,
+      "track": "ai",
+      "title_jp": "FB事前学習と一段の改善を検討する著者版",
+      "paper_ids": [
+        "P-onestep2026"
+      ]
+    }
+  ]
+}

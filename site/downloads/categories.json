@@ -1,0 +1,37 @@
+[
+  {
+    "category_id": "C01",
+    "name": "Mathematical Foundations",
+    "name_ja": "数理・強化学習の基礎"
+  },
+  {
+    "category_id": "C02",
+    "name": "Transfer & Generalization",
+    "name_ja": "転移学習・汎化"
+  },
+  {
+    "category_id": "C03",
+    "name": "Neuroscience",
+    "name_ja": "神経科学"
+  },
+  {
+    "category_id": "C04",
+    "name": "Cognition & Decision Making",
+    "name_ja": "認知・意思決定"
+  },
+  {
+    "category_id": "C05",
+    "name": "Graph, Spectral & Temporal Abstraction",
+    "name_ja": "グラフ・スペクトル解析・時間抽象化"
+  },
+  {
+    "category_id": "C06",
+    "name": "Zero-shot, Unsupervised & Generalist RL",
+    "name_ja": "Zero-shot・教師なし・Generalist RL"
+  },
+  {
+    "category_id": "C07",
+    "name": "Applications & Integrations",
+    "name_ja": "応用・他領域との統合"
+  }
+]

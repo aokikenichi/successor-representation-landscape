@@ -1,0 +1,104 @@
+{
+  "introductory": [
+    {
+      "rank": 1,
+      "paper_id": "P-dayan1993",
+      "source": "Step 1 Research Survey／入門10本"
+    },
+    {
+      "rank": 2,
+      "paper_id": "P-barreto2017",
+      "source": "Step 1 Research Survey／入門10本"
+    },
+    {
+      "rank": 3,
+      "paper_id": "P-momennejad2017",
+      "source": "Step 1 Research Survey／入門10本"
+    },
+    {
+      "rank": 4,
+      "paper_id": "P-russek2017",
+      "source": "Step 1 Research Survey／入門10本"
+    },
+    {
+      "rank": 5,
+      "paper_id": "P-stachenfeld2017",
+      "source": "Step 1 Research Survey／入門10本"
+    },
+    {
+      "rank": 6,
+      "paper_id": "P-gershman2018",
+      "source": "Step 1 Research Survey／入門10本"
+    },
+    {
+      "rank": 7,
+      "paper_id": "P-barreto2018",
+      "source": "Step 1 Research Survey／入門10本"
+    },
+    {
+      "rank": 8,
+      "paper_id": "P-momennejad2020",
+      "source": "Step 1 Research Survey／入門10本"
+    },
+    {
+      "rank": 9,
+      "paper_id": "P-touati2021",
+      "source": "Step 1 Research Survey／入門10本"
+    },
+    {
+      "rank": 10,
+      "paper_id": "P-carvalho2024",
+      "source": "Step 1 Research Survey／入門10本"
+    }
+  ],
+  "editorial_extensions": [
+    {
+      "paper_id": "P-mahadevan2007",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-machado2017",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-machado2018",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-borsa2019",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-option2019",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-gershman2012",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-garvert2017",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-ekman2023",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-brunec2022",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-kahn2025",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-wittkuhn2025",
+      "source": "Step 4 編集補助"
+    },
+    {
+      "paper_id": "P-neuralrules2023",
+      "source": "Step 4 編集補助"
+    }
+  ]
+}
