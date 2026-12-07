@@ -214,3 +214,7 @@ summary{cursor:pointer;font-weight:700;min-height:44px;display:list-item;padding
 }
 .requires-js{display:none}
 .js .requires-js{display:block}
+
+/* Cross-site research series navigation */
+.series-nav{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;padding-block:7px;font-size:.83rem;border-top:1px solid var(--line)}
+.series-nav a{color:var(--teal);text-decoration:none;font-weight:650;padding-block:4px}.series-nav a:hover{text-decoration:underline}.series-nav a[aria-current]{text-decoration:underline}.series-label{color:var(--muted);font-weight:600}.series-footer{margin-top:12px}

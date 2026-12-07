@@ -73,11 +73,35 @@ if(mode) {
   boot();
 }
 
-// Provide a return link on all pages sharing the site footer.
-const footerNav=document.querySelector('.site-footer nav');
-if(footerNav&&!footerNav.querySelector('a[href="https://aokikenichi.github.io/"]')) {
-  const indexLink=document.createElement('a');
-  indexLink.href='https://aokikenichi.github.io/';
-  indexLink.textContent='Kenichi Aoki | Index';
-  footerNav.append(indexLink);
+// Cross-site series links, shared by every page.
+const seriesBase='https://aokikenichi.github.io/';
+const seriesItems=[
+  ['', '個人サイトへ戻る'],
+  ['jepa-research-landscape/', 'JEPA'],
+  ['successor-representation-landscape/', 'SR'],
+  ['active-inference-research-landscape/', '能動推論']
+];
+function seriesNav(footer=false) {
+  const node=document.createElement('nav');
+  node.className='wrap series-nav'+(footer?' series-footer':'');
+  node.setAttribute('aria-label','研究シリーズと個人サイト');
+  for (const [path,label] of seriesItems) {
+    if(path==='jepa-research-landscape/'){
+      const title=document.createElement('span');title.className='series-label';title.textContent='研究シリーズ';node.append(title);
+    }
+    const a=document.createElement('a');a.href=seriesBase+path;a.textContent=label;
+    if(path==='successor-representation-landscape/')a.setAttribute('aria-current','true');
+    node.append(a);
+  }
+  return node;
+}
+const seriesHeader=document.querySelector('.site-header');
+if(seriesHeader)seriesHeader.append(seriesNav());
+const seriesFooter=document.querySelector('.site-footer');
+if(seriesFooter){
+  const originalNav=seriesFooter.querySelector('nav');
+  if(originalNav)for(const a of originalNav.querySelectorAll('a')){
+    if(seriesItems.some(([path])=>a.href===seriesBase+path))a.remove();
+  }
+  seriesFooter.append(seriesNav(true));
 }
